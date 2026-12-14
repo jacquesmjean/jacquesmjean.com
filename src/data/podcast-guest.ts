@@ -21,6 +21,8 @@ export type GuestCopy = {
   rooms: Option[];
   fStory: string;
   fStoryHint: string;
+  stepAbout: string;
+  stepStory: string;
   whyHeading: string;
   fPain: string;
   fPainHint: string;
@@ -72,6 +74,8 @@ const en: GuestCopy = {
   rooms: roomValues.map((v, i) => ({ value: v, label: ["Power", "Money", "Machines", "Diaspora", "Not sure"][i] })),
   fStory: "The story in a few lines *",
   fStoryHint: "What was built, and against what odds?",
+  stepAbout: "About you",
+  stepStory: "The story",
   whyHeading: 'Why this story matters',
   fPain: 'The pain behind it',
   fPainHint: 'What problem were they up against, and who was hurting?',
@@ -119,6 +123,8 @@ const fr: GuestCopy = {
   rooms: roomValues.map((v, i) => ({ value: v, label: ["Pouvoir", "Argent", "Machines", "Diaspora", "Je ne sais pas"][i] })),
   fStory: "L'histoire en quelques lignes *",
   fStoryHint: "Qu'est-ce qui a été construit, et contre quels obstacles ?",
+  stepAbout: "Vous",
+  stepStory: "L’histoire",
   whyHeading: 'Pourquoi cette histoire compte',
   fPain: "La douleur derrière l'histoire",
   fPainHint: 'Quel problème fallait-il affronter, et qui en souffrait ?',
@@ -166,6 +172,8 @@ const ht: GuestCopy = {
   rooms: roomValues.map((v, i) => ({ value: v, label: ["Pouvwa", "Lajan", "Machin", "Dyaspora", "Pa konnen"][i] })),
   fStory: "Istwa a an kèk liy *",
   fStoryHint: "Kisa ki te bati, e kont ki obstak?",
+  stepAbout: "Sou ou",
+  stepStory: "Istwa a",
   whyHeading: 'Poukisa istwa sa a enpòtan',
   fPain: 'Doulè ki dèyè istwa a',
   fPainHint: 'Ki pwoblèm yo t ap goumen ak li, e kiyès ki t ap soufri?',
@@ -213,6 +221,8 @@ const es: GuestCopy = {
   rooms: roomValues.map((v, i) => ({ value: v, label: ["Poder", "Dinero", "Máquinas", "Diáspora", "No sé"][i] })),
   fStory: "La historia en pocas líneas *",
   fStoryHint: "¿Qué se construyó y contra qué obstáculos?",
+  stepAbout: "Sobre ti",
+  stepStory: "La historia",
   whyHeading: 'Por qué importa esta historia',
   fPain: 'El dolor detrás de la historia',
   fPainHint: '¿Contra qué problema luchaban y quién lo sufría?',
@@ -260,6 +270,8 @@ const pt: GuestCopy = {
   rooms: roomValues.map((v, i) => ({ value: v, label: ["Poder", "Dinheiro", "Máquinas", "Diáspora", "Não sei"][i] })),
   fStory: "A história em poucas linhas *",
   fStoryHint: "O que foi construído e contra quais obstáculos?",
+  stepAbout: "Sobre você",
+  stepStory: "A história",
   whyHeading: 'Por que esta história importa',
   fPain: 'A dor por trás da história',
   fPainHint: 'Contra qual problema lutavam e quem sofria?',
