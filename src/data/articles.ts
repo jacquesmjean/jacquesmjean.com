@@ -476,7 +476,7 @@ export const articles: Article[] = [
       },
       {
         q: "Who is Jacques M. Jean?",
-        a: "Jacques M. Jean is a Haitian-born American founder and technologist who grew up in Ouanaminthe and Pilate, Haiti. He spent 25 years building technology systems in 15 countries, is CEO of TechFides, Founding Co-Chair of the American Business Council Gabon, and founder of three public libraries in northern Haiti.",
+        a: "Jacques M. Jean is a Haitian-born American founder and technologist who grew up in Port-au-Prince, Pilate, and Ouanaminthe, Haiti. He spent 25 years building technology systems in 15 countries, is CEO of TechFides, Founding Co-Chair of the American Business Council Gabon, and founder of three public libraries in northern Haiti.",
       },
     ],
     sources: [

@@ -648,7 +648,7 @@ export const inTimeFr: ArticleTranslation = {
     },
     {
       q: "Qui est Jacques M. Jean ?",
-      a: "Jacques M. Jean est un fondateur et technologue américain d'origine haïtienne, qui a grandi à Ouanaminthe et à Pilate, en Haïti. Il a passé 25 ans à bâtir des systèmes technologiques dans 15 pays, dirige TechFides, copréside l'American Business Council Gabon et a fondé trois bibliothèques publiques dans le nord d'Haïti.",
+      a: "Jacques M. Jean est un fondateur et technologue américain d'origine haïtienne, qui a grandi à Port-au-Prince, à Pilate et à Ouanaminthe, en Haïti. Il a passé 25 ans à bâtir des systèmes technologiques dans 15 pays, dirige TechFides, copréside l'American Business Council Gabon et a fondé trois bibliothèques publiques dans le nord d'Haïti.",
     },
   ],
 };
