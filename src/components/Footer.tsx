@@ -1,7 +1,16 @@
+import Link from "next/link";
 import type { Messages } from "@/i18n";
 import ShareArticle from "@/components/ShareArticle";
 import SubscribeForm from "@/components/SubscribeForm";
 import { localeHref, type Locale } from "@/i18n";
+
+const LEGAL: Record<string, [string, string]> = {
+  en: ["Privacy", "Terms"],
+  fr: ["Confidentialité", "Conditions d'utilisation"],
+  ht: ["Konfidansyalite", "Kondisyon itilizasyon"],
+  es: ["Privacidad", "Términos de uso"],
+  pt: ["Privacidade", "Termos de uso"],
+};
 
 const SHARE_SITE: Record<Locale, string> = {
   en: "Know someone who should read this? Share the site.",
@@ -48,6 +57,10 @@ export default function Footer({
           </div>
           <div className="mt-6 text-xs">
             © {new Date().getFullYear()} Jacques M. Jean. {messages.rights}
+          </div>
+          <div className="mt-3 flex gap-4 text-xs">
+            <Link className="hover:text-accent-soft transition-colors" href="/privacy/">{LEGAL[locale]?.[0] ?? "Privacy"}</Link>
+            <Link className="hover:text-accent-soft transition-colors" href="/terms/">{LEGAL[locale]?.[1] ?? "Terms"}</Link>
           </div>
         </div>
         <div className="flex flex-wrap gap-x-16 gap-y-8 text-sm">
