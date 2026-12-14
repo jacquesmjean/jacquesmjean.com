@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import HtmlLang from "@/components/HtmlLang";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -87,6 +88,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-paper text-ink antialiased">
+        <HtmlLang />
         {children}
         <Analytics />
         <SpeedInsights />
