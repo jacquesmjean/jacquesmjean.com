@@ -7,6 +7,13 @@ import { podcastCopy } from "@/data/podcast-copy";
 
 const SITE = "https://jacquesmjean.com";
 
+// Where the show records. Shown as a slow moving band under the hero.
+export const CITIES = [
+  "Dallas", "Houston", "Mexico City", "Guadalajara", "San Salvador", "Port-au-Prince",
+  "São Paulo", "Buenos Aires", "London", "Paris", "Prague", "Lagos", "Libreville",
+  "Nairobi", "Beijing",
+];
+
 // Essays, and which languages each one has been translated into.
 const essays = [
   { slug: "the-only-army-that-came-haiti-bukele", langs: ["fr", "ht", "es"] },
@@ -92,9 +99,6 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
           <p className="mt-5 max-w-xl text-base leading-relaxed text-paper/75 md:text-lg">
             {c.intro}
           </p>
-          <p className="mt-6 text-[11px] font-medium uppercase tracking-[0.28em] text-accent-soft/80">
-            Dallas · Houston · Mexico&nbsp;City · Guadalajara · Port-au-Prince · São&nbsp;Paulo · London · Paris · Prague · Libreville · Beijing
-          </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
               href="#listen"
@@ -113,6 +117,29 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
             </span>
           </div>
         </div>
+      </section>
+
+      {/* Cities band */}
+      <section aria-label="Cities" className="kv-ticker relative overflow-hidden border-y border-accent-soft/20 bg-[#050B15] py-5">
+        <ul className="sr-only">
+          {CITIES.map((city) => (
+            <li key={city}>{city}</li>
+          ))}
+        </ul>
+        <div aria-hidden="true" className="kv-marquee flex w-max">
+          {[0, 1].map((copy) => (
+            <div key={copy} className="flex shrink-0 items-center">
+              {CITIES.map((city) => (
+                <span key={`${copy}-${city}`} className="flex items-center whitespace-nowrap font-display text-sm font-medium uppercase tracking-[0.3em] text-accent-soft/85 md:text-base">
+                  <span className="px-6 md:px-8">{city}</span>
+                  <span className="text-accent-soft/40">◆</span>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#050B15] to-transparent md:w-32" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#050B15] to-transparent md:w-32" />
       </section>
 
       {/* Why */}

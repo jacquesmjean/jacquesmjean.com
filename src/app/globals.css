@@ -69,3 +69,16 @@ section[id] {
     scroll-behavior: auto !important;
   }
 }
+
+/* Kontroversia city band: slow, pauses on hover, still for reduced motion */
+@keyframes kv-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.kv-marquee { animation: kv-marquee 70s linear infinite; }
+.kv-ticker:hover .kv-marquee { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .kv-marquee { animation: none !important; transform: none !important; width: 100%; }
+  .kv-marquee > div + div { display: none; }
+  .kv-marquee > div { flex-shrink: 1; width: 100%; flex-wrap: wrap; justify-content: center; row-gap: 0.5rem; padding: 0 1rem; }
+}
