@@ -195,6 +195,7 @@ export default function ArticleContent({
       jobTitle: "Founder and CEO, TechFides",
       sameAs: [
         "https://www.linkedin.com/in/jacques-m-jean/",
+        "https://jacquesmjean.substack.com",
         "https://www.wikidata.org/wiki/Q141989461",
         "https://www.crunchbase.com/person/jacques-jean-1db3",
         "https://techfides.com",

@@ -88,6 +88,7 @@ export default function Footer({
               {messages.elsewhereLabel}
             </div>
             <a className="hover:text-accent-soft transition-colors" href="https://www.linkedin.com/in/jacques-m-jean" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a className="hover:text-accent-soft transition-colors" href="https://jacquesmjean.substack.com" target="_blank" rel="noreferrer">Substack</a>
             <a className="hover:text-accent-soft transition-colors" href="mailto:engage@jacquesmjean.com">Email</a>
           </div>
         </div>
