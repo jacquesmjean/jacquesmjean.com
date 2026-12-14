@@ -1,8 +1,8 @@
 import type { Locale } from "@/i18n/locales";
 import { handshakeFr, ownYourAiFr, jensenFr, worldFr, inTimeFr, threeDealsFr, haitiFr } from "./articles-fr";
-import { handshakeEs, ownYourAiEs, jensenEs, worldEs } from "./articles-es";
+import { handshakeEs, ownYourAiEs, jensenEs, worldEs, haitiEs } from "./articles-es";
 import { handshakePt, ownYourAiPt, jensenPt, worldPt } from "./articles-pt";
-import { handshakeHt, ownYourAiHt, jensenHt, worldHt } from "./articles-ht";
+import { handshakeHt, ownYourAiHt, jensenHt, worldHt, haitiHt } from "./articles-ht";
 
 export interface ArticleFigure {
   src: string;
@@ -116,7 +116,7 @@ export const articles: Article[] = [
       "Haiti future",
     ],
     ogImage: "/images/perspectives/haiti-og.jpg",
-    translations: { fr: haitiFr },
+    translations: { fr: haitiFr, ht: haitiHt, es: haitiEs },
     hero: {
       src: "/images/perspectives/haiti/children-of-tomorrow.jpg",
       alt: "Illustration of Haitian schoolchildren in checked uniforms running and laughing down a sunlit lane of mango trees and painted houses in northern Haiti",

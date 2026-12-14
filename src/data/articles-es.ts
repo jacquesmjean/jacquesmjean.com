@@ -501,3 +501,145 @@ export const worldEs: ArticleTranslation = {
     },
   ],
 };
+
+/** Spanish edition of "The Only Army That Came". */
+export const haitiEs: ArticleTranslation = {
+  eyebrow: "Perspectivas · Haití",
+  tag: "Haití · Geopolítica",
+  title: "El único ejército que vino",
+  metaTitle: "El único ejército que vino: Bukele, Washington y Haití | Jacques M. Jean",
+  metaDescription:
+    "Dos mil soldados salvadoreños combaten a las pandillas en Haití, y los haitianos marchan para agradecer a Nayib Bukele. Un estadounidense nacido en Haití sobre la gratitud, el acuerdo secreto, la aritmética de las deportaciones detrás de todo, y lo que cuesta.",
+  dek: "Dos mil soldados salvadoreños combaten a las pandillas en mi país, y los haitianos marchan para agradecer a un presidente extranjero. Estoy agradecido, y estoy inquieto. Nadie nos ha dicho cuál fue el acuerdo. Esto es lo que creo que fue.",
+  summary:
+    "Dos mil soldados salvadoreños, un acuerdo secreto, 330.000 haitianos sin estatus de protección y un aeropuerto donde nadie puede aterrizar. Quién se presenta por Haití, y quién firmó el cheque.",
+  dateDisplay: "Diciembre de 2026",
+  readTime: "10 min de lectura",
+  keywords: [
+    "Bukele Haití",
+    "tropas salvadoreñas Haití",
+    "pandillas Haití 2026",
+    "deportaciones Haití TPS",
+    "aeropuerto Puerto Príncipe prohibición FAA",
+    "Fuerza de Supresión de Pandillas",
+    "futuro de Haití",
+  ],
+  heroCaption: "Los niños para quienes los soldados están despejando el camino.",
+  sections: [
+    {
+      heading: "La marcha",
+      paragraphs: [
+        "En noviembre, miles de haitianos marcharon por las calles de Puerto Príncipe para agradecer a Nayib Bukele.",
+        "Piénsenlo un momento. La primera república negra de la historia. La primera nación nacida de una revuelta victoriosa de personas esclavizadas, y la primera en abolir la esclavitud para todos. Un país que expulsó al ejército de Napoleón, que ayudó a hacer posible la compra de Luisiana y que ayudó a Bolívar a liberar gran parte de América Latina de España. Ese país marchó en agradecimiento a un ejército extranjero en su suelo. Algunas de esas marchas fueron impuestas por las pandillas, dicen los reportajes. La mayoría no. Yo sigo en contacto con la gente allá. No los obligaron. Estaban cansados.",
+        "Veinte mil muertos en cinco años. Trescientos mil desplazados solo en la capital. Mujeres violadas por centenares. Escuelas cerradas. Negocios incendiados. Familias que huyeron de la ciudad al campo y vieron a las pandillas seguirlas por el camino. Diez años de misiones de las Naciones Unidas, policías kenianos, conferencias internacionales y miles de millones de dólares que, de algún modo, nunca llegaron a la calle donde se disparaba.",
+        "Entonces un país de seis millones de habitantes, sin historia en Haití y sin razón evidente para que le importara, envió dos mil soldados. Más que la propia fuerza de la ONU. Llegaron en octubre. En noviembre habían matado a jefes de pandillas con drones, recuperado el estadio nacional y asegurado la planta eléctrica. En diciembre estaban en Carrefour.",
+        "El pueblo haitiano necesitaba respirar. Alguien por fin se lo permitió. Claro que marcharon.",
+        "Nací en Haití, y vi esas marchas desde Texas con dos sentimientos a la vez. El primero fue alivio, del que se siente en el pecho. El segundo fue una pregunta que no podía soltar. ¿Por qué El Salvador? ¿Y cuánto costó?",
+      ],
+      figureCaption: "Lo que estaban marchando para tener.",
+    },
+    {
+      heading: "No tiene sentido, hasta que lo tiene",
+      paragraphs: [
+        "Desde el punto de vista estratégico, la presencia salvadoreña en Haití no tiene sentido.",
+        "Los dos países no comparten frontera, ni comercio que valga la pena mencionar, ni diáspora. El parlamento salvadoreño había autorizado un pequeño contingente médico para la misión de la ONU. Luego, el 18 de octubre, cuatro técnicos de aviación salvadoreños fueron secuestrados en Croix-des-Bouquets, y en una semana Bukele había desplegado una brigada completa. Dice que están allí para traer de vuelta a los cuatro, y que su ejército se irá el día en que los devuelvan vivos. El presidente de Estados Unidos ha sugerido que tal vez ya estén muertos. La mayoría de la gente con la que hablo lo cree.",
+        "Nadie envía dos mil soldados a través del Caribe para recuperar a cuatro hombres. Los envías porque ya lo decidiste, y los cuatro te dan una razón que el público puede entender.",
+        "Entonces, ¿qué se decidió, y quién lo decidió?",
+        "Los términos del acuerdo entre Haití y El Salvador no se han publicado. El vicepresidente Félix Ulloa dice que se darán a conocer «cuando las condiciones diplomáticas lo permitan». Ulloa, debo decirlo, no es un desconocido en mi país: dirigió durante años la oficina del National Democratic Institute en Haití. Sabe exactamente dónde están enterrados los secretos, en todos los sentidos. La ONU dice que la mayoría de las tropas salvadoreñas operan completamente fuera de su fuerza y lo llama «un asunto bilateral».",
+        "Un asunto bilateral entre dos gobiernos, con un tercero en la sala.",
+      ],
+    },
+    {
+      heading: "El punto de dolor en Washington",
+      paragraphs: [
+        "Este es el contexto que las marchas dejan fuera.",
+        "Cuando el presidente Trump asumió el cargo, los haitianos estaban al principio de su lista. La campaña le había dicho al país que comíamos gatos y perros en Ohio. El gobierno puso fin al Estatus de Protección Temporal de unos 330.000 haitianos, y en junio la Corte Suprema lo confirmó. La política era la deportación masiva a Haití.",
+        "Entonces la política chocó con el mapa.",
+        "Haití tiene un solo aeropuerto internacional que importa, y está en la capital, rodeado de pandillas. En noviembre de 2024, las pandillas dispararon contra dos aviones de pasajeros estadounidenses en plena aproximación. La FAA prohibió los vuelos estadounidenses a Puerto Príncipe y ha prorrogado esa prohibición cada seis meses desde entonces. La última prórroga llega hasta marzo de 2027. El primer vuelo de deportación tras el fin del TPS aterrizó en agosto con 160 personas a bordo. Aterrizó en Cap-Haïtien, en el norte, porque las autoridades temían que los deportados se convirtieran en blanco de las pandillas en la capital. En septiembre llegaron otros cien.",
+        "Hagan la cuenta. Trescientas treinta mil personas, en aviones de ciento sesenta, hacia un pequeño aeropuerto del norte, porque el grande es zona de exclusión aérea. A ese ritmo, la política es un comunicado de prensa. La única forma de que se vuelva real es un Puerto Príncipe reabierto, y la única forma de que Puerto Príncipe reabra es que alguien limpie de pandillas sus alrededores.",
+        "Washington tenía un punto de dolor. No tenía ganas de enviar estadounidenses ni paciencia con la ONU. El secretario Rubio, según los reportes, quería mantener a Haití «fuera del radar».",
+      ],
+    },
+    {
+      heading: "El hombre con la única habilidad",
+      paragraphs: [
+        "El Salvador tenía su propio problema.",
+        "Los salvadoreños también estaban en la lista de deportación, y El Salvador vive de las remesas. Cerca de una cuarta parte de su economía llega cada año por transferencia desde Estados Unidos. Bukele ha reconstruido la reputación de su país aplastando a sus pandillas, y empresas estadounidenses cercanas a este gobierno se están instalando allí. La economía por fin está despegando. También es frágil, y nada la haría retroceder más rápido que cien mil deportados llegando de golpe.",
+        "Bukele es cercano a esta Casa Blanca. Donald Trump Jr. visitó San Salvador. Bukele fue recibido en el Despacho Oval. En febrero de 2025 ofreció recibir en sus cárceles a deportados de cualquier nacionalidad a cambio de un pago. Entiende las necesidades de este gobierno mejor que la mayoría de su propio gabinete.",
+        "Y tiene exactamente la única habilidad que Estados Unidos necesitaba en Haití.",
+        "No puedo probar lo que pasó después. Puedo decirles lo que muestra el registro. El 27 de octubre, el presidente le dijo a Bukele que «hiciera lo que tuviera que hacer». Dijo que Estados Unidos no aportaría equipo, que Bukele «no necesita ayuda». Luego el Comando Sur de Estados Unidos llevó tropas salvadoreñas a Haití en aviones C-130 estadounidenses. Axios informó que Bukele había propuesto un arreglo por delegación con material estadounidense y que Rubio lo rechazó. Bukele dice que El Salvador paga el noventa por ciento del costo. Cuando un funcionario de la embajada de Estados Unidos se quejó de falta de coordinación, Bukele respondió en público: el presidente me dijo que hiciéramos lo que tuviéramos que hacer, ¿y ahora un burócrata se opone?",
+        "Así no habla un hombre que está haciendo un favor. Así habla un hombre que está cumpliendo su parte del trato.",
+        "Mi lectura, y la asumo como mía: Bukele propuso resolver el problema haitiano de Washington con lo único que sabe hacer. A cambio, su propia gente queda fuera de los aviones de deportación y su economía sigue respirando. Haití no estaba en la mesa. Haití era la mesa.",
+        "Y aquí viene lo extraño. Aun así, puede que sea lo mejor que le ha pasado a mi país en una década.",
+      ],
+      pullQuote: "Haití no estaba en la mesa. Haití era la mesa.",
+    },
+    {
+      heading: "Lo que cuesta",
+      paragraphs: [
+        "Un ejército bienvenido que libra una guerra secreta en las calles de mi pueblo todavía le debe los términos.",
+        "Para el 11 de noviembre, más de cien personas habían muerto en las operaciones salvadoreñas, al menos veintiséis de ellas civiles, según un recuento. Tres soldados salvadoreños murieron manipulando explosivos. En Carrefour, la semana pasada, los vecinos contaron que los retenían en sus casas como escudos humanos contra los drones, y miles fueron evacuados en barco el sábado, sin recuento y sin más plan que una escuela en Léogâne. Amnistía ha pedido que se publique el acuerdo. El propio personal de la ONU en Haití ha pedido una investigación de los ataques aéreos. Bukele niega que haya habido alguno.",
+        "Nadie conoce las reglas de enfrentamiento. Nadie sabe ante quién responden los comandantes salvadoreños. Nadie sabe qué pasa con un haitiano capturado, ni adónde va. En El Salvador, sabemos adónde van.",
+        "Lo digo como alguien que quiere ver desaparecer a las pandillas más que cualquier columnista de Nueva York. El pueblo haitiano se ha ganado el derecho de preguntar quién dispara en su nombre, bajo qué ley y qué se prometió en su nombre. La gratitud y la rendición de cuentas no se oponen.",
+      ],
+    },
+    {
+      heading: "Quién pagó las armas",
+      paragraphs: [
+        "Y hay una pregunta debajo de todo esto que ningún ejército puede responder.",
+        "Las pandillas no se armaron solas. Las armas pasan por la República Dominicana y vienen de Estados Unidos. El dinero viene de alguna parte, y durante diez años nadie en el poder ha dicho de dónde. Los jóvenes con fusiles en la calle son mis compatriotas, usados como marionetas, a quienes les dan municiones para que se maten entre ellos. Esa no es nuestra cultura. Eso nos lo hicieron.",
+        "Mi familia aprendió hasta dónde llega esto. Hace unos diez años, mi padre fue a un banco en el centro de Puerto Príncipe a retirar dinero. Tres kilómetros más adelante, unos hombres detuvieron su carro a punta de pistola y le exigieron el dinero. No algo de dinero. La cantidad. Sabían exactamente cuánto había retirado. Le dispararon. Sobrevivió, y sigue con nosotros hoy.",
+        "Piensen en lo que eso significa. Alguien dentro de ese banco levantó un teléfono antes de que mi padre llegara a su carro. Las pandillas no están solo en la calle. Están en la ventanilla, en la oficina de atrás, en una nómina en algún lugar por encima de los hombres que sostienen las armas.",
+        "El lunes antes de Thanksgiving, dos miembros de alto rango del Congreso escribieron a los secretarios Rubio, Hegseth y Bessent para preguntar por qué el gobierno todavía no había sancionado a la élite política y empresarial que financia a las pandillas de Haití. No he visto ninguna respuesta.",
+        "Se puede matar con un dron a cada jefe de pandilla de Puerto Príncipe. Si quienes les pagaron siguen sentados a la mesa en Pétion-Ville, Miami y Washington, D.C., ya están reclutando a los siguientes. Limpiar la calle es el comienzo. Llevar a los financistas ante un tribunal es el trabajo.",
+      ],
+      pullQuote: "Sabían exactamente cuánto había retirado.",
+    },
+    {
+      heading: "Lo que escucho desde casa",
+      paragraphs: [
+        "La gente con la que hablo en Haití no es ingenua. Saben que Bukele se inscribió para un tercer mandato la misma semana en que sus soldados morían en nuestras calles. Saben que el acuerdo es secreto. Saben que las evacuaciones de Carrefour son un desorden.",
+        "También saben que, por primera vez en diez años, alguien vino. No una conferencia. No una misión de investigación. No una resolución. Soldados, con órdenes, que se quedaron.",
+        "El mes pasado escribí sobre [Gabón, donde China se presentó y Estados Unidos no](/es/perspectives/handshake-is-the-deal-us-china-africa-gabon/), y sobre [los tres acuerdos que perdí en esa brecha](/perspectives/how-three-signed-deals-slipped-away-gabon-huawei/). Escribí sobre [Nvidia, donde Washington se presentó por el hombre equivocado](/es/perspectives/most-valuable-man-in-america-had-no-security-detail/). Este es el tercer acto de la misma historia. Quien se presenta decide lo que pasa después. En Haití, el país que se presentó fue El Salvador. El país que podría haberlo hecho, con veinte veces más recursos, mandó sus aviones a Cap-Haïtien llenos de deportados y le dijo a otro que hiciera lo que tuviera que hacer.",
+      ],
+      figureCaption: "La costa norte, como la gente allá describe lo que viene.",
+    },
+    {
+      heading: "Y después, ¿qué?",
+      paragraphs: [
+        "Los soldados despejan un camino. ¿Y después qué?",
+        "El aeropuerto reabre, y llegan los aviones. Hay elecciones previstas para julio, las primeras desde que un presidente fue asesinado en su dormitorio. Los financistas de las pandillas estarán ante un tribunal, o no. Y los niños que han pasado cinco años oyendo disparos de noche tendrán un lugar adonde ir, o no.",
+        "Construí tres bibliotecas en el norte de Haití, en Ouanaminthe, Ferrier y Pilate. Medio millón de personas viven a su alcance. Una biblioteca es un edificio donde un niño puede sentarse y el mundo deja de disparar durante una hora. No es una solución a las pandillas. Es lo que tiene que existir del otro lado de las pandillas, o los soldados habrán despejado el camino para nada.",
+        "Los vuelos de deportación aterrizan ahora en Cap-Haïtien, a cuarenta minutos de mis bibliotecas. Quienes bajan de esos aviones crecieron en Boston, en Miami y en Springfield, Ohio. Llegan a un norte que nunca han visto, en un país al que no le han dicho qué acuerdo trajo al ejército que les está haciendo espacio.",
+        "Estoy agradecido de que el ejército haya venido. Voy a seguir preguntando cuánto costó. Y voy a seguir construyendo los cuartos donde el reloj no corre, porque [quienquiera que llegue con las armas](/perspectives/what-if-intelligence-is-the-new-currency-in-time/), esa parte sigue siendo nuestra.",
+      ],
+      figureCaption: "El otro lado de las pandillas.",
+    },
+  ],
+  faq: [
+    {
+      q: "¿Por qué hay tropas salvadoreñas en Haití?",
+      a: "Después de que cuatro técnicos de aviación salvadoreños asignados a la Fuerza de Supresión de Pandillas respaldada por la ONU fueran secuestrados en Croix-des-Bouquets el 18 de octubre de 2026, el presidente Nayib Bukele lanzó una operación militar. A finales de octubre, El Salvador reportaba 2.000 soldados en Haití, más que la propia fuerza de la ONU. Los términos del acuerdo bilateral con Haití no se han publicado.",
+    },
+    {
+      q: "¿Apoya Estados Unidos el despliegue salvadoreño?",
+      a: "El presidente Trump le dijo a Bukele el 27 de octubre que «hiciera lo que tuviera que hacer» y afirmó que Estados Unidos no aportaría equipo. El Comando Sur de Estados Unidos trasladó tropas salvadoreñas a Haití. Bukele dice que El Salvador cubre alrededor del noventa por ciento del costo.",
+    },
+    {
+      q: "¿Por qué los vuelos de deportación de Estados Unidos aterrizan en Cap-Haïtien y no en Puerto Príncipe?",
+      a: "La FAA prohíbe los vuelos estadounidenses a Puerto Príncipe desde que las pandillas dispararon contra dos aviones de pasajeros en noviembre de 2024; la prohibición se ha prorrogado hasta marzo de 2027. Desde el fin del TPS en 2026, los vuelos de deportación aterrizan en Cap-Haïtien, en el norte, con entre 100 y 160 personas cada uno.",
+    },
+    {
+      q: "¿Cuántos haitianos perdieron el Estatus de Protección Temporal?",
+      a: "Unos 330.000. La Corte Suprema confirmó la terminación en junio de 2026.",
+    },
+    {
+      q: "¿Qué preocupaciones hay sobre la operación salvadoreña?",
+      a: "Víctimas civiles (al menos 26 según un recuento al 11 de noviembre), reglas de enfrentamiento y cadena de mando no divulgadas, testimonios de vecinos usados como escudos humanos en Carrefour, evacuaciones masivas sin plan, y llamados de Amnistía Internacional y de funcionarios de la ONU en Haití a publicar el acuerdo e investigar los ataques aéreos.",
+    },
+    {
+      q: "¿Quién es Jacques M. Jean?",
+      a: "Un fundador y tecnólogo estadounidense nacido en Haití, que creció en Puerto Príncipe, Pilate y Ouanaminthe. Pasó 25 años construyendo sistemas tecnológicos en 15 países, es CEO de TechFides y fundó tres bibliotecas públicas en el norte de Haití.",
+    },
+  ],
+};
