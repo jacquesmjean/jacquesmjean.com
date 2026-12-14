@@ -26,7 +26,7 @@ export default function Nav({
     { href: p("/story"), label: messages.story },
     { href: p("/ventures"), label: messages.ventures },
     { href: p("/perspectives"), label: messages.perspectives },
-    { href: "/podcast", label: "Kontroversia" },
+    { href: p("/podcast"), label: "Kontroversia" },
     { href: p("/speaking"), label: messages.speaking },
     { href: p("/contact"), label: messages.contact },
   ];
