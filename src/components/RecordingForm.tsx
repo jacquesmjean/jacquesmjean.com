@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import type { Locale } from "@/i18n/locales";
 import { READERS_API, readersHeaders } from "@/lib/readers";
 import { inviteCopy } from "@/data/podcast-invite";
+import { RELEASE_VERSION } from "@/data/release-terms";
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -52,6 +53,10 @@ export default function RecordingForm({ locale, source }: { locale: Locale; sour
       setProblem(t.past);
       return;
     }
+    if (fd.get("release") !== "yes") {
+      setProblem(t.releaseRequired);
+      return;
+    }
     const { timezone, ref } = context();
     const payload = {
       name: get("name"),
@@ -66,6 +71,8 @@ export default function RecordingForm({ locale, source }: { locale: Locale; sour
       topic: get("topic") || null,
       notes: get("notes") || null,
       ref,
+      release_accepted: true,
+      release_version: RELEASE_VERSION,
       locale,
       source_path: source.slice(0, 300),
     };
@@ -160,6 +167,19 @@ export default function RecordingForm({ locale, source }: { locale: Locale; sour
         <label>
           Company website
           <input name="company_website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
+      <div className="sm:col-span-2 rounded-lg border border-accent-soft/30 bg-paper/[0.03] p-5">
+        <label className="flex items-start gap-3 text-[15px] text-paper/90">
+          <input type="checkbox" name="release" value="yes" required className="mt-1 h-4 w-4 accent-[#C9A96E]" />
+          <span>
+            {t.fReleasePre}
+            <a href="/podcast/release/?view=terms" target="_blank" rel="noopener" className="font-medium text-accent-soft underline underline-offset-4 hover:text-paper">
+              {t.fReleaseLink}
+            </a>
+            {t.fReleasePost} *
+            <span className="mt-1 block text-xs text-paper/50">{t.releaseNote}</span>
+          </span>
         </label>
       </div>
       <div className="sm:col-span-2">

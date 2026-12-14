@@ -65,6 +65,7 @@ const sources = [
       ["Guest", r.name], ["Email", r.email], ["Phone / WhatsApp", r.phone],
       ["Format", r.format === "in-person" ? `In person${r.city ? `, ${r.city}` : ""}` : "Remote, on video"],
       ["Guest time zone", r.timezone], ["Invite ref", r.ref], ["Notes", r.notes],
+      ["Guest release", r.release_accepted ? `Accepted on the invite page (version ${r.release_version}, ${fmt(r.created_at, CT)})` : "Not accepted"],
     ],
     extraHtml: (r) => {
       const slots = [r.slot1, r.slot2, r.slot3].filter(Boolean);
