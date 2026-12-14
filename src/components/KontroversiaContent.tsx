@@ -4,6 +4,8 @@ import Footer from "@/components/Footer";
 import SubscribeForm from "@/components/SubscribeForm";
 import { getMessages, locales, type Locale } from "@/i18n";
 import { podcastCopy } from "@/data/podcast-copy";
+import { guestCopy } from "@/data/podcast-guest";
+import GuestForm from "@/components/GuestForm";
 
 const SITE = "https://jacquesmjean.com";
 
@@ -29,9 +31,10 @@ export function podcastPath(locale: Locale): string {
 export default function KontroversiaContent({ locale = "en" }: { locale?: Locale }) {
   const m = getMessages(locale);
   const c = podcastCopy[locale];
+  const g = guestCopy[locale];
   const en = podcastCopy.en;
   const PAGE = `${SITE}${podcastPath(locale).replace(/\/$/, "")}`;
-  const NOMINATE = `mailto:engage@jacquesmjean.com?subject=${encodeURIComponent(c.nominateSubject)}`;
+  const NOMINATE = "#story";
   const base = locale === "en" ? "" : `/${locale}`;
   const alternates = Object.fromEntries(locales.map((l) => [l, podcastPath(l)]));
   const essayLinks = essays.map((e, i) => {
@@ -110,7 +113,7 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
               href={NOMINATE}
               className="rounded-md border border-paper/30 px-6 py-3 text-sm font-medium text-paper transition-colors hover:border-accent-soft hover:text-accent-soft"
             >
-              {c.ctaNominate}
+              {g.navLabel}
             </a>
             <span className="text-xs uppercase tracking-[0.2em] text-paper/50">
               {c.launch}
@@ -231,6 +234,32 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* Tell your story */}
+      <section id="story" className="scroll-mt-20 border-t border-paper/10">
+        <div className="mx-auto grid max-w-6xl gap-14 px-6 py-24 md:grid-cols-[1fr_1.4fr] md:py-32">
+          <div>
+            <div className="text-[11px] font-medium uppercase tracking-[0.3em] text-accent-soft">
+              {g.eyebrow}
+            </div>
+            <h2 className="mt-5 font-display text-3xl font-medium leading-tight text-paper md:text-5xl">
+              {g.title}
+            </h2>
+            <p className="mt-6 text-lg leading-relaxed text-paper/75">{g.intro}</p>
+            <ul className="mt-10 space-y-6">
+              {g.lookFor.map((item) => (
+                <li key={item.title} className="border-t border-paper/15 pt-5">
+                  <div className="font-display text-xl text-paper">{item.title}</div>
+                  <p className="mt-1 text-base text-paper/65">{item.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="relative">
+            <GuestForm locale={locale} source={podcastPath(locale)} />
+          </div>
         </div>
       </section>
 
