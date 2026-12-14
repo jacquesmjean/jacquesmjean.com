@@ -32,6 +32,11 @@ export type InviteCopy = {
   error: string;
   required: string;
   past: string;
+  fReleasePre: string;
+  fReleaseLink: string;
+  fReleasePost: string;
+  releaseNote: string;
+  releaseRequired: string;
   privacy: string;
 };
 
@@ -77,6 +82,11 @@ const en: InviteCopy = {
   error: "Something went wrong. Please try again, or write to engage@jacquesmjean.com.",
   required: "Please add your name, email, and at least one time.",
   past: "Please choose times in the future.",
+  fReleasePre: 'I have read and agree to the ',
+  fReleaseLink: 'Kontroversia guest release',
+  fReleasePost: '.',
+  releaseNote: 'It opens in a new tab. The English version controls.',
+  releaseRequired: 'Please read and accept the guest release to continue.',
   privacy: "Your details are only used to schedule and record your episode.",
 };
 
@@ -122,6 +132,11 @@ const fr: InviteCopy = {
   error: "Une erreur est survenue. Réessayez, ou écrivez à engage@jacquesmjean.com.",
   required: "Merci d'indiquer votre nom, votre e-mail et au moins un créneau.",
   past: "Merci de choisir des créneaux à venir.",
+  fReleasePre: "J'ai lu et j'accepte la ",
+  fReleaseLink: 'décharge invité Kontroversia',
+  fReleasePost: '.',
+  releaseNote: "Elle s'ouvre dans un nouvel onglet, en anglais. La version anglaise fait foi.",
+  releaseRequired: "Merci de lire et d'accepter la décharge invité pour continuer.",
   privacy: "Vos informations servent uniquement à planifier et enregistrer votre épisode.",
 };
 
@@ -167,6 +182,11 @@ const ht: InviteCopy = {
   error: "Yon pwoblèm rive. Eseye ankò, oswa ekri engage@jacquesmjean.com.",
   required: "Tanpri mete non ou, imèl ou ak omwen yon lè.",
   past: "Tanpri chwazi lè ki poko pase.",
+  fReleasePre: 'Mwen li epi mwen dakò ak ',
+  fReleaseLink: 'dokiman otorizasyon envite Kontroversia a',
+  fReleasePost: '.',
+  releaseNote: 'Li louvri nan yon lòt onglè, an anglè. Se vèsyon anglè a ki konte.',
+  releaseRequired: 'Tanpri li epi aksepte dokiman otorizasyon an pou w kontinye.',
   privacy: "Enfòmasyon ou yo sèvi sèlman pou planifye ak anrejistre epizòd ou a.",
 };
 
@@ -212,6 +232,11 @@ const es: InviteCopy = {
   error: "Algo salió mal. Inténtalo de nuevo o escribe a engage@jacquesmjean.com.",
   required: "Indica tu nombre, correo y al menos un horario.",
   past: "Elige horarios futuros.",
+  fReleasePre: 'He leído y acepto la ',
+  fReleaseLink: 'autorización de invitado de Kontroversia',
+  fReleasePost: '.',
+  releaseNote: 'Se abre en una pestaña nueva, en inglés. Prevalece la versión en inglés.',
+  releaseRequired: 'Lee y acepta la autorización de invitado para continuar.',
   privacy: "Tus datos solo se usan para agendar y grabar tu episodio.",
 };
 
@@ -257,6 +282,11 @@ const pt: InviteCopy = {
   error: "Algo deu errado. Tente de novo ou escreva para engage@jacquesmjean.com.",
   required: "Informe seu nome, e-mail e pelo menos um horário.",
   past: "Escolha horários no futuro.",
+  fReleasePre: 'Li e aceito a ',
+  fReleaseLink: 'autorização de convidado do Kontroversia',
+  fReleasePost: '.',
+  releaseNote: 'Abre em uma nova aba, em inglês. Prevalece a versão em inglês.',
+  releaseRequired: 'Leia e aceite a autorização de convidado para continuar.',
   privacy: "Seus dados são usados só para agendar e gravar o seu episódio.",
 };
 

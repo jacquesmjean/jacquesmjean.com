@@ -3,6 +3,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import {
   RELEASE_FUNCTION,
+  RELEASE_VERSION,
   releaseSummary,
   releaseTerms,
   formatLongDate,
@@ -23,13 +24,36 @@ export default function ReleaseSign() {
   const [anonymous, setAnonymous] = useState(false);
   const [sending, setSending] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
+  const [readOnly, setReadOnly] = useState(false);
 
   useEffect(() => {
     let t = "";
+    let view = "";
     try {
-      t = new URLSearchParams(window.location.search).get("t") ?? "";
+      const q = new URLSearchParams(window.location.search);
+      t = q.get("t") ?? "";
+      view = q.get("view") ?? "";
     } catch {
       /* no token */
+    }
+    if (!t && view === "terms") {
+      queueMicrotask(() => {
+        setRec({
+          created_at: new Date().toISOString(),
+          guest_name: "",
+          episode: null,
+          recording_date: null,
+          recording_place: null,
+          terms_version: RELEASE_VERSION,
+          signed_at: null,
+          signed_name: null,
+          anonymous: null,
+          voided_at: null,
+        });
+        setReadOnly(true);
+        setLoad("ready");
+      });
+      return;
     }
     if (!/^[a-f0-9]{48}$/.test(t)) {
       queueMicrotask(() => setLoad("missing"));
@@ -184,6 +208,20 @@ export default function ReleaseSign() {
                     </button>
                     <span className="text-sm text-[#5B6474]">Thank you. A copy stays on file with Kontroversia.</span>
                   </div>
+                </div>
+              ) : readOnly ? (
+                <div>
+                  <p className={`${serif} text-xl text-[#0F1E33]`}>
+                    You accept this release when you tick the box on your invitation page. Jacques may also send you a personal copy to sign.
+                  </p>
+                  <p className="mt-3 text-xs text-[#8A8F99]">Release version {rec.terms_version}</p>
+                  <button
+                    type="button"
+                    onClick={() => window.print()}
+                    className="no-print mt-8 rounded-md border border-[#0F1E33]/30 px-6 py-3 text-sm font-semibold text-[#0F1E33] transition-colors hover:border-[#8A6A35] hover:text-[#8A6A35]"
+                  >
+                    Print or save as PDF
+                  </button>
                 </div>
               ) : rec.voided_at ? null : (
                 <form onSubmit={sign} className="no-print">
