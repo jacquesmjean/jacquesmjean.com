@@ -48,6 +48,7 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
   const family = [
     { label: m.nav.perspectives, href: `${base}/perspectives/`, external: false },
     { label: "TechFides", href: "https://techfides.com", external: true },
+    { label: "Levoila", href: "https://levoila.org", external: true },
     { label: "YourLifeInSeconds", href: "https://yourlifeinseconds.com", external: true },
     { label: "Essential Goody", href: "https://essentialgoody.com", external: true },
   ];
