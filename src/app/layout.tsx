@@ -76,6 +76,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* kontroversia.com is the podcast's short address: send it to /podcast. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'if(/(^|\\.)kontroversia\\.com$/.test(location.hostname))location.replace("https://jacquesmjean.com/podcast/");',
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"

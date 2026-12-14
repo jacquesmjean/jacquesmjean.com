@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "kontroversia.com" }],     "destination": "https://jacquesmjean.com/podcast", "permanent": false },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.kontroversia.com" }], "destination": "https://jacquesmjean.com/podcast", "permanent": false },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "kontroversia.com" }],     "destination": "https://jacquesmjean.com/podcast/", "statusCode": 307 },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.kontroversia.com" }], "destination": "https://jacquesmjean.com/podcast/", "statusCode": 307 },
     { "source": "/about",                 "destination": "/#story",     "statusCode": 301 },
     { "source": "/about/",                "destination": "/#story",     "statusCode": 301 },
     { "source": "/advisory",              "destination": "/#techfides", "statusCode": 301 },
