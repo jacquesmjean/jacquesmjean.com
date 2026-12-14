@@ -82,3 +82,11 @@ section[id] {
   .kv-marquee > div + div { display: none; }
   .kv-marquee > div { flex-shrink: 1; width: 100%; flex-wrap: wrap; justify-content: center; row-gap: 0.5rem; padding: 0 1rem; }
 }
+
+/* Kontroversia guest release: print as a clean document */
+@media print {
+  .no-print { display: none !important; }
+  .release-page { background: #fff !important; padding: 0 !important; }
+  .release-sheet { box-shadow: none !important; max-width: none !important; }
+  @page { margin: 12mm; }
+}
