@@ -1,4 +1,4 @@
-// Emails each new speaking request, Kontroversia story, and recording booking to Jacques, then marks it notified.
+// Emails each new speaking request, Kontroversia story, recording booking, and signed release to Jacques, then marks it notified.
 // Runs on a schedule from .github/workflows/notify-bookings.yml.
 // Env: RESEND_API_KEY, SUPABASE_SERVICE_ROLE_KEY, optional NOTIFY_TO.
 
@@ -42,6 +42,21 @@ const sources = [
     ],
   },
   {
+    table: "guest_releases",
+    filter: "&signed_at=not.is.null",
+    title: "A Kontroversia guest signed the release",
+    subject: (r) => `Release signed: ${r.signed_name}${r.episode ? ` (${r.episode})` : ""}`,
+    body: "episode",
+    replyTo: (r) => r.guest_email,
+    fields: (r) => [
+      ["Guest", r.guest_name], ["Signed as", r.signed_name], ["Signed", fmt(r.signed_at, CT)],
+      ["Anonymous", r.anonymous ? "Yes, wants no name or identifying details" : "No"],
+      ["Episode", r.episode], ["Recording", [r.recording_date, r.recording_place].filter(Boolean).join(", ")],
+      ["Signed copy", `https://jacquesmjean.com/podcast/release/?t=${r.token}`],
+      ["All releases", "https://jacquesmjean.com/podcast/releases/"],
+    ],
+  },
+  {
     table: "recording_requests",
     title: "Kontroversia guest picked recording times",
     subject: (r) => `Kontroversia recording: ${r.name}, ${fmt(r.slot1, CT)}`,
@@ -81,7 +96,7 @@ ${slots.map((iso, i) => {
 ];
 
 for (const src of sources) {
-  const res = await fetch(`${API}/${src.table}?notified_at=is.null&order=created_at.asc&limit=20`, { headers: db });
+  const res = await fetch(`${API}/${src.table}?notified_at=is.null${src.filter ?? ""}&order=created_at.asc&limit=20`, { headers: db });
   if (!res.ok) throw new Error(`Read ${src.table} failed: ${res.status} ${await res.text()}`);
   const rows = await res.json();
   console.log(`${src.table}: ${rows.length} new`);
@@ -93,12 +108,12 @@ ${lines.map(([k, v]) => `<tr><td style="color:#666;vertical-align:top">${esc(k)}
 </table>
 ${src.extraHtml ? src.extraHtml(r) : ""}
 ${r[src.body] ? `<p style="font-family:Arial,sans-serif;font-size:14px;white-space:pre-wrap;border-left:3px solid #C9A96E;padding-left:12px">${esc(r[src.body])}</p>` : ""}
-<p style="font-family:Arial,sans-serif;font-size:13px;color:#666">Reply to this email to answer ${esc(r.name)} directly.</p>`;
+${r.name ? `<p style="font-family:Arial,sans-serif;font-size:13px;color:#666">Reply to this email to answer ${esc(r.name)} directly.</p>` : ""}`;
     const text = `${lines.map(([k, v]) => `${k}: ${v}`).join("\n")}${src.extraText ? `\n\n${src.extraText(r)}` : ""}\n\n${r[src.body] ?? ""}`;
     const send = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${RESEND_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from: FROM, to: TO, reply_to: r.email, subject: src.subject(r), html, text }),
+      body: JSON.stringify({ from: FROM, to: TO, ...((src.replyTo ? src.replyTo(r) : r.email) ? { reply_to: src.replyTo ? src.replyTo(r) : r.email } : {}), subject: src.subject(r), html, text }),
     });
     if (!send.ok) {
       console.error(`Email failed for ${src.table} ${r.id}: ${send.status} ${await send.text()}`);
