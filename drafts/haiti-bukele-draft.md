@@ -82,7 +82,7 @@ And there is a question underneath all of it that no army can answer.
 
 The gangs did not arm themselves. The weapons come through the Dominican Republic and from the United States. The money comes from somewhere, and for ten years nobody in power has named where. The young men in the street with rifles are my countrymen, used as puppets and given ammunition to kill each other. That is not our culture. That was done to us.
 
-My family learned how deep it goes. My father went to a bank in Haiti to withdraw money. Two miles down the road, men stopped his car at gunpoint and demanded it back. Not some money. The amount. They knew exactly how much he had taken out. He was shot. He survived, and he is still with us today.
+My family learned how deep it goes. About ten years ago, my father went to a bank in downtown Port-au-Prince to withdraw money. Two miles down the road, men stopped his car at gunpoint and demanded it back. Not some money. The amount. They knew exactly how much he had taken out. He was shot. He survived, and he is still with us today.
 
 Think about what that means. Someone inside that bank picked up a phone before my father reached his car. The gangs are not only in the street. They are at the counter, in the back office, on a payroll somewhere above the men holding the guns.
 
