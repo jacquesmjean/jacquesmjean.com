@@ -5,6 +5,7 @@ import SubscribeForm from "@/components/SubscribeForm";
 import { getMessages, locales, type Locale } from "@/i18n";
 import { podcastCopy } from "@/data/podcast-copy";
 import { guestCopy } from "@/data/podcast-guest";
+import { PODCAST_SOCIAL, FOLLOW_LABEL } from "@/data/podcast-social";
 import GuestForm from "@/components/GuestForm";
 
 const SITE = "https://jacquesmjean.com";
@@ -53,6 +54,8 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
     { label: "Essential Goody", href: "https://essentialgoody.com", external: true },
   ];
 
+  const social = PODCAST_SOCIAL.filter((x) => x.live);
+
   const series = {
     "@context": "https://schema.org",
     "@type": "PodcastSeries",
@@ -65,6 +68,7 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
     image: `${SITE}/images/podcast/kontroversia-og.jpg`,
     author: { "@id": `${SITE}/#jacques` },
     publisher: { "@id": `${SITE}/#jacques` },
+    sameAs: ["https://kontroversia.com", ...social.map((x) => x.url)],
   };
 
   return (
@@ -319,6 +323,33 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
           </p>
         </div>
       </section>
+
+      {/* Follow */}
+      {social.length > 0 && (
+        <section className="border-t border-paper/10">
+          <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-6 py-12 text-center">
+            <div className="text-[11px] font-medium uppercase tracking-[0.3em] text-accent-soft">
+              {FOLLOW_LABEL[locale] ?? FOLLOW_LABEL.en}
+            </div>
+            <nav aria-label={FOLLOW_LABEL[locale] ?? FOLLOW_LABEL.en} className="flex flex-wrap items-center justify-center gap-x-3 gap-y-3">
+              {social.map((x, i) => (
+                <span key={x.name} className="flex items-center gap-3">
+                  {i > 0 && <span aria-hidden="true" className="text-[8px] text-accent-soft/50">◆</span>}
+                  <a
+                    href={x.url}
+                    target="_blank"
+                    rel="noreferrer me"
+                    className="font-display text-lg text-paper/85 transition-colors hover:text-accent-soft"
+                  >
+                    {x.name}
+                  </a>
+                </span>
+              ))}
+            </nav>
+            <div className="text-xs tracking-[0.2em] text-paper/40">@kontroversiashow</div>
+          </div>
+        </section>
+      )}
 
       {/* Family */}
       <section className="border-t border-paper/10">
