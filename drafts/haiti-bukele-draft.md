@@ -10,7 +10,7 @@
 
 In November, thousands of Haitians walked through the streets of Port-au-Prince to thank Nayib Bukele.
 
-Think about that for a moment. A country that threw out Napoleon's army, that helped Bolívar free much of Latin America from Spain, that has spent two centuries refusing to be governed from outside, marched in gratitude for a foreign military on its soil. Some of those marches were coerced by gangs, the reporting says. Most were not. I keep in touch with people at home. They were not coerced. They were tired.
+Think about that for a moment. A country that threw out Napoleon's army. That, by doing so, helped make the Louisiana Purchase possible and doubled the size of the United States. That helped Bolívar free much of Latin America from Spain. A country that has spent two centuries refusing to be governed from outside marched in gratitude for a foreign military on its soil. Some of those marches were coerced by gangs, the reporting says. Most were not. I keep in touch with people at home. They were not coerced. They were tired.
 
 Twenty thousand dead in five years. Three hundred thousand displaced in the capital alone. Women raped by the hundreds. Schools shut. Businesses burned. Families who fled the city for the countryside and found the gangs following them up the road. Ten years of United Nations missions, Kenyan police, international conferences, and billions of dollars that somehow never reached the street where the shooting was.
 

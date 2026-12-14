@@ -8,7 +8,7 @@ Post: Monday, December 14, 8:00 AM Central. Let LinkedIn pull the card (the scho
 
 Last month, thousands of Haitians marched through Port-au-Prince to thank a foreign president.
 
-The country that threw out Napoleon's army, that helped Bolívar free much of Latin America, marched in gratitude for Salvadoran soldiers on its soil.
+The country that threw out Napoleon's army. That helped make the Louisiana Purchase possible and doubled the size of the United States. That helped Bolívar free much of Latin America. It marched in gratitude for Salvadoran soldiers on its soil.
 
 I watched from Texas with two feelings at once. Relief. And a question I could not put down: why El Salvador, and what did it cost?
 
