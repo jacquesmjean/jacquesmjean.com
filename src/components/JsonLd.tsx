@@ -115,6 +115,8 @@ export default function JsonLd({ locale }: { locale: Locale }) {
     ],
     sameAs: [
       "https://www.linkedin.com/in/jacques-m-jean",
+      "https://jacquesmjean.substack.com",
+      "https://substack.com/@jacquesmjean",
       "https://techfides.com",
       "https://levoila.org",
       "https://x.com/jacquesmjean",
