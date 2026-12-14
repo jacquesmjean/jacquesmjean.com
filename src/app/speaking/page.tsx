@@ -1,6 +1,7 @@
 import SpeakingContent from "@/components/SpeakingContent";
 import { getMessages, locales, localeHref } from "@/i18n";
 import type { Metadata } from "next";
+import { bookingCopy } from "@/data/speaking-booking";
 
 const SITE = "https://jacquesmjean.com";
 
@@ -12,15 +13,15 @@ function speakingUrl(locale: string): string {
 export function generateMetadata(): Metadata {
   const m = getMessages("en");
   return {
-    title: m.speaking.metaTitle,
-    description: m.speaking.metaDescription,
+    title: bookingCopy["en"].metaTitle,
+    description: bookingCopy["en"].metaDescription,
     alternates: {
       canonical: speakingUrl("en"),
       languages: Object.fromEntries(locales.map((l) => [l, speakingUrl(l)])),
     },
     openGraph: {
-      title: m.speaking.metaTitle,
-      description: m.speaking.metaDescription,
+      title: bookingCopy["en"].metaTitle,
+      description: bookingCopy["en"].metaDescription,
       url: speakingUrl("en"),
       locale: "en_US",
       type: "profile",
