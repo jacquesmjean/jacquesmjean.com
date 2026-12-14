@@ -10,7 +10,7 @@
 
 In November, thousands of Haitians walked through the streets of Port-au-Prince to thank Nayib Bukele.
 
-Think about that for a moment. A country that threw out Napoleon's army, that has spent two centuries refusing to be governed from outside, marched in gratitude for a foreign military on its soil. Some of those marches were coerced by gangs, the reporting says. Most were not. I keep in touch with people at home. They were not coerced. They were tired.
+Think about that for a moment. A country that threw out Napoleon's army, that helped Bolívar free much of Latin America from Spain, that has spent two centuries refusing to be governed from outside, marched in gratitude for a foreign military on its soil. Some of those marches were coerced by gangs, the reporting says. Most were not. I keep in touch with people at home. They were not coerced. They were tired.
 
 Twenty thousand dead in five years. Three hundred thousand displaced in the capital alone. Women raped by the hundreds. Schools shut. Businesses burned. Families who fled the city for the countryside and found the gangs following them up the road. Ten years of United Nations missions, Kenyan police, international conferences, and billions of dollars that somehow never reached the street where the shooting was.
 
@@ -74,7 +74,7 @@ By November 11, more than a hundred people had been killed in the Salvadoran ope
 
 Nobody knows the rules of engagement. Nobody knows who the Salvadoran commanders answer to. Nobody knows what happens to a Haitian who is captured, or where he goes. In El Salvador, we know where they go.
 
-I say this as someone who wants the gangs gone more than any editorial writer in New York. The Haitian people have earned the right to ask who is shooting on their behalf, under what law, and what was promised in their name. Gratitude and accountability are not opposites. My mother held both at once every day of her life.
+I say this as someone who wants the gangs gone more than any editorial writer in New York. The Haitian people have earned the right to ask who is shooting on their behalf, under what law, and what was promised in their name. Gratitude and accountability are not opposites.
 
 ## Who paid for the guns
 
@@ -82,9 +82,13 @@ And there is a question underneath all of it that no army can answer.
 
 The gangs did not arm themselves. The weapons come through the Dominican Republic and from the United States. The money comes from somewhere, and for ten years nobody in power has named where. The young men in the street with rifles are my countrymen, used as puppets and given ammunition to kill each other. That is not our culture. That was done to us.
 
+My family learned how deep it goes. My father went to a bank in Haiti to withdraw money. Two miles down the road, men stopped his car at gunpoint and demanded it back. Not some money. The amount. They knew exactly how much he had taken out. He was shot. He survived, and he is still with us today.
+
+Think about what that means. Someone inside that bank picked up a phone before my father reached his car. The gangs are not only in the street. They are at the counter, in the back office, on a payroll somewhere above the men holding the guns.
+
 The week after Thanksgiving, two senior members of Congress wrote to Secretaries Rubio, Hegseth, and Bessent to ask why the administration still had not sanctioned the political and business elite who finance Haiti's gangs. There was no answer that I have seen.
 
-You can kill every gang leader in Port-au-Prince with a drone. If the people who paid them are still at their dinner tables in Pétion-Ville and Miami, the next ones are already being recruited. Clearing the street is the beginning. Dragging the financiers into a courtroom is the job.
+You can kill every gang leader in Port-au-Prince with a drone. If the people who paid them are still at their dinner tables in Pétion-Ville, Miami, and Washington, DC, the next ones are already being recruited. Clearing the street is the beginning. Dragging the financiers into a courtroom is the job.
 
 ## What I hear from home
 
@@ -126,7 +130,7 @@ Roughly 330,000. The Supreme Court upheld the termination in June 2026.
 Civilian casualties (at least 26 by one count as of November 11), undisclosed rules of engagement and chain of command, reports of residents used as human shields in Carrefour, mass evacuations without a plan, and calls from Amnesty International and UN officials in Haiti to publish the agreement and investigate airstrikes.
 
 **Who is Jacques M. Jean?**
-A Haitian born American founder and technologist who grew up in Ouanaminthe and Pilate. He spent 25 years building technology systems in 15 countries, is CEO of TechFides, and founded three public libraries in northern Haiti.
+A Haitian born American founder and technologist who grew up in Port-au-Prince, Pilate, and Ouanaminthe. He spent 25 years building technology systems in 15 countries, is CEO of TechFides, and founded three public libraries in northern Haiti.
 
 ## Sources
 
