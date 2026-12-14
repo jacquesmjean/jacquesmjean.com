@@ -93,7 +93,7 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
             {c.intro}
           </p>
           <p className="mt-6 text-[11px] font-medium uppercase tracking-[0.28em] text-accent-soft/80">
-            Dallas · Port-au-Prince · Libreville · São&nbsp;Paulo · Prague · Guadalajara · Houston
+            Dallas · Houston · Mexico&nbsp;City · Guadalajara · Port-au-Prince · São&nbsp;Paulo · London · Paris · Prague · Libreville · Beijing
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
