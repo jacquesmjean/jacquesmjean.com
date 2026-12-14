@@ -66,9 +66,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  const podcast: MetadataRoute.Sitemap = [
-    { url: `${baseUrl}/podcast`, lastModified: now, priority: 0.8 },
-  ];
+  const podcastUrl = (l: string) => (l === "en" ? `${baseUrl}/podcast` : `${baseUrl}/${l}/podcast`);
+  const podcast: MetadataRoute.Sitemap = locales.map((l) => ({
+    url: podcastUrl(l),
+    lastModified: now,
+    priority: l === "en" ? 0.8 : 0.7,
+    alternates: { languages: Object.fromEntries(locales.map((x) => [x, podcastUrl(x)])) },
+  }));
 
   return [...home, ...speaking, ...podcast, ...localizedPages, ...articlePages];
 }
