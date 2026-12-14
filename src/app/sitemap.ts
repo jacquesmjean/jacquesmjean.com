@@ -66,5 +66,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  return [...home, ...speaking, ...localizedPages, ...articlePages];
+  const podcast: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/podcast`, lastModified: now, priority: 0.8 },
+  ];
+
+  return [...home, ...speaking, ...podcast, ...localizedPages, ...articlePages];
 }
