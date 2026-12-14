@@ -1,4 +1,4 @@
-name: Notify speaking requests and Kontroversia stories
+name: Notify speaking requests and Kontroversia stories and bookings
 
 on:
   schedule:

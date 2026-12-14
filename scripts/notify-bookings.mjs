@@ -1,4 +1,4 @@
-// Emails each new speaking request and Kontroversia story to Jacques, then marks it notified.
+// Emails each new speaking request, Kontroversia story, and recording booking to Jacques, then marks it notified.
 // Runs on a schedule from .github/workflows/notify-bookings.yml.
 // Env: RESEND_API_KEY, SUPABASE_SERVICE_ROLE_KEY, optional NOTIFY_TO.
 
@@ -14,6 +14,21 @@ const db = { apikey: SUPABASE_SERVICE_ROLE_KEY, Authorization: `Bearer ${SUPABAS
 
 const esc = (v) => String(v ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
+
+const CT = "America/Chicago";
+const fmt = (iso, tz) =>
+  new Date(iso).toLocaleString("en-US", { timeZone: tz, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+const gstamp = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+function calendarLinks(r, iso) {
+  const start = new Date(iso);
+  const end = new Date(start.getTime() + 60 * 60 * 1000);
+  const title = `Kontroversia recording with ${r.name}`;
+  const details = `Kontroversia recording, about 60 minutes. ${r.format === "in-person" ? `In person${r.city ? ` in ${r.city}` : ""}.` : "Remote, on video."}${r.phone ? ` Phone/WhatsApp: ${r.phone}.` : ""}`;
+  const google = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${gstamp(start)}/${gstamp(end)}&details=${encodeURIComponent(details)}&add=${encodeURIComponent(r.email)}`;
+  const outlook = `https://outlook.office.com/calendar/0/deeplink/compose?subject=${encodeURIComponent(title)}&startdt=${encodeURIComponent(start.toISOString())}&enddt=${encodeURIComponent(end.toISOString())}&body=${encodeURIComponent(details)}&to=${encodeURIComponent(r.email)}`;
+  return { google, outlook };
+}
+
 const sources = [
   {
     table: "speaking_requests",
@@ -25,6 +40,29 @@ const sources = [
       ["Event", r.event_name], ["Date", r.event_date], ["Location", r.location], ["Format", r.format],
       ["Audience", r.audience_size], ["Topic", r.topic], ["Budget", r.budget],
     ],
+  },
+  {
+    table: "recording_requests",
+    title: "Kontroversia guest picked recording times",
+    subject: (r) => `Kontroversia recording: ${r.name}, ${fmt(r.slot1, CT)}`,
+    body: "topic",
+    fields: (r) => [
+      ["Guest", r.name], ["Email", r.email], ["Phone / WhatsApp", r.phone],
+      ["Format", r.format === "in-person" ? `In person${r.city ? `, ${r.city}` : ""}` : "Remote, on video"],
+      ["Guest time zone", r.timezone], ["Invite ref", r.ref], ["Notes", r.notes],
+    ],
+    extraHtml: (r) => {
+      const slots = [r.slot1, r.slot2, r.slot3].filter(Boolean);
+      return `<h3 style="font-family:Georgia,serif;margin-top:20px">Pick one, it lands on your calendar and invites ${esc(r.name)}</h3>
+<table cellpadding="8" style="font-family:Arial,sans-serif;font-size:14px;border-collapse:collapse">
+${slots.map((iso, i) => {
+  const l = calendarLinks(r, iso);
+  return `<tr><td><b>Option ${i + 1}</b></td><td>${esc(fmt(iso, CT))}${r.timezone && r.timezone !== CT ? `<br><span style="color:#666">${esc(fmt(iso, r.timezone))} for the guest</span>` : ""}</td><td><a href="${l.google}">Google Calendar</a> &nbsp;·&nbsp; <a href="${l.outlook}">Outlook</a></td></tr>`;
+}).join("\n")}
+</table>`;
+    },
+    extraText: (r) =>
+      [r.slot1, r.slot2, r.slot3].filter(Boolean).map((iso, i) => `Option ${i + 1}: ${fmt(iso, CT)}\n  Google: ${calendarLinks(r, iso).google}\n  Outlook: ${calendarLinks(r, iso).outlook}`).join("\n"),
   },
   {
     table: "guest_requests",
@@ -53,9 +91,10 @@ for (const src of sources) {
 <table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px;border-collapse:collapse">
 ${lines.map(([k, v]) => `<tr><td style="color:#666;vertical-align:top">${esc(k)}</td><td>${esc(v)}</td></tr>`).join("\n")}
 </table>
-<p style="font-family:Arial,sans-serif;font-size:14px;white-space:pre-wrap;border-left:3px solid #C9A96E;padding-left:12px">${esc(r[src.body])}</p>
+${src.extraHtml ? src.extraHtml(r) : ""}
+${r[src.body] ? `<p style="font-family:Arial,sans-serif;font-size:14px;white-space:pre-wrap;border-left:3px solid #C9A96E;padding-left:12px">${esc(r[src.body])}</p>` : ""}
 <p style="font-family:Arial,sans-serif;font-size:13px;color:#666">Reply to this email to answer ${esc(r.name)} directly.</p>`;
-    const text = `${lines.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n${r[src.body]}`;
+    const text = `${lines.map(([k, v]) => `${k}: ${v}`).join("\n")}${src.extraText ? `\n\n${src.extraText(r)}` : ""}\n\n${r[src.body] ?? ""}`;
     const send = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${RESEND_API_KEY}`, "Content-Type": "application/json" },
