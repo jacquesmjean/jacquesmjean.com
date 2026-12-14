@@ -38,3 +38,37 @@ En français : https://jacquesmjean.com/fr/perspectives/the-only-army-that-came-
 
 Mwen ekri sou sòlda Salvadoryen yo ann Ayiti: rekonesans, akò sekrè a, ak sa sa koute. Ak istwa papa m. 10 minit. An fransè tou.
 https://jacquesmjean.com/fr/perspectives/the-only-army-that-came-haiti-bukele/
+
+---
+
+## Personal version (leads with your father)
+
+About ten years ago, my father withdrew money at a bank in downtown Port-au-Prince.
+
+Two miles later, men stopped his car at gunpoint. They did not ask for money. They asked for the amount. They knew exactly how much he had taken out.
+
+He was shot. He survived. He is still with us.
+
+I think about that every time someone calls Haiti's gangs a street problem. They are not. Someone inside that bank picked up a phone.
+
+This fall, El Salvador sent 2,000 soldiers to fight those gangs. Thousands of Haitians marched to thank Nayib Bukele. I understand why. My people needed to breathe.
+
+But nobody has published the deal. And 330,000 Haitians just lost their protected status in the United States, with deportation flights waiting on a capital airport that only a cleared city can reopen.
+
+The first Black republic. The first nation to abolish slavery for everyone. The country that helped make the Louisiana Purchase possible.
+
+Haiti was not at the table. Haiti was the table.
+
+I wrote what I think the deal was, what it is costing, and why gratitude and accountability are not opposites.
+
+https://jacquesmjean.com/perspectives/the-only-army-that-came-haiti-bukele/
+
+Available in English, Français, Kreyòl, and Español.
+
+---
+
+## First comment (personal version)
+
+Kreyòl: https://jacquesmjean.com/ht/perspectives/the-only-army-that-came-haiti-bukele/
+Français: https://jacquesmjean.com/fr/perspectives/the-only-army-that-came-haiti-bukele/
+Español: https://jacquesmjean.com/es/perspectives/the-only-army-that-came-haiti-bukele/
