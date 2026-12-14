@@ -807,3 +807,145 @@ export const threeDealsFr: ArticleTranslation = {
     },
   ],
 };
+
+/** French edition of "The Only Army That Came". */
+export const haitiFr: ArticleTranslation = {
+  eyebrow: "Perspectives · Haïti",
+  tag: "Haïti · Géopolitique",
+  title: "La seule armée qui est venue",
+  metaTitle: "La seule armée qui est venue : Bukele, Washington et Haïti | Jacques M. Jean",
+  metaDescription:
+    "Deux mille soldats salvadoriens combattent les gangs en Haïti, et des Haïtiens défilent pour remercier Nayib Bukele. Un Américain né en Haïti sur la gratitude, l'accord secret, l'arithmétique des expulsions qui se cache derrière, et ce que tout cela coûte.",
+  dek: "Deux mille soldats salvadoriens combattent les gangs dans mon pays, et des Haïtiens défilent pour remercier un président étranger. Je suis reconnaissant, et je suis inquiet. Personne ne nous a dit quel était l'accord. Voici ce que je crois qu'il était.",
+  summary:
+    "Deux mille soldats salvadoriens, un accord secret, 330 000 Haïtiens privés de leur statut protégé, et un aéroport où personne ne peut atterrir. Qui vient pour Haïti, et qui a signé le chèque.",
+  dateDisplay: "Décembre 2026",
+  readTime: "10 min de lecture",
+  keywords: [
+    "Bukele Haïti",
+    "troupes salvadoriennes Haïti",
+    "gangs Haïti 2026",
+    "expulsions Haïti TPS",
+    "aéroport Port-au-Prince interdiction FAA",
+    "Force de répression des gangs",
+    "avenir d'Haïti",
+  ],
+  heroCaption: "Les enfants pour qui les soldats dégagent la route.",
+  sections: [
+    {
+      heading: "La marche",
+      paragraphs: [
+        "En novembre, des milliers d'Haïtiens ont marché dans les rues de Port-au-Prince pour remercier Nayib Bukele.",
+        "Prenez un instant pour y penser. Un pays qui a chassé l'armée de Napoléon, qui a aidé Bolívar à libérer une grande partie de l'Amérique latine de l'Espagne, qui a passé deux siècles à refuser d'être gouverné de l'extérieur, a défilé pour remercier une armée étrangère sur son sol. Certaines de ces marches ont été imposées par les gangs, selon les reportages. La plupart non. Je reste en contact avec les gens au pays. On ne les a pas forcés. Ils étaient épuisés.",
+        "Vingt mille morts en cinq ans. Trois cent mille déplacés dans la seule capitale. Des femmes violées par centaines. Des écoles fermées. Des commerces incendiés. Des familles qui ont fui la ville pour la campagne et ont vu les gangs les suivre sur la route. Dix ans de missions des Nations unies, de policiers kényans, de conférences internationales, et des milliards de dollars qui, curieusement, ne sont jamais arrivés jusqu'à la rue où l'on tirait.",
+        "Puis un pays de six millions d'habitants, sans histoire en Haïti et sans raison évidente de s'en soucier, a envoyé deux mille soldats. Plus que la force de l'ONU elle-même. Ils ont débarqué en octobre. En novembre, ils avaient tué des chefs de gang avec des drones, repris le stade national et sécurisé la centrale électrique. En décembre, ils étaient à Carrefour.",
+        "Le peuple haïtien avait besoin de respirer. Quelqu'un l'a enfin laissé faire. Bien sûr qu'il a marché.",
+        "Je suis né en Haïti, et j'ai regardé ces marches depuis le Texas avec deux sentiments à la fois. Le premier était le soulagement, celui qu'on sent dans la poitrine. Le second était une question que je n'arrivais pas à lâcher. Pourquoi le Salvador ? Et à quel prix ?",
+      ],
+      figureCaption: "Ce pour quoi ils marchaient.",
+    },
+    {
+      heading: "Cela ne tient pas debout, jusqu'à ce que si",
+      paragraphs: [
+        "Sur le plan stratégique, la présence salvadorienne en Haïti n'a aucun sens.",
+        "Les deux pays n'ont ni frontière commune, ni commerce digne de ce nom, ni diaspora. Le parlement salvadorien avait autorisé un petit contingent médical pour la mission de l'ONU. Puis quatre techniciens aéronautiques salvadoriens ont été enlevés à Croix-des-Bouquets le 18 octobre, et en une semaine Bukele avait déployé une brigade entière sur le terrain. Il dit qu'ils sont là pour ramener les quatre hommes, et que son armée partira le jour où ils seront rendus vivants. Le président des États-Unis a laissé entendre qu'ils étaient peut-être déjà morts. La plupart des gens à qui je parle le croient.",
+        "Personne n'envoie deux mille soldats à travers la Caraïbe pour récupérer quatre hommes. On les envoie parce qu'on l'a décidé, et les quatre fournissent une raison que le public peut comprendre.",
+        "Alors, qu'est-ce qui a été décidé, et par qui ?",
+        "Les termes de l'accord entre Haïti et le Salvador n'ont pas été publiés. Le vice-président Félix Ulloa dit qu'ils seront rendus publics « lorsque les conditions diplomatiques le permettront ». Ulloa, je dois le préciser, n'est pas un inconnu dans mon pays : il a dirigé pendant des années le bureau du National Democratic Institute en Haïti. Il sait exactement où sont enterrés les secrets, dans tous les sens du terme. L'ONU dit que la plupart des troupes salvadoriennes opèrent entièrement en dehors de sa force et qualifie le tout d'« affaire bilatérale ».",
+        "Une affaire bilatérale entre deux gouvernements, avec un troisième dans la pièce.",
+      ],
+    },
+    {
+      heading: "Le point sensible à Washington",
+      paragraphs: [
+        "Voici le contexte que les marches laissent de côté.",
+        "Quand le président Trump a pris ses fonctions, les Haïtiens étaient en tête de sa liste. La campagne avait raconté au pays que nous mangions des chats et des chiens dans l'Ohio. L'administration a mis fin au statut de protection temporaire de quelque 330 000 Haïtiens, et en juin la Cour suprême l'a confirmé. La politique, c'était l'expulsion massive vers Haïti.",
+        "Puis la politique s'est heurtée à la carte.",
+        "Haïti n'a qu'un aéroport international qui compte, et il se trouve dans la capitale, encerclé par les gangs. En novembre 2024, des gangs ont tiré sur deux avions de ligne américains en approche. La FAA a interdit Port-au-Prince aux appareils américains et a prolongé cette interdiction tous les six mois depuis. La dernière prolongation court jusqu'en mars 2027. Le premier vol d'expulsion après la fin du TPS a atterri en août avec 160 personnes à bord. Il a atterri au Cap-Haïtien, dans le nord, parce que les autorités craignaient que les expulsés deviennent des cibles des gangs dans la capitale. Une centaine d'autres ont suivi en septembre.",
+        "Faites le calcul. Trois cent trente mille personnes, dans des avions de cent soixante places, vers un petit aéroport du nord, parce que le grand est une zone d'exclusion aérienne. À ce rythme, la politique n'est qu'un communiqué de presse. La seule façon qu'elle devienne réelle, c'est un Port-au-Prince rouvert, et la seule façon que Port-au-Prince rouvre, c'est que quelqu'un nettoie les gangs autour.",
+        "Washington avait un point sensible. Aucune envie d'envoyer des Américains, et aucune patience pour l'ONU. Le secrétaire d'État Rubio voulait, selon les informations, garder Haïti « hors des radars ».",
+      ],
+    },
+    {
+      heading: "L'homme qui avait la seule compétence",
+      paragraphs: [
+        "Le Salvador avait son propre problème.",
+        "Les Salvadoriens figuraient aussi sur la liste des expulsions, et le Salvador vit des transferts de fonds. Environ un quart de son économie arrive chaque année par virement depuis les États-Unis. Bukele a reconstruit la réputation de son pays en écrasant ses gangs, et des entreprises américaines proches de cette administration s'y installent. L'économie décolle enfin. Elle est aussi fragile, et rien ne la ferait reculer plus vite que cent mille expulsés débarquant d'un coup.",
+        "Bukele est proche de cette Maison-Blanche. Donald Trump Jr. s'est rendu à San Salvador. Bukele a été reçu dans le Bureau ovale. En février 2025, il a proposé d'accueillir dans ses prisons des expulsés de toute nationalité, moyennant paiement. Il comprend les besoins de cette administration mieux que la plupart des membres de son propre cabinet.",
+        "Et il possède exactement la seule compétence dont les États-Unis avaient besoin en Haïti.",
+        "Je ne peux pas prouver ce qui s'est passé ensuite. Je peux vous dire ce que montre le dossier. Le 27 octobre, le président a dit à Bukele de « faire ce qu'il a à faire ». Il a dit que les États-Unis ne fourniraient pas d'équipement, que Bukele « n'a pas besoin d'aide ». Puis le Commandement Sud des États-Unis a transporté des troupes salvadoriennes en Haïti à bord de C-130 américains. Axios a rapporté que Bukele avait proposé un arrangement par procuration avec du matériel américain et que Rubio avait refusé. Bukele dit que le Salvador paie quatre-vingt-dix pour cent du coût. Quand un responsable de l'ambassade américaine s'est plaint d'un manque de coordination, Bukele a répondu publiquement : le président m'a dit de faire ce que nous avons à faire, et maintenant un bureaucrate s'y oppose ?",
+        "Ce n'est pas ainsi que parle un homme qui rend service. C'est ainsi que parle un homme qui tient sa part du marché.",
+        "Ma lecture, et je l'assume comme la mienne : Bukele a proposé de régler le problème haïtien de Washington avec la seule chose qu'il sait faire. En échange, son propre peuple reste hors des avions d'expulsion et son économie continue de respirer. Haïti n'était pas à la table. Haïti était la table.",
+        "Et voici le plus étrange. C'est peut-être quand même la meilleure chose qui soit arrivée à mon pays depuis dix ans.",
+      ],
+      pullQuote: "Haïti n'était pas à la table. Haïti était la table.",
+    },
+    {
+      heading: "Ce que cela coûte",
+      paragraphs: [
+        "Une armée bienvenue qui mène une guerre secrète dans les rues de mon peuple lui doit quand même les termes de l'accord.",
+        "Au 11 novembre, plus de cent personnes avaient été tuées dans les opérations salvadoriennes, dont au moins vingt-six civils, selon un décompte. Trois soldats salvadoriens sont morts en manipulant des explosifs. À Carrefour, la semaine dernière, des habitants ont raconté avoir été retenus chez eux comme boucliers humains contre les drones, et des milliers ont été évacués par bateau samedi, sans décompte et sans autre plan qu'une école à Léogâne. Amnesty a demandé la publication de l'accord. Les propres équipes de l'ONU en Haïti ont demandé une enquête sur les frappes aériennes. Bukele nie qu'il y en ait eu.",
+        "Personne ne connaît les règles d'engagement. Personne ne sait à qui répondent les commandants salvadoriens. Personne ne sait ce qu'il advient d'un Haïtien capturé, ni où il va. Au Salvador, nous savons où ils vont.",
+        "Je le dis en tant que quelqu'un qui veut voir les gangs disparaître plus que n'importe quel éditorialiste new-yorkais. Le peuple haïtien a gagné le droit de demander qui tire en son nom, en vertu de quelle loi, et ce qui a été promis en son nom. La gratitude et la redevabilité ne s'opposent pas.",
+      ],
+    },
+    {
+      heading: "Qui a payé les armes",
+      paragraphs: [
+        "Et il y a une question, sous tout cela, à laquelle aucune armée ne peut répondre.",
+        "Les gangs ne se sont pas armés tout seuls. Les armes passent par la République dominicaine et viennent des États-Unis. L'argent vient de quelque part, et depuis dix ans personne au pouvoir n'a dit d'où. Les jeunes hommes armés dans la rue sont mes compatriotes, utilisés comme des marionnettes, à qui l'on donne des munitions pour s'entretuer. Ce n'est pas notre culture. On nous l'a fait.",
+        "Ma famille a appris jusqu'où cela va. Il y a une dizaine d'années, mon père est allé retirer de l'argent dans une banque du centre-ville de Port-au-Prince. Trois kilomètres plus loin, des hommes ont arrêté sa voiture sous la menace d'une arme et ont exigé l'argent. Pas un peu d'argent. Le montant. Ils savaient exactement combien il avait retiré. Il a été blessé par balle. Il a survécu, et il est toujours parmi nous aujourd'hui.",
+        "Pensez à ce que cela signifie. Quelqu'un à l'intérieur de cette banque a décroché un téléphone avant que mon père n'atteigne sa voiture. Les gangs ne sont pas seulement dans la rue. Ils sont au guichet, dans les bureaux, sur une liste de paie quelque part au-dessus des hommes qui tiennent les armes.",
+        "Le lundi précédant Thanksgiving, deux élus de haut rang du Congrès ont écrit aux secrétaires Rubio, Hegseth et Bessent pour demander pourquoi l'administration n'avait toujours pas sanctionné l'élite politique et économique qui finance les gangs d'Haïti. Je n'ai vu aucune réponse.",
+        "On peut tuer chaque chef de gang de Port-au-Prince avec un drone. Si ceux qui les ont payés sont toujours à leur table à Pétion-Ville, à Miami et à Washington, les suivants sont déjà en train d'être recrutés. Nettoyer la rue, c'est le début. Traîner les financiers devant un tribunal, c'est le travail.",
+      ],
+      pullQuote: "Ils savaient exactement combien il avait retiré.",
+    },
+    {
+      heading: "Ce que j'entends au pays",
+      paragraphs: [
+        "Les gens à qui je parle en Haïti ne sont pas naïfs. Ils savent que Bukele s'est inscrit pour un troisième mandat la semaine même où ses soldats mouraient dans nos rues. Ils savent que l'accord est secret. Ils savent que les évacuations de Carrefour sont un désordre.",
+        "Ils savent aussi que pour la première fois en dix ans, quelqu'un est venu. Pas une conférence. Pas une mission d'enquête. Pas une résolution. Des soldats, avec des ordres, qui sont restés.",
+        "J'ai écrit le mois dernier sur [le Gabon, où la Chine est venue et l'Amérique non](/fr/perspectives/handshake-is-the-deal-us-china-africa-gabon/), et sur [les trois accords que j'ai perdus dans cet écart](/fr/perspectives/how-three-signed-deals-slipped-away-gabon-huawei/). J'ai écrit sur [Nvidia, où Washington est venu pour le mauvais homme](/fr/perspectives/most-valuable-man-in-america-had-no-security-detail/). Voici le troisième acte de la même histoire. Celui qui vient décide de ce qui arrive ensuite. En Haïti, le pays qui est venu, c'est le Salvador. Le pays qui aurait pu venir, avec vingt fois plus de moyens, a envoyé ses avions au Cap-Haïtien remplis d'expulsés et a dit à quelqu'un d'autre de faire ce qu'il avait à faire.",
+      ],
+      figureCaption: "La côte nord, telle que les gens au pays décrivent ce qui vient.",
+    },
+    {
+      heading: "Et ensuite",
+      paragraphs: [
+        "Des soldats dégagent une route. Et ensuite ?",
+        "L'aéroport rouvre, et les avions arrivent. Des élections sont prévues en juillet, les premières depuis qu'un président a été assassiné dans sa chambre. Les financiers des gangs seront devant un tribunal, ou ils ne le seront pas. Et les enfants qui ont passé cinq ans à entendre des coups de feu la nuit auront un endroit où aller, ou ils n'en auront pas.",
+        "J'ai construit trois bibliothèques dans le nord d'Haïti, à Ouanaminthe, à Ferrier et à Pilate. Un demi-million de personnes vivent à proximité. Une bibliothèque est un bâtiment où un enfant peut s'asseoir et où le monde cesse de tirer pendant une heure. Ce n'est pas une solution aux gangs. C'est ce qui doit exister de l'autre côté des gangs, sinon les soldats auront dégagé la route pour rien.",
+        "Les vols d'expulsion atterrissent maintenant au Cap-Haïtien, à quarante minutes de mes bibliothèques. Ceux qui descendent de ces avions ont grandi à Boston, à Miami et à Springfield, dans l'Ohio. Ils arrivent dans un nord qu'ils n'ont jamais vu, dans un pays à qui l'on n'a pas dit quel accord a amené l'armée qui leur fait de la place.",
+        "Je suis reconnaissant que l'armée soit venue. Je vais continuer à demander ce que cela a coûté. Et je vais continuer à construire les salles où l'horloge ne tourne pas, parce que [quel que soit celui qui vient avec les armes](/fr/perspectives/what-if-intelligence-is-the-new-currency-in-time/), cette part-là est toujours à nous.",
+      ],
+      figureCaption: "L'autre côté des gangs.",
+    },
+  ],
+  faq: [
+    {
+      q: "Pourquoi des troupes salvadoriennes sont-elles en Haïti ?",
+      a: "Après l'enlèvement, le 18 octobre 2026 à Croix-des-Bouquets, de quatre techniciens aéronautiques salvadoriens rattachés à la Force de répression des gangs soutenue par l'ONU, le président Nayib Bukele a lancé une opération militaire. Fin octobre, le Salvador annonçait 2 000 soldats en Haïti, plus que la force de l'ONU elle-même. Les termes de l'accord bilatéral avec Haïti n'ont pas été publiés.",
+    },
+    {
+      q: "Les États-Unis soutiennent-ils le déploiement salvadorien ?",
+      a: "Le président Trump a dit à Bukele le 27 octobre de « faire ce qu'il a à faire » et a déclaré que les États-Unis ne fourniraient pas d'équipement. Le Commandement Sud des États-Unis a transporté des troupes salvadoriennes en Haïti. Bukele affirme que le Salvador couvre environ quatre-vingt-dix pour cent du coût.",
+    },
+    {
+      q: "Pourquoi les vols d'expulsion américains atterrissent-ils au Cap-Haïtien et non à Port-au-Prince ?",
+      a: "La FAA interdit Port-au-Prince aux appareils américains depuis que des gangs ont tiré sur deux avions de ligne en novembre 2024 ; l'interdiction a été prolongée jusqu'en mars 2027. Depuis la fin du TPS en 2026, les vols d'expulsion ont atterri au Cap-Haïtien, dans le nord, avec environ 100 à 160 personnes chacun.",
+    },
+    {
+      q: "Combien d'Haïtiens ont perdu le statut de protection temporaire ?",
+      a: "Environ 330 000. La Cour suprême a confirmé la fin du statut en juin 2026.",
+    },
+    {
+      q: "Quelles sont les préoccupations concernant l'opération salvadorienne ?",
+      a: "Les victimes civiles (au moins 26 selon un décompte au 11 novembre), des règles d'engagement et une chaîne de commandement non divulguées, des habitants utilisés comme boucliers humains à Carrefour selon des témoignages, des évacuations massives sans plan, et les appels d'Amnesty International et de responsables de l'ONU en Haïti à publier l'accord et à enquêter sur les frappes aériennes.",
+    },
+    {
+      q: "Qui est Jacques M. Jean ?",
+      a: "Un fondateur et technologue américain d'origine haïtienne, qui a grandi à Port-au-Prince, à Pilate et à Ouanaminthe. Il a passé 25 ans à bâtir des systèmes technologiques dans 15 pays, dirige TechFides et a fondé trois bibliothèques publiques dans le nord d'Haïti.",
+    },
+  ],
+};

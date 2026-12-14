@@ -70,7 +70,7 @@ And here is the strange part. It might still be the best thing that has happened
 
 A welcome army fighting a secret war on my people's streets still owes them the terms.
 
-By November 11, more than a hundred people had been killed in the Salvadoran operations, at least twenty-six of them civilians, by one count. Three Salvadoran soldiers died handling explosives. In Carrefour this week, residents described being held in their homes as human shields against the drones, and thousands were evacuated by boat on Saturday with no count and no plan beyond a school in Léogâne. Amnesty has asked for the agreement to be published. The UN's own people in Haiti have asked for an investigation into the airstrikes. Bukele denies there have been any.
+By November 11, more than a hundred people had been killed in the Salvadoran operations, at least twenty-six of them civilians, by one count. Three Salvadoran soldiers died handling explosives. In Carrefour last week, residents described being held in their homes as human shields against the drones, and thousands were evacuated by boat on Saturday with no count and no plan beyond a school in Léogâne. Amnesty has asked for the agreement to be published. The UN's own people in Haiti have asked for an investigation into the airstrikes. Bukele denies there have been any.
 
 Nobody knows the rules of engagement. Nobody knows who the Salvadoran commanders answer to. Nobody knows what happens to a Haitian who is captured, or where he goes. In El Salvador, we know where they go.
 
@@ -86,7 +86,7 @@ My family learned how deep it goes. About ten years ago, my father went to a ban
 
 Think about what that means. Someone inside that bank picked up a phone before my father reached his car. The gangs are not only in the street. They are at the counter, in the back office, on a payroll somewhere above the men holding the guns.
 
-The week after Thanksgiving, two senior members of Congress wrote to Secretaries Rubio, Hegseth, and Bessent to ask why the administration still had not sanctioned the political and business elite who finance Haiti's gangs. There was no answer that I have seen.
+On the Monday before Thanksgiving, two senior members of Congress wrote to Secretaries Rubio, Hegseth, and Bessent to ask why the administration still had not sanctioned the political and business elite who finance Haiti's gangs. There was no answer that I have seen.
 
 You can kill every gang leader in Port-au-Prince with a drone. If the people who paid them are still at their dinner tables in Pétion-Ville, Miami, and Washington, DC, the next ones are already being recruited. Clearing the street is the beginning. Dragging the financiers into a courtroom is the job.
 

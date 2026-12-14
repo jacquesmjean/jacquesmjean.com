@@ -1,5 +1,5 @@
 import type { Locale } from "@/i18n/locales";
-import { handshakeFr, ownYourAiFr, jensenFr, worldFr, inTimeFr, threeDealsFr } from "./articles-fr";
+import { handshakeFr, ownYourAiFr, jensenFr, worldFr, inTimeFr, threeDealsFr, haitiFr } from "./articles-fr";
 import { handshakeEs, ownYourAiEs, jensenEs, worldEs } from "./articles-es";
 import { handshakePt, ownYourAiPt, jensenPt, worldPt } from "./articles-pt";
 import { handshakeHt, ownYourAiHt, jensenHt, worldHt } from "./articles-ht";
@@ -91,6 +91,190 @@ export interface Article {
 
 // Newest first. Inline markup: **bold** and [link text](url).
 export const articles: Article[] = [
+  {
+    slug: "the-only-army-that-came-haiti-bukele",
+    eyebrow: "Perspectives · Haiti",
+    tag: "Haiti · Geopolitics",
+    title: "The Only Army That Came",
+    metaTitle: "The Only Army That Came: Bukele, Washington, and Haiti | Jacques M. Jean",
+    metaDescription:
+      "Two thousand Salvadoran soldiers are fighting Haiti's gangs, and Haitians are marching to thank Nayib Bukele. A Haitian-born American on the gratitude, the secret agreement, the deportation arithmetic behind it, and what it costs.",
+    dek: "Two thousand Salvadoran soldiers are fighting the gangs in my country, and Haitians are marching to thank a foreign president. I am grateful, and I am uneasy. Nobody has told us what the deal was. Here is what I think it was.",
+    summary:
+      "Two thousand Salvadoran soldiers, a secret agreement, 330,000 Haitians who lost protected status, and an airport nobody can land in. Who shows up for Haiti, and who wrote the check.",
+    datePublished: "2026-12-14",
+    dateDisplay: "December 2026",
+    readTime: "10 min read",
+    keywords: [
+      "Bukele Haiti",
+      "Salvadoran troops Haiti",
+      "Haiti gangs 2026",
+      "Haiti TPS deportation flights",
+      "Port-au-Prince airport FAA ban",
+      "Gang Suppression Force",
+      "Trump Bukele Haiti deal",
+      "Haiti future",
+    ],
+    ogImage: "/images/perspectives/haiti-og.jpg",
+    translations: { fr: haitiFr },
+    hero: {
+      src: "/images/perspectives/haiti/children-of-tomorrow.jpg",
+      alt: "Illustration of Haitian schoolchildren in checked uniforms running and laughing down a sunlit lane of mango trees and painted houses in northern Haiti",
+      caption: "The children the soldiers are clearing the road for.",
+      credit: "!Illustration",
+      width: 2048,
+      height: 1382,
+    },
+    sections: [
+      {
+        heading: "The march",
+        paragraphs: [
+          "In November, thousands of Haitians walked through the streets of Port-au-Prince to thank Nayib Bukele.",
+          "Think about that for a moment. A country that threw out Napoleon's army, that helped Bolívar free much of Latin America from Spain, that has spent two centuries refusing to be governed from outside, marched in gratitude for a foreign military on its soil. Some of those marches were coerced by gangs, the reporting says. Most were not. I keep in touch with people at home. They were not coerced. They were tired.",
+          "Twenty thousand dead in five years. Three hundred thousand displaced in the capital alone. Women raped by the hundreds. Schools shut. Businesses burned. Families who fled the city for the countryside and found the gangs following them up the road. Ten years of United Nations missions, Kenyan police, international conferences, and billions of dollars that somehow never reached the street where the shooting was.",
+          "Then a country of six million people, with no history in Haiti and no obvious reason to care, sent two thousand soldiers. More than the UN's own force. They landed in October. By November they had killed gang leaders with drones, taken back the national stadium, and secured the power plant. By December they were in Carrefour.",
+          "The Haitian people needed to breathe. Someone finally let them. Of course they marched.",
+          "I am Haitian born, and I watched those marches from Texas with two feelings at once. The first was relief, the kind you feel in your chest. The second was a question I could not put down. Why El Salvador? And what did it cost?",
+        ],
+        figure: {
+          src: "/images/perspectives/haiti/cap-haitien-tomorrow.jpg",
+          alt: "Illustration of a restored street in Cap-Haïtien at dusk: a young woman closing her shop, a father carrying his daughter on his shoulders, students with books, a fruit vendor, and the Citadelle on the mountain above",
+          caption: "What they were marching for.",
+          credit: "!Illustration",
+          width: 2048,
+          height: 1382,
+        },
+      },
+      {
+        heading: "It does not add up, until it does",
+        paragraphs: [
+          "Strategically, the Salvadoran presence in Haiti makes no sense.",
+          "The two countries share no border, no trade to speak of, no diaspora. El Salvador's parliament had authorized a small medical contingent for the UN mission. Then four Salvadoran aviation technicians were kidnapped in Croix-des-Bouquets on October 18, and within a week Bukele had put a full brigade on the ground. He says they are there to bring the four home, and that his army leaves the day they are returned alive. The President of the United States has suggested they may already be dead. Most people I talk to believe it.",
+          "Nobody sends two thousand soldiers across the Caribbean to recover four men. You send them because you have decided to, and the four give you a reason the public can understand.",
+          "So what was decided, and by whom?",
+          "The terms of the agreement between Haiti and El Salvador have not been published. Vice President Félix Ulloa says they will be released \"when diplomatic conditions permit.\" Ulloa, I should add, is no stranger to my country; he ran the National Democratic Institute's office in Haiti for years. He knows exactly where the bodies are, in every sense. The UN says most of the Salvadoran troops operate outside its force entirely and calls the whole thing \"a bilateral matter.\"",
+          "A bilateral matter between two governments, with a third one in the room.",
+        ],
+      },
+      {
+        heading: "The pain point in Washington",
+        paragraphs: [
+          "Here is the context the marches leave out.",
+          "When President Trump took office, Haitians were at the top of his list. The campaign had told the country we were eating cats and dogs in Ohio. The administration ended Temporary Protected Status for roughly 330,000 Haitians, and in June the Supreme Court let it stand. The policy was mass deportation to Haiti.",
+          "Then the policy hit the map.",
+          "Haiti has one international airport that matters, and it is in the capital, surrounded by gangs. In November 2024 gangs fired on two American airliners on approach. The FAA banned U.S. aircraft from Port-au-Prince, and it has extended that ban every six months since. The latest extension runs through March 2027. The first deportation flight after TPS ended landed in August with 160 people on board. It landed in Cap-Haïtien, in the north, because officials feared the deportees would become gang targets in the capital. Another hundred followed in September.",
+          "Do the arithmetic. Three hundred and thirty thousand people, in planes of a hundred and sixty, into a small northern airport, because the big one is a no-fly zone. At that rate the policy is a press release. The only way it becomes real is a reopened Port-au-Prince, and the only way Port-au-Prince reopens is if someone clears the gangs around it.",
+          "Washington had a pain point. It had no appetite to send Americans, and no patience for the UN. Secretary Rubio reportedly wanted to keep Haiti \"off the radar.\"",
+        ],
+      },
+      {
+        heading: "The man with the one skill",
+        paragraphs: [
+          "El Salvador had a problem of its own.",
+          "Salvadorans were also on the deportation list, and El Salvador lives on remittances. Roughly a quarter of its economy arrives by wire transfer from the United States every year. Bukele has rebuilt his country's reputation by crushing its gangs, and American companies close to this administration are moving in. The economy is finally taking off. It is also fragile, and nothing would set it back faster than a hundred thousand deportees landing at once.",
+          "Bukele is close to this White House. Donald Trump Jr. visited San Salvador. Bukele was hosted in the Oval Office. In February 2025 he offered to take deportees of any nationality into his prisons for a fee. He understands this administration's needs better than most of its own cabinet does.",
+          "And he has exactly one skill the United States needed in Haiti.",
+          "I cannot prove what happened next. I can tell you what the record shows. On October 27, the President told Bukele to \"do what you have to do.\" He said the United States would not supply equipment, that Bukele \"doesn't need help.\" Then U.S. Southern Command flew Salvadoran troops to Haiti on American C-130s. Axios reported that Bukele had proposed a proxy arrangement with American materiel and that Rubio declined. Bukele says El Salvador is paying ninety percent of the cost. When a U.S. embassy official complained about a lack of coordination, Bukele answered in public: the President told me to do what we have to do, and now a bureaucrat is opposing it?",
+          "That is not how a man talks when he is doing someone a favor. That is how a man talks when he is holding up his end.",
+          "My read, and I own it as mine: Bukele proposed to solve Washington's Haiti problem with the one thing he knows how to do. In return, his own people stay off the deportation planes and his economy keeps breathing. Haiti was not at the table. Haiti was the table.",
+          "And here is the strange part. It might still be the best thing that has happened to my country in a decade.",
+        ],
+        pullQuote: "Haiti was not at the table. Haiti was the table.",
+      },
+      {
+        heading: "What it costs",
+        paragraphs: [
+          "A welcome army fighting a secret war on my people's streets still owes them the terms.",
+          "By November 11, more than a hundred people had been killed in the Salvadoran operations, at least twenty-six of them civilians, by one count. Three Salvadoran soldiers died handling explosives. In Carrefour last week, residents described being held in their homes as human shields against the drones, and thousands were evacuated by boat on Saturday with no count and no plan beyond a school in Léogâne. Amnesty has asked for the agreement to be published. The UN's own people in Haiti have asked for an investigation into the airstrikes. Bukele denies there have been any.",
+          "Nobody knows the rules of engagement. Nobody knows who the Salvadoran commanders answer to. Nobody knows what happens to a Haitian who is captured, or where he goes. In El Salvador, we know where they go.",
+          "I say this as someone who wants the gangs gone more than any editorial writer in New York. The Haitian people have earned the right to ask who is shooting on their behalf, under what law, and what was promised in their name. Gratitude and accountability are not opposites.",
+        ],
+      },
+      {
+        heading: "Who paid for the guns",
+        paragraphs: [
+          "And there is a question underneath all of it that no army can answer.",
+          "The gangs did not arm themselves. The weapons come through the Dominican Republic and from the United States. The money comes from somewhere, and for ten years nobody in power has named where. The young men in the street with rifles are my countrymen, used as puppets and given ammunition to kill each other. That is not our culture. That was done to us.",
+          "My family learned how deep it goes. About ten years ago, my father went to a bank in downtown Port-au-Prince to withdraw money. Two miles down the road, men stopped his car at gunpoint and demanded it back. Not some money. The amount. They knew exactly how much he had taken out. He was shot. He survived, and he is still with us today.",
+          "Think about what that means. Someone inside that bank picked up a phone before my father reached his car. The gangs are not only in the street. They are at the counter, in the back office, on a payroll somewhere above the men holding the guns.",
+          "On the Monday before Thanksgiving, two senior members of Congress wrote to Secretaries Rubio, Hegseth, and Bessent to ask why the administration still had not sanctioned the political and business elite who finance Haiti's gangs. There was no answer that I have seen.",
+          "You can kill every gang leader in Port-au-Prince with a drone. If the people who paid them are still at their dinner tables in Pétion-Ville, Miami, and Washington, DC, the next ones are already being recruited. Clearing the street is the beginning. Dragging the financiers into a courtroom is the job.",
+        ],
+        pullQuote: "They knew exactly how much he had taken out.",
+      },
+      {
+        heading: "What I hear from home",
+        paragraphs: [
+          "The people I talk to in Haiti are not naive. They know Bukele registered for a third term the week his soldiers were dying in our streets. They know the agreement is secret. They know the Carrefour evacuations are a mess.",
+          "They also know that for the first time in ten years, someone came. Not a conference. Not a fact-finding mission. Not a resolution. Soldiers, with orders, who stayed.",
+          "I wrote last month about [Gabon, where China showed up and America did not](/perspectives/handshake-is-the-deal-us-china-africa-gabon/), and about [the three deals I lost in that gap](/perspectives/how-three-signed-deals-slipped-away-gabon-huawei/). I wrote about [Nvidia, where Washington showed up for the wrong man](/perspectives/most-valuable-man-in-america-had-no-security-detail/). This is the third act of the same story. Who shows up decides what happens next. In Haiti, the country that showed up was El Salvador. The country that could have, with twenty times the means, sent its planes to Cap-Haïtien full of deportees and told someone else to do what he had to do.",
+        ],
+        figure: {
+          src: "/images/perspectives/haiti/north-coast-beach.jpg",
+          alt: "Illustration of a beach on the north coast of Haiti at golden hour: painted fishing boats on the sand, a couple walking at the waterline, children playing in the surf, green mountains behind the bay",
+          caption: "The north coast, the way people at home describe what comes next.",
+          credit: "!Illustration",
+          width: 2048,
+          height: 1382,
+        },
+      },
+      {
+        heading: "Then what",
+        paragraphs: [
+          "Soldiers clear a road. Then what?",
+          "The airport reopens, and the planes come. Elections are scheduled for July, the first since a president was murdered in his bedroom. The gangs' financiers are either in a courtroom or they are not. And the children who have spent five years hearing gunfire at night either have somewhere to go or they do not.",
+          "I built three libraries in the north of Haiti, in Ouanaminthe, Ferrier, and Pilate. Half a million people live within reach of them. A library is a building where a kid can sit down and the world stops shooting for an hour. It is not a solution to gangs. It is the thing that has to exist on the other side of the gangs, or the soldiers will have cleared the road for nothing.",
+          "The deportation flights land in Cap-Haïtien now, forty minutes from my libraries. The people getting off those planes grew up in Boston and Miami and Springfield, Ohio. They are coming to a north they have never seen, in a country that has not been told what deal brought the army that is making room for them.",
+          "I am grateful the army came. I am going to keep asking what it cost. And I am going to keep building the rooms where the clock does not run, because [whoever shows up with the guns](/perspectives/what-if-intelligence-is-the-new-currency-in-time/), that part is still ours.",
+        ],
+        figure: {
+          src: "/images/perspectives/haiti/family-cap-haitien.jpg",
+          alt: "Illustration of a Haitian family of three generations sharing a Sunday meal on a gingerbread veranda in Cap-Haïtien, the grandmother holding the youngest child, the Citadelle on the mountain in the distance",
+          caption: "The other side of the gangs.",
+          credit: "!Illustration",
+          width: 2048,
+          height: 1382,
+        },
+      },
+    ],
+    faq: [
+      {
+        q: "Why are Salvadoran troops in Haiti?",
+        a: "After four Salvadoran aviation technicians attached to the UN-backed Gang Suppression Force were kidnapped in Croix-des-Bouquets on October 18, 2026, President Nayib Bukele launched a military operation. By late October El Salvador reported 2,000 troops in Haiti, more than the UN force itself. The terms of the bilateral agreement with Haiti have not been published.",
+      },
+      {
+        q: "Does the United States support the Salvadoran deployment?",
+        a: "President Trump told Bukele on October 27 to \"do what you have to do\" and said the U.S. would not supply equipment. U.S. Southern Command flew Salvadoran troops to Haiti. Bukele says El Salvador covers about ninety percent of the cost.",
+      },
+      {
+        q: "Why are U.S. deportation flights landing in Cap-Haïtien instead of Port-au-Prince?",
+        a: "The FAA has barred U.S. aircraft from Port-au-Prince since gangs fired on two airliners in November 2024; the ban has been extended through March 2027. Deportation flights since the end of TPS in 2026 have landed in Cap-Haïtien in the north, carrying roughly 100 to 160 people each.",
+      },
+      {
+        q: "How many Haitians lost Temporary Protected Status?",
+        a: "Roughly 330,000. The Supreme Court upheld the termination in June 2026.",
+      },
+      {
+        q: "What are the concerns about the Salvadoran operation?",
+        a: "Civilian casualties (at least 26 by one count as of November 11), undisclosed rules of engagement and chain of command, reports of residents used as human shields in Carrefour, mass evacuations without a plan, and calls from Amnesty International and UN officials in Haiti to publish the agreement and investigate airstrikes.",
+      },
+      {
+        q: "Who is Jacques M. Jean?",
+        a: "A Haitian-born American founder and technologist who grew up in Port-au-Prince, Pilate, and Ouanaminthe. He spent 25 years building technology systems in 15 countries, is CEO of TechFides, and founded three public libraries in northern Haiti.",
+      },
+    ],
+    sources: [
+      { label: "Axios: Trump blesses El Salvador strongman's troop surge in Haiti, October 30, 2026", url: "https://www.axios.com/2026/10/30/trump-bukele-haiti-troop-surge" },
+      { label: "The Haitian Times: \"Do what you have to do,\" Trump backs Bukele's troop deployment, October 30, 2026", url: "https://haitiantimes.com/2026/10/30/do-what-you-have-to-do-trump-backs-bukeles-troop-deployment-to-haiti/" },
+      { label: "Salvadoran military intervention in Haiti: troop numbers, dates, ACLED casualty count, UN statements, Ulloa on the agreement", url: "https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti" },
+      { label: "Félix Ulloa: resident director of the National Democratic Institute in Haiti", url: "https://en.wikipedia.org/wiki/F%C3%A9lix_Ulloa" },
+      { label: "Al Jazeera: Haiti evacuates thousands from Carrefour as forces battle gangs, December 13, 2026", url: "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs" },
+      { label: "Al Jazeera: Bukele shares details on deaths of Salvadoran troops; Shaheen and Meeks letter, November 24, 2026", url: "https://aljazeera.com/news/2026/11/24/bukele-shares-details-on-deaths-of-salvadoran-troops-in-haiti-intervention" },
+      { label: "Le Nouvelliste: FAA extends U.S. flight ban to Port-au-Prince through March 2027", url: "https://lenouvelliste.com/en/article/271534/faa-extends-us-flight-ban-to-port-au-prince-through-march-2027" },
+      { label: "JURIST: U.S. deports over 160 people to Haiti after end of TPS; flight landed in Cap-Haïtien, August 2026", url: "https://www.jurist.org/news/2026/08/us-deports-over-160-people-to-haiti-following-end-of-protected-status/" },
+      { label: "Fortune: El Salvador offers to take U.S. criminal deportees of any nationality for a fee, February 4, 2025", url: "https://fortune.com/2025/02/04/el-salvador-offers-take-us-criminal-deportees-any-nationality-for-fee" },
+    ],
+  },
   {
     slug: "how-three-signed-deals-slipped-away-gabon-huawei",
     eyebrow: "Perspectives · Africa",
