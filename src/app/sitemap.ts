@@ -74,5 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     alternates: { languages: Object.fromEntries(locales.map((x) => [x, podcastUrl(x)])) },
   }));
 
-  return [...home, ...speaking, ...podcast, ...localizedPages, ...articlePages];
+  const legal: MetadataRoute.Sitemap = ["privacy", "terms"].map((d) => ({ url: `${baseUrl}/${d}`, lastModified: now, priority: 0.2 }));
+
+  return [...legal, ...home, ...speaking, ...podcast, ...localizedPages, ...articlePages];
 }
