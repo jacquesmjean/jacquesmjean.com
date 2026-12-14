@@ -501,3 +501,145 @@ export const worldHt: ArticleTranslation = {
     },
   ],
 };
+
+/** Haitian Creole edition of "The Only Army That Came". */
+export const haitiHt: ArticleTranslation = {
+  eyebrow: "Pèspektiv · Ayiti",
+  tag: "Ayiti · Jeopolitik",
+  title: "Sèl lame ki te vini an",
+  metaTitle: "Sèl lame ki te vini an: Bukele, Washington ak Ayiti | Jacques M. Jean",
+  metaDescription:
+    "De mil sòlda Salvadoryen ap goumen ak gang yo ann Ayiti, epi Ayisyen ap mache nan lari pou di Nayib Bukele mèsi. Yon Ameriken ki fèt ann Ayiti pale sou rekonesans lan, akò sekrè a, kalkil depòtasyon ki dèyè l, ak sa sa koute.",
+  dek: "De mil sòlda Salvadoryen ap goumen ak gang yo nan peyi m, epi Ayisyen ap mache pou di yon prezidan etranje mèsi. Mwen rekonesan, epi mwen pa alèz. Pèsonn pa di nou ki akò yo te fè. Men sa mwen panse li te ye.",
+  summary:
+    "De mil sòlda Salvadoryen, yon akò sekrè, 330 000 Ayisyen ki pèdi estati pwoteksyon yo, ak yon ayewopò kote pèsonn pa ka ateri. Kiyès ki vini pou Ayiti, epi kiyès ki siyen chèk la.",
+  dateDisplay: "Desanm 2026",
+  readTime: "10 min lekti",
+  keywords: [
+    "Bukele Ayiti",
+    "sòlda Salvadoryen Ayiti",
+    "gang Ayiti 2026",
+    "depòtasyon Ayiti TPS",
+    "ayewopò Pòtoprens entèdiksyon FAA",
+    "Fòs pou kraze gang yo",
+    "demen Ayiti",
+  ],
+  heroCaption: "Timoun yo, se pou yo sòlda yo ap netwaye wout la.",
+  sections: [
+    {
+      heading: "Mach la",
+      paragraphs: [
+        "Nan mwa novanm, plizyè milye Ayisyen mache nan lari Pòtoprens pou di Nayib Bukele mèsi.",
+        "Panse a sa yon ti moman. Premye repiblik nwa nan listwa. Premye nasyon ki fèt nan yon revòlt esklav ki genyen, epi premye peyi ki aboli esklavaj pou tout moun. Yon peyi ki te mete lame Napoleyon deyò, ki te ede fè lachte Lwizyàn nan posib, epi ki te ede Bolivar libere yon gwo pati Amerik Latin anba Espay. Se peyi sa a ki mache pou di yon lame etranje mèsi sou pwòp tè li. Gen kèk nan mach sa yo gang yo te fòse moun fè, se sa repòtaj yo di. Pifò pa t konsa. Mwen toujou an kontak ak moun lakay. Pèsonn pa t fòse yo. Yo te bouke.",
+        "Ven mil moun mouri nan senk ane. Twa san mil moun deplase nan kapital la sèlman. Fanm vyole pa santèn. Lekòl fèmen. Biznis boule. Fanmi ki kouri kite lavil la pou al nan pwovens epi ki jwenn gang yo dèyè yo sou wout la. Dizan misyon Nasyonzini, polis Kenyan, konferans entènasyonal, ak plizyè milya dola ki pa janm rive nan lari kote bal yo t ap tire a.",
+        "Epi yon peyi sis milyon moun, ki pa gen okenn istwa ann Ayiti e ki pa gen okenn rezon klè pou l okipe l, voye de mil sòlda. Plis pase pwòp fòs Nasyonzini an. Yo ateri nan mwa oktòb. Nan mwa novanm yo te deja touye chèf gang ak dwòn, reprann estad nasyonal la, epi sekirize santral elektrik la. Nan mwa desanm yo te Kafou.",
+        "Pèp ayisyen an te bezwen respire. Finalman yon moun kite l respire. Natirèlman li mache.",
+        "Mwen fèt ann Ayiti, epi mwen gade mach sa yo depi Texas ak de santiman an menm tan. Premye a se te soulajman, kalite soulajman ou santi nan lestomak ou. Dezyèm nan se te yon kesyon mwen pa t ka lage. Poukisa Salvadò? E konbyen sa koute?",
+      ],
+      figureCaption: "Se pou sa yo t ap mache.",
+    },
+    {
+      heading: "Sa pa gen sans, jiskaske li genyen",
+      paragraphs: [
+        "Sou plan estratejik, prezans Salvadò ann Ayiti pa gen okenn sans.",
+        "De peyi yo pa gen fwontyè ansanm, pa gen komès ki vo lapenn, pa gen dyaspora. Palman Salvadò te otorize yon ti gwoup medikal pou misyon Nasyonzini an. Apre sa, 18 oktòb, yo kidnape kat teknisyen avyasyon Salvadoryen nan Kwadebouke, epi nan yon semèn Bukele te mete yon brigad konplè atè. Li di yo la pou mennen kat mesye yo tounen lakay, epi lame li ap kite jou yo remèt yo vivan. Prezidan Etazini di petèt yo deja mouri. Pifò moun mwen pale avè yo kwè sa.",
+        "Pèsonn pa voye de mil sòlda travèse Karayib la pou al chèche kat moun. Ou voye yo paske ou te deja deside, epi kat mesye yo ba ou yon rezon piblik la ka konprann.",
+        "Alò, kisa yo te deside, e kiyès ki te deside l?",
+        "Yo poko pibliye tèm akò ant Ayiti ak Salvadò a. Vis-prezidan Félix Ulloa di y ap pibliye yo « lè kondisyon diplomatik yo pèmèt ». Ulloa, fòk mwen di sa, pa yon etranje nan peyi m: li te dirije biwo National Democratic Institute ann Ayiti pandan plizyè ane. Li konnen egzakteman ki kote sekrè yo antere, nan tout sans. Nasyonzini di pifò sòlda Salvadoryen yo ap opere totalman andeyò fòs li a, epi li rele tout bagay la « yon zafè bilateral ».",
+        "Yon zafè bilateral ant de gouvènman, ak yon twazyèm nan sal la.",
+      ],
+    },
+    {
+      heading: "Kote li fè Washington mal",
+      paragraphs: [
+        "Men kontèks mach yo kite deyò a.",
+        "Lè Prezidan Trump te pran pouvwa a, Ayisyen te nan tèt lis li. Kanpay la te di peyi a nou t ap manje chat ak chen nan Ohio. Administrasyon an mete fen ak Estati Pwoteksyon Tanporè pou anviwon 330 000 Ayisyen, epi nan mwa jen Lakou Siprèm kite desizyon an kanpe. Politik la se te depòte moun an mas tounen Ayiti.",
+        "Epi politik la frape kat jeyografik la.",
+        "Ayiti gen yon sèl ayewopò entènasyonal ki konte, epi li nan kapital la, gang toutotou l. Nan mwa novanm 2024, gang yo tire sou de avyon pasaje ameriken ki t ap desann. FAA entèdi avyon ameriken ale Pòtoprens, epi li pwolonje entèdiksyon an chak sis mwa depi lè sa. Dènye pwolongasyon an rive jiska mas 2027. Premye vòl depòtasyon apre TPS fini an ateri nan mwa out ak 160 moun ladan l. Li ateri Okap, nan nò, paske otorite yo te pè depòte yo ta vin sib gang nan kapital la. Yon lòt santèn swiv nan mwa septanm.",
+        "Fè kalkil la. Twa san trant mil moun, nan avyon san swasant plas, nan yon ti ayewopò nan nò, paske gwo a se yon zòn kote avyon pa ka vole. Nan ritm sa a, politik la se yon kominike pou laprès. Sèl fason li ka vin reyèl se yon Pòtoprens ki relouvri, epi sèl fason Pòtoprens ka relouvri se si yon moun netwaye gang yo toutotou l.",
+        "Washington te gen yon kote ki fè l mal. Li pa t gen anvi voye Ameriken, ni pasyans pou Nasyonzini. Sekretè Rubio, dapre repòtaj yo, te vle kenbe Ayiti « andeyò rada a ».",
+      ],
+    },
+    {
+      heading: "Nonm ki gen sèl konpetans lan",
+      paragraphs: [
+        "Salvadò te gen pwòp pwoblèm pa l.",
+        "Salvadoryen te sou lis depòtasyon an tou, epi Salvadò viv sou lajan dyaspora voye. Anviwon yon ka nan ekonomi l rive chak ane pa transfè ki soti Etazini. Bukele rebati repitasyon peyi l lè l kraze gang li yo, epi konpayi ameriken ki pwòch administrasyon sa a ap vin enstale yo la. Ekonomi an finalman ap dekole. Li frajil tou, e anyen pa ta fè l rekile pi vit pase san mil depòte k ap debake yon sèl kou.",
+        "Bukele pwòch Lakay Blanch sa a. Donald Trump Jr. te vizite San Salvador. Yo te resevwa Bukele nan Biwo Oval la. Nan mwa fevriye 2025, li te ofri pran depòte nenpòt nasyonalite nan prizon l yo, kont lajan. Li konprann bezwen administrasyon sa a pi byen pase pifò moun nan pwòp kabinè li.",
+        "Epi li gen egzakteman sèl konpetans Etazini te bezwen ann Ayiti a.",
+        "Mwen pa ka pwouve sa ki te pase apre. Mwen ka di nou sa dosye a montre. 27 oktòb, prezidan an di Bukele « fè sa ou gen pou fè ». Li di Etazini p ap bay ekipman, Bukele « pa bezwen èd ». Apre sa, Kòmandman Sid Etazini transpòte sòlda Salvadoryen ann Ayiti nan avyon C-130 ameriken. Axios rapòte Bukele te pwopoze yon aranjman kote l t ap sèvi ak materyèl ameriken, epi Rubio te refize. Bukele di Salvadò ap peye katreven dis pousan nan frè yo. Lè yon ofisyèl nan anbasad ameriken an plenyen pou mank kowòdinasyon, Bukele reponn an piblik: prezidan an di m fè sa nou gen pou fè, epi kounye a se yon biwokrat k ap opoze l?",
+        "Se pa konsa yon nonm pale lè l ap rann yon sèvis. Se konsa yon nonm pale lè l ap kenbe pa l nan kontra a.",
+        "Jan mwen wè l, e mwen asime l kòm pa m: Bukele pwopoze rezoud pwoblèm Ayiti Washington ak sèl bagay li konn fè a. An echanj, pwòp pèp li rete andeyò avyon depòtasyon yo epi ekonomi l kontinye respire. Ayiti pa t sou tab la. Ayiti se te tab la.",
+        "Epi men pati ki etranj lan. Malgre tout sa, li ka toujou pi bon bagay ki rive peyi m nan dis ane.",
+      ],
+      pullQuote: "Ayiti pa t sou tab la. Ayiti se te tab la.",
+    },
+    {
+      heading: "Sa sa koute",
+      paragraphs: [
+        "Yon lame nou byen kontan wè k ap mennen yon lagè sekrè nan lari pèp mwen an toujou dwe l tèm akò a.",
+        "Rive 11 novanm, plis pase san moun te mouri nan operasyon Salvadoryen yo, omwen vennsis ladan yo sivil, dapre yon kont. Twa sòlda Salvadoryen mouri pandan y ap manyen eksplozif. Nan Kafou semèn pase a, moun rakonte yo te kenbe yo lakay yo kòm boukliye moun kont dwòn yo, epi plizyè milye moun te evakye nan bato samdi a, san yo pa konte yo e san okenn lòt plan pase yon lekòl nan Leyogàn. Amnesty mande pou yo pibliye akò a. Pwòp moun Nasyonzini ann Ayiti mande yon ankèt sou bonbadman ayeryen yo. Bukele di pa t gen okenn.",
+        "Pèsonn pa konnen règ angajman yo. Pèsonn pa konnen devan kiyès kòmandan Salvadoryen yo reponn. Pèsonn pa konnen sa ki rive yon Ayisyen yo arete, ni ki kote yo mennen l. Nan Salvadò, nou konnen ki kote yo mennen yo.",
+        "Mwen di sa kòm yon moun ki vle wè gang yo disparèt plis pase nenpòt editoryalis nan New York. Pèp ayisyen an merite dwa pou l mande kiyès k ap tire nan non l, dapre ki lwa, ak kisa yo pwomèt nan non l. Rekonesans ak kont pou rann pa lènmi youn ak lòt.",
+      ],
+    },
+    {
+      heading: "Kiyès ki peye zam yo",
+      paragraphs: [
+        "Epi gen yon kesyon anba tout bagay sa yo okenn lame pa ka reponn.",
+        "Gang yo pa t ame tèt yo poukont yo. Zam yo pase nan Repiblik Dominikèn epi yo soti Etazini. Lajan an soti yon kote, e pandan dis ane pèsonn ki sou pouvwa pa di ki kote. Jèn gason ki nan lari ak fizi yo se konpatriyòt mwen, yo sèvi ak yo tankou mannken, yo ba yo bal pou yo touye youn lòt. Se pa kilti nou sa. Se yon bagay yo fè nou.",
+        "Fanmi m aprann jiska ki pwen sa ale. Sa gen anviwon dis ane, papa m te ale nan yon bank anba lavil Pòtoprens pou l retire lajan. De mil pi lwen sou wout la, kèk mesye kanpe machin li ak zam epi mande l lajan an. Pa nenpòt ki kantite. Kantite egzak la. Yo te konnen egzakteman konbyen li te retire. Yo tire l. Li chape, e li toujou la avèk nou jodi a.",
+        "Panse a sa sa vle di. Yon moun anndan bank sa a te pran yon telefòn anvan papa m te rive nan machin li. Gang yo pa nan lari sèlman. Yo dèyè gichè a, nan biwo dèyè a, sou yon pewòl yon kote pi wo pase mesye k ap kenbe zam yo.",
+        "Lendi anvan Thanksgiving, de manm enpòtan nan Kongrè a ekri sekretè Rubio, Hegseth ak Bessent pou mande poukisa administrasyon an poko sanksyone elit politik ak biznis k ap finanse gang Ayiti yo. Mwen pa wè okenn repons.",
+        "Ou ka touye chak chèf gang nan Pòtoprens ak yon dwòn. Si moun ki te peye yo toujou chita sou tab yo nan Petyonvil, Miyami ak Washington, y ap gentan rekrite pwochen yo. Netwaye lari a se kòmansman an. Trennen finansye yo devan tribinal, se travay la.",
+      ],
+      pullQuote: "Yo te konnen egzakteman konbyen li te retire.",
+    },
+    {
+      heading: "Sa m tande lakay",
+      paragraphs: [
+        "Moun mwen pale avè yo ann Ayiti pa nayif. Yo konnen Bukele enskri pou yon twazyèm manda menm semèn sòlda l yo t ap mouri nan lari nou. Yo konnen akò a sekrè. Yo konnen evakyasyon Kafou yo se yon dezòd.",
+        "Yo konnen tou, pou premye fwa nan dis ane, yon moun vini. Pa yon konferans. Pa yon misyon pou fè ankèt. Pa yon rezolisyon. Sòlda, ak lòd, ki rete.",
+        "Mwa pase mwen te ekri sou [Gabon, kote Lachin te vini epi Amerik pa t vini](/ht/perspectives/handshake-is-the-deal-us-china-africa-gabon/), ak sou [twa akò mwen pèdi nan twou sa a](/perspectives/how-three-signed-deals-slipped-away-gabon-huawei/). Mwen te ekri sou [Nvidia, kote Washington te vini pou move moun nan](/ht/perspectives/most-valuable-man-in-america-had-no-security-detail/). Sa a se twazyèm ak nan menm istwa a. Moun ki vini an deside sa k ap pase apre. Ann Ayiti, peyi ki te vini an se Salvadò. Peyi ki te ka vini an, ak ven fwa plis mwayen, voye avyon l Okap plen depòte epi di yon lòt moun fè sa l gen pou fè.",
+      ],
+      figureCaption: "Kòt nò a, jan moun lakay dekri sa k ap vini.",
+    },
+    {
+      heading: "Epi apre?",
+      paragraphs: [
+        "Sòlda netwaye yon wout. Epi apre?",
+        "Ayewopò a relouvri, epi avyon yo vini. Gen eleksyon prevwa pou jiyè, premye depi yo te asasinen yon prezidan nan chanm li. Finansye gang yo ap devan tribinal, oswa yo p ap la. Epi timoun ki pase senk ane ap tande bal tire lannwit yo ap gen yon kote pou yo ale, oswa yo p ap genyen.",
+        "Mwen bati twa bibliyotèk nan nò Ayiti, nan Wanament, Ferye ak Pilat. Mwatye milyon moun rete toupre yo. Yon bibliyotèk se yon bilding kote yon timoun ka chita epi mond lan sispann tire pandan inèdtan. Se pa yon solisyon pou gang. Se bagay ki dwe egziste lòt bò gang yo, sinon sòlda yo ap netwaye wout la pou granmesi.",
+        "Vòl depòtasyon yo ateri Okap kounye a, karant minit de bibliyotèk mwen yo. Moun k ap desann avyon sa yo grandi Boston, Miyami ak Springfield, Ohio. Y ap vini nan yon nò yo pa janm wè, nan yon peyi yo pa janm di ki akò ki mennen lame k ap fè plas pou yo a.",
+        "Mwen rekonesan lame a vini. Mwen pral kontinye mande konbyen sa koute. Epi mwen pral kontinye bati sal kote revèy la pa kouri, paske [nenpòt moun ki vini ak zam yo](/perspectives/what-if-intelligence-is-the-new-currency-in-time/), pati sa a toujou pou nou.",
+      ],
+      figureCaption: "Lòt bò gang yo.",
+    },
+  ],
+  faq: [
+    {
+      q: "Poukisa gen sòlda Salvadoryen ann Ayiti?",
+      a: "Apre yo te kidnape kat teknisyen avyasyon Salvadoryen ki t ap travay ak Fòs pou kraze gang yo Nasyonzini apiye a, nan Kwadebouke 18 oktòb 2026, Prezidan Nayib Bukele lanse yon operasyon militè. Nan fen oktòb, Salvadò di li gen 2 000 sòlda ann Ayiti, plis pase fòs Nasyonzini an menm. Yo poko pibliye tèm akò bilateral la ak Ayiti.",
+    },
+    {
+      q: "Èske Etazini sipòte deplwaman Salvadoryen an?",
+      a: "Prezidan Trump te di Bukele 27 oktòb « fè sa ou gen pou fè » epi li di Etazini p ap bay ekipman. Kòmandman Sid Etazini transpòte sòlda Salvadoryen ann Ayiti. Bukele di Salvadò ap kouvri anviwon katreven dis pousan nan frè yo.",
+    },
+    {
+      q: "Poukisa vòl depòtasyon ameriken yo ateri Okap olye Pòtoprens?",
+      a: "FAA entèdi avyon ameriken ale Pòtoprens depi gang yo te tire sou de avyon pasaje nan mwa novanm 2024; entèdiksyon an pwolonje jiska mas 2027. Depi TPS fini an 2026, vòl depòtasyon yo ateri Okap, nan nò, ak ant 100 ak 160 moun chak fwa.",
+    },
+    {
+      q: "Konbyen Ayisyen ki pèdi Estati Pwoteksyon Tanporè?",
+      a: "Anviwon 330 000. Lakou Siprèm kite desizyon an kanpe nan mwa jen 2026.",
+    },
+    {
+      q: "Ki enkyetid ki genyen sou operasyon Salvadoryen an?",
+      a: "Viktim sivil (omwen 26 dapre yon kont rive 11 novanm), règ angajman ak chèn kòmandman yo pa pibliye, temwayaj moun yo te sèvi kòm boukliye moun nan Kafou, evakyasyon an mas san plan, ak apèl Amnesty International ak ofisyèl Nasyonzini ann Ayiti pou yo pibliye akò a epi fè ankèt sou bonbadman ayeryen yo.",
+    },
+    {
+      q: "Kiyès Jacques M. Jean ye?",
+      a: "Yon fondatè ak teknolojis Ameriken ki fèt ann Ayiti, ki grandi Pòtoprens, Pilat ak Wanament. Li pase 25 ane ap bati sistèm teknoloji nan 15 peyi, li se CEO TechFides, epi li fonde twa bibliyotèk piblik nan nò Ayiti.",
+    },
+  ],
+};
