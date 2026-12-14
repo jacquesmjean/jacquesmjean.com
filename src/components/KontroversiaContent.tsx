@@ -240,8 +240,8 @@ export default function KontroversiaContent({ locale = "en" }: { locale?: Locale
 
       {/* Tell your story */}
       <section id="story" className="scroll-mt-20 border-t border-paper/10">
-        <div className="mx-auto grid max-w-6xl gap-14 px-6 py-24 md:grid-cols-[1fr_1.4fr] md:py-32">
-          <div>
+        <div className="mx-auto grid max-w-6xl items-start gap-14 px-6 py-24 lg:grid-cols-[0.85fr_1.35fr] lg:gap-20 md:py-32">
+          <div className="lg:sticky lg:top-28">
             <div className="text-[11px] font-medium uppercase tracking-[0.3em] text-accent-soft">
               {g.eyebrow}
             </div>
