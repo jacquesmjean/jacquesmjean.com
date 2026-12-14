@@ -7,6 +7,7 @@ import {
   type Locale,
 } from "@/i18n";
 import type { Metadata } from "next";
+import { bookingCopy } from "@/data/speaking-booking";
 import { notFound } from "next/navigation";
 
 const SITE = "https://jacquesmjean.com";
@@ -38,15 +39,15 @@ export async function generateMetadata({
     pt: "pt_BR",
   };
   return {
-    title: m.speaking.metaTitle,
-    description: m.speaking.metaDescription,
+    title: bookingCopy[locale].metaTitle,
+    description: bookingCopy[locale].metaDescription,
     alternates: {
       canonical: speakingUrl(locale),
       languages: Object.fromEntries(locales.map((l) => [l, speakingUrl(l)])),
     },
     openGraph: {
-      title: m.speaking.metaTitle,
-      description: m.speaking.metaDescription,
+      title: bookingCopy[locale].metaTitle,
+      description: bookingCopy[locale].metaDescription,
       url: speakingUrl(locale),
       locale: ogLocaleMap[locale],
       type: "profile",
