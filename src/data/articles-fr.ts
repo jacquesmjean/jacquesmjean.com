@@ -949,3 +949,106 @@ export const haitiFr: ArticleTranslation = {
     },
   ],
 };
+
+export const exportControlsFr: ArticleTranslation = {
+  eyebrow: "Perspectives · Politique",
+  tag: "Contrôle des exportations · Responsabilité",
+  title: "Nvidia doit faire respecter ses propres règles",
+  metaTitle: "Lutnick : « Nvidia doit faire respecter ses propres règles ». Ce n'est pas une politique. | Jacques M. Jean",
+  metaDescription: "Devant le Sénat, le secrétaire au Commerce a déclaré que Nvidia doit faire respecter ses propres règles. Un ancien responsable informatique d'un projet nucléaire explique pourquoi le vendeur ne peut pas être le garde-frontière.",
+  dek: "Le 17 décembre, l'homme chargé des contrôles américains à l'exportation a dit au Sénat que l'entreprise qui vend les puces devrait garder la frontière. Ce n'est pas une politique. C'est une démission.",
+  summary: "À Pékin, mon ordinateur portable refusait d'ouvrir certains logiciels. La loi était intégrée à la machine. Aujourd'hui, le Commerce dit que Nvidia doit surveiller ses propres puces.",
+  dateDisplay: "Décembre 2026",
+  readTime: "6 min de lecture",
+  keywords: ["Lutnick Nvidia doit faire respecter ses propres règles", "audition Sénat contrôle des exportations", "Megaspeed Entity List", "contrebande puces Nvidia Chine", "Département du Commerce BIS", "conformité EAR ITAR", "Export Control Reform Act 2018", "contrôle exportations puces IA"],
+  heroCaption: "Les règles étaient intégrées à la machine.",
+  sections: [
+    {
+      paragraphs: [
+        "À Pékin, mon ordinateur portable savait où il se trouvait.",
+        "Certaines applications refusaient tout simplement de s'ouvrir là-bas. Personne n'avait besoin de me le rappeler. Les règles étaient intégrées à la machine avant même que je monte dans l'avion.",
+        "C'était il y a des années, sur un projet nucléaire. J'ai repensé à cet ordinateur le jeudi 17 décembre, pendant que le secrétaire au Commerce Howard Lutnick répondait aux questions de la commission bancaire du Sénat pendant plus de trois heures. L'audition s'intitulait « Supervision des contrôles américains à l'exportation ». La question dans la salle était simple. Comment les puces d'IA les plus avancées d'Amérique se sont-elles retrouvées en Chine ?",
+        "Sa réponse tenait en une phrase. **« La réponse, c'est que Nvidia doit faire respecter ses propres règles. »**",
+        "Relisez-la. Le ministère dont le travail est de tenir la technologie sensible loin d'un adversaire a dit au Congrès que ce travail revient à l'entreprise qui la vend.",
+        "La vérité est souvent juste sous notre nez. Il suffit de regarder.",
+      ],
+    },
+    {
+      heading: "Je l'ai vu de l'intérieur",
+      paragraphs: [
+        "Je travaillais pour Invensys, le groupe britannique d'automatisation industrielle. Je suis allé à Pékin pour soutenir un projet nucléaire. Mon rôle était de construire l'infrastructure informatique dont le projet avait besoin, y compris sa cybersécurité.",
+        "Avant le départ, l'entreprise nous a réunis. Nous avons reçu le protocole complet. Ce qu'il faut faire et ne pas faire. Des attentes claires. Chaque exigence légale expliquée, ligne par ligne.",
+        "Les contrôles allaient au-delà du papier. C'est là qu'intervient l'ordinateur. Certaines applications ne s'ouvraient pas dans certains lieux. La machine obéissait aux règles de l'endroit où elle se trouvait.",
+        "Ces règles avaient des noms. ITAR, géré par le Département d'État. Et EAR, les Export Administration Regulations, gérées par le Département du Commerce. Oui, le même Département du Commerce. Le ministère qui veillait à ce que mon ordinateur n'ouvre pas certains logiciels en Chine dit aujourd'hui au Sénat que Nvidia doit se surveiller elle-même.",
+        "Dans [mon dernier texte sur Nvidia](/perspectives/most-valuable-man-in-america-had-no-security-detail/), j'écrivais que nous protégions mieux les ordinateurs que les personnes qui les portaient. Il se trouve que nous les protégions aussi mieux que les puces.",
+        "Alors oui, l'entreprise a fait sa part. Les entreprises le doivent. Mais regardez ce qu'elle faisait. Elle n'écrivait pas ses propres règles. Elle nous enseignait la loi. Les règles venaient des gouvernements, et les gouvernements les faisaient respecter. Le rôle de l'entreprise était de s'y conformer. Jamais d'être l'arbitre.",
+        "Sur un projet nucléaire, il n'existe pas de petite erreur. Un port ouvert, un ordinateur non contrôlé, une personne avec le mauvais accès, et les dégâts ne se mesurent pas en dollars.",
+        "Voici ce que ce travail m'a appris. Les bonnes intentions ne protègent rien. Les contrôles vous protègent. Et les contrôles ne fonctionnent que si quelqu'un d'extérieur à l'équipe qui profite de l'affaire les vérifie.",
+        "Imaginez maintenant dire à un régulateur nucléaire : « Ne vous inquiétez pas. Nous tenons une liste interne. » La réunion serait terminée en trente secondes.",
+      ],
+      pullQuote: "Pendant ce voyage, l'ordinateur dans mon sac avait des contrôles plus stricts que ceux que les puces d'IA les plus avancées du monde semblent avoir eus en route vers la Chine.",
+    },
+    {
+      heading: "Ce que l'audition a mis au dossier",
+      paragraphs: [
+        "Commençons par Megaspeed, une entreprise de cloud basée à Singapour qui fut l'un des principaux clients de Nvidia. Les responsables américains pensent qu'elle a fait passer des puces Nvidia en Chine.",
+        "Nvidia a placé Megaspeed sur sa propre liste interne d'interdiction de vente en juin 2025. Le Commerce a ajouté Megaspeed à l'Entity List du gouvernement en novembre 2026. Environ dix-sept mois. Interrogé sur le fait de savoir si des puces avaient atteint la Chine, Lutnick a répondu : « Je pense que oui, via Megaspeed. » Il dit s'attendre à des inculpations prochainement. Megaspeed et Nvidia nient toute faute.",
+        "Lutnick affirme que la première demande formelle d'inscrire Megaspeed n'est arrivée au Commerce qu'en septembre 2026, et que son ministère a agi. Mais les signaux d'alerte n'ont pas commencé avec un formulaire. Quand une entreprise cesse de vendre à son propre client, le gouvernement devrait vouloir savoir pourquoi le jour même.",
+        "L'entreprise a donc levé la main la première. Washington a attendu.",
+        "La défense de Lutnick consistait à dire que la liste privée et la liste gouvernementale sont la même chose. « Cela a le même effet », a-t-il dit. « L'une est publique, l'autre est privée, c'est tout. »",
+        "Ce n'est pas la même chose. Le président républicain de la commission, le sénateur Tim Scott, l'a dit clairement. Il a qualifié la liste de Nvidia de « politique d'entreprise interne, non publique et non contraignante ». L'Entity List, c'est la loi. Elle exige une licence. La violer entraîne des sanctions pénales.",
+        "La sénatrice Elizabeth Warren a dit que Lutnick répétait « le même mensonge selon lequel le Département du Commerce n'a aucune responsabilité de faire appliquer la loi si un PDG lui fait une promesse en croisant les doigts de ne pas laisser ces puces aller en Chine ».",
+        "Le sénateur John Kennedy de Louisiane, républicain, est allé plus loin. « Monsieur le Secrétaire, je pense que vous nuisez à votre pays. »",
+      ],
+    },
+    {
+      heading: "Ce n'est pas une affaire partisane",
+      paragraphs: [
+        "C'est ce qui m'a le plus frappé. Un président républicain. Un républicain de Louisiane. Une démocrate du Massachusetts. Avant l'audition, Warren, Kennedy, Jim Banks et Andy Kim ont signé ensemble une lettre demandant au Commerce de geler les licences d'exportation de puces vers la Chine et vers quatre pays d'Asie du Sud-Est utilisés comme points de transit.",
+        "Quand des sénateurs qui ne s'accordent sur presque rien s'accordent sur ceci, le problème n'est pas politique. Le problème, c'est la porte.",
+      ],
+    },
+    {
+      heading: "Là où le secrétaire a raison",
+      paragraphs: [
+        "Pour être juste, Lutnick a raison sur un point. L'Entity List, c'est « une entreprise et un nom ». Un acheteur bloqué peut créer une nouvelle société le mois suivant sous un autre nom. Quiconque a géré des chaînes d'approvisionnement mondiales l'a vu arriver.",
+        "Mais la réponse à une serrure faible est une serrure plus solide. Pas de donner la clé à celui qui est payé quand la porte s'ouvre.",
+        "Warren a dit que Lutnick aurait bloqué une règle qui aurait exigé des licences pour les ventes de puces en Asie du Sud-Est, et aurait arrêté des dizaines d'enquêtes en cours sur des puces Nvidia. Lutnick nie avoir ralenti quoi que ce soit. Le Congrès établira qui a fait quoi. La structure est le problème dans tous les cas.",
+      ],
+    },
+    {
+      heading: "Pourquoi le vendeur ne peut pas être le garde-frontière",
+      paragraphs: [
+        "Ce n'est pas une question d'opinion. En vertu de l'Export Control Reform Act de 2018, le Département du Commerce, par son Bureau of Industry and Security, gère les contrôles américains à l'exportation. C'est son travail. C'est écrit dans la loi. Un secrétaire au Commerce qui dit que le vendeur doit faire respecter les règles abandonne la seule responsabilité que le Congrès a confiée nommément à son ministère.",
+        "Une entreprise gagne de l'argent sur chaque puce qu'elle expédie. Ce n'est pas un crime. C'est le modèle économique. Mais cela signifie que le vendeur penchera toujours vers la vente.",
+        "Une entreprise voit la facture. Elle ne voit pas où va la caisse après l'entrepôt de Singapour. Elle n'a aucun pouvoir d'assignation. Elle ne peut pas placer d'inspecteurs dans un port. Elle ne peut pas lire un câble du Département d'État. Le gouvernement peut faire tout cela. C'est pourquoi le contrôle des exportations est une mission de l'État dans tout pays sérieux.",
+        "Aucun pays ne confie ses douanes à ses exportateurs. On ne demande pas aux compagnies aériennes de gérer leur propre sécurité aéroportuaire.",
+      ],
+    },
+    {
+      heading: "Ce qui doit se passer maintenant",
+      paragraphs: [],
+      list: [
+        "**Le Commerce assume l'application.** Le dire clairement, par écrit, au plus haut niveau.",
+        "**Soumettre les plateformes de transit à licence.** Exiger des licences pour les puces les plus avancées destinées aux plateformes de transbordement connues.",
+        "**Lister les propriétaires, pas seulement les noms.** Une nouvelle société écran ne doit pas remettre le compteur à zéro.",
+        "**Vérifier la destination.** Mettre des gens sur le terrain pour voir où les puces arrivent vraiment.",
+      ],
+    },
+    {
+      heading: "La leçon pour tout dirigeant",
+      paragraphs: [
+        "Tout chef d'entreprise l'apprend tôt ou tard. On peut déléguer le travail. On ne peut pas déléguer la responsabilité.",
+        "**La porte était ouverte. Tout le monde dans la salle d'audition pouvait la voir. La seule question qui reste est de savoir qui la fermera, et quand.**",
+      ],
+    },
+  ],
+  faq: [
+    { q: "Qu'a dit Howard Lutnick au sujet de Nvidia et du contrôle des exportations ?", a: "Lors de l'audition de la commission bancaire du Sénat sur la supervision des contrôles à l'exportation, le 17 décembre 2026, le secrétaire au Commerce Howard Lutnick a qualifié l'Entity List d'« une entreprise et un nom » et d'« inefficace », et a déclaré que « la réponse, c'est que Nvidia doit faire respecter ses propres règles ». Il a soutenu que la liste interne de Nvidia avait le même effet que l'Entity List du gouvernement." },
+    { q: "Qu'est-ce que Megaspeed et pourquoi est-ce important ?", a: "Megaspeed est une entreprise de cloud basée à Singapour qui fut l'un des principaux clients de Nvidia. Les responsables américains pensent qu'elle a fait passer des puces Nvidia en Chine. Nvidia a cessé de lui vendre en juin 2025, mais le Commerce ne l'a ajoutée à l'Entity List qu'en novembre 2026. Megaspeed et Nvidia nient toute faute." },
+    { q: "Qui est responsable de l'application des contrôles américains à l'exportation ?", a: "En vertu de l'Export Control Reform Act de 2018, le Bureau of Industry and Security du Département du Commerce administre et applique les Export Administration Regulations (EAR), qui couvrent les puces avancées. Le Département d'État administre ITAR pour les articles de défense. Les entreprises doivent s'y conformer, mais l'application est une mission de l'État." },
+    { q: "La liste interne d'une entreprise équivaut-elle à l'Entity List ?", a: "Non. La liste interne d'une entreprise est une politique privée et volontaire, sans sanction légale. L'Entity List est une règle gouvernementale : il faut une licence pour expédier aux parties listées, et les violations entraînent des sanctions civiles et pénales. Des sénateurs des deux partis ont rejeté l'idée que les deux soient équivalentes." },
+    { q: "Que faudrait-il changer dans le contrôle des exportations de puces d'IA ?", a: "Jacques M. Jean estime que le Commerce doit clairement assumer l'application, exiger des licences pour les puces les plus avancées destinées aux plateformes de transbordement connues, lister les propriétaires derrière les sociétés et pas seulement les noms, et vérifier sur le terrain où les puces arrivent." },
+    { q: "Qui est Jacques M. Jean ?", a: "Jacques M. Jean est un fondateur et technologue américain né en Haïti. Il a commencé sa carrière comme analyste en cybersécurité chez Honeywell et a passé 25 ans à construire des systèmes technologiques dans 15 pays, dont l'informatique et la cybersécurité d'un projet nucléaire en Chine chez Invensys. Il est PDG de TechFides et coprésident fondateur de l'American Business Council Gabon." },
+  ],
+};
