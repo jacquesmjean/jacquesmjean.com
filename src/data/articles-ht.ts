@@ -643,3 +643,106 @@ export const haitiHt: ArticleTranslation = {
     },
   ],
 };
+
+export const exportControlsHt: ArticleTranslation = {
+  eyebrow: "Perspectives · Politik",
+  tag: "Kontwòl ekspòtasyon · Responsablite",
+  title: "Nvidia dwe fè pwòp règ li respekte",
+  metaTitle: "Lutnick di Nvidia dwe fè pwòp règ li respekte. Sa se pa yon politik. | Jacques M. Jean",
+  metaDescription: "Nan odyans Sena a sou kontwòl ekspòtasyon, Sekretè Komès la di Nvidia dwe fè pwòp règ li respekte. Yon ansyen responsab enfòmatik sou yon pwojè nikleyè esplike poukisa vandè a pa ka gad fwontyè a.",
+  dek: "17 desanm, nonm ki responsab kontwòl ekspòtasyon Ozetazini an di Sena a se konpayi ki vann chip yo ki pou veye fwontyè a. Sa se pa yon politik. Se yon abandon devwa.",
+  summary: "Nan Beijing, laptop mwen pa t vle louvri sèten pwogram. Lalwa te bati andedan machin nan. Kounye a Komès di se Nvidia ki pou siveye pwòp chip li.",
+  dateDisplay: "Desanm 2026",
+  readTime: "6 min lekti",
+  keywords: ["Lutnick Nvidia dwe fè pwòp règ li respekte", "odyans Sena kontwòl ekspòtasyon", "Megaspeed Entity List", "kontrebann chip Nvidia Lachin", "Depatman Komès BIS", "konfòmite EAR ITAR", "Export Control Reform Act 2018", "kontwòl ekspòtasyon chip IA"],
+  heroCaption: "Règ yo te bati andedan machin nan.",
+  sections: [
+    {
+      paragraphs: [
+        "Nan Beijing, laptop mwen te konnen ki kote li te ye.",
+        "Gen sèten aplikasyon ki pa t janm louvri la a. Pèsonn pa t bezwen raple m sa. Règ yo te deja bati andedan machin nan anvan m te monte nan avyon an.",
+        "Sa gen anpil ane, sou yon pwojè nikleyè. Mwen te sonje laptop sa a jedi 17 desanm, pandan Sekretè Komès Howard Lutnick t ap reponn kesyon Komite Bankè Sena a pandan plis pase twa èdtan. Odyans lan te rele «Sipèvizyon kontwòl ekspòtasyon Ozetazini». Kesyon ki te nan sal la te senp. Kijan chip IA ki pi avanse Ozetazini yo fè rive Lachin?",
+        "Repons li te kenbe nan yon sèl fraz. **«Repons lan se Nvidia ki dwe fè pwòp règ li respekte.»**",
+        "Li l ankò. Depatman ki gen travay pou kenbe teknoloji sansib lwen yon advèsè di Kongrè a travay sa a se pou konpayi k ap vann li an.",
+        "Laverite toujou la devan je nou. Se gade pou nou gade.",
+      ],
+    },
+    {
+      heading: "Mwen wè sa depi andedan",
+      paragraphs: [
+        "Mwen te travay pou Invensys, konpayi britanik otomatizasyon endistriyèl la. Mwen te ale Beijing pou sipòte yon pwojè nikleyè. Travay mwen se te bati enfrastrikti enfòmatik pwojè a te bezwen, ansanm ak sibèsekirite li.",
+        "Anvan nou pati, konpayi an te reyini nou. Nou te resevwa tout pwotokòl la. Sa pou fè ak sa pou pa fè. Atant ki klè. Chak egzijans legal esplike, liy pa liy.",
+        "Kontwòl yo te depase papye. Se la laptop la antre. Gen sèten aplikasyon ki pa t louvri nan sèten kote. Machin nan te obeyi règ kote li te ye a.",
+        "Règ sa yo te gen non. ITAR, Depatman Deta ki jere l. Ak EAR, Export Administration Regulations yo, Depatman Komès ki jere yo. Wi, menm Depatman Komès la. Depatman ki te asire laptop mwen pa louvri sèten pwogram Lachin nan, jodi a l ap di Sena a se Nvidia ki pou siveye tèt li.",
+        "Nan [dènye atik mwen sou Nvidia](/perspectives/most-valuable-man-in-america-had-no-security-detail/), mwen te ekri nou te pwoteje laptop yo pi byen pase moun ki t ap pote yo. Sanble nou te pwoteje yo pi byen pase chip yo tou.",
+        "Kidonk wi, konpayi an te fè pa l. Konpayi yo dwe fè sa. Men gade sa li t ap fè. Li pa t ap ekri pwòp règ li. Li t ap anseye nou lalwa. Règ yo te soti nan gouvènman yo, e se gouvènman yo ki te fè yo respekte. Travay konpayi an se te konfòme l. Li pa t janm la pou l jij.",
+        "Sou yon pwojè nikleyè, pa gen ti erè. Yon pò ki louvri, yon laptop pèsonn pa verifye, yon moun ki gen move aksè, epi domaj la pa mezire an dola.",
+        "Men sa travay sa a te aprann mwen. Bon entansyon pa pwoteje anyen. Se kontwòl ki pwoteje w. E kontwòl yo mache sèlman lè yon moun ki pa nan ekip k ap fè lajan nan zafè a verifye yo.",
+        "Kounye a imajine w devan yon regilatè nikleyè epi w di l: «Pa enkyete w. Nou gen yon lis entèn.» Reyinyon an t ap fini nan trant segonn.",
+      ],
+      pullQuote: "Nan vwayaj sa a, laptop ki te nan sak mwen an te gen kontwòl pi sere pase sa chip IA ki pi avanse nan lemond yo sanble te genyen sou wout Lachin.",
+    },
+    {
+      heading: "Sa odyans lan mete nan dosye a",
+      paragraphs: [
+        "Ann kòmanse ak Megaspeed, yon konpayi cloud Singapore ki te youn nan pi gwo kliyan Nvidia. Ofisyèl ameriken kwè li te fè chip Nvidia antre Lachin.",
+        "Nvidia te mete Megaspeed sou pwòp lis entèn li pou pa vann li an jen 2025. Komès te ajoute Megaspeed sou Entity List gouvènman an an novanm 2026. Se apeprè disèt mwa. Lè yo mande l si chip yo te rive Lachin, Lutnick reponn: «Mwen panse wi, atravè Megaspeed.» Li di li tann akizasyon ofisyèl byento. Megaspeed ak Nvidia nye yo fè anyen mal.",
+        "Lutnick di premye demann ofisyèl pou mete Megaspeed sou lis la te rive Komès sèlman an septanm 2026, e depatman li an te aji. Men siy danje yo pa t kòmanse ak yon fòmilè. Lè yon konpayi sispann vann pwòp kliyan li, gouvènman an ta dwe vle konnen poukisa menm jou a.",
+        "Kidonk konpayi an te leve men l anvan. Washington te tann.",
+        "Defans Lutnick se te di lis prive a ak lis gouvènman an se menm bagay. «Li gen menm efè a», li di. «Youn piblik, lòt la prive, se tout.»",
+        "Se pa menm bagay. Prezidan repibliken komite a, Senatè Tim Scott, te di sa klè. Li rele lis Nvidia a «yon politik konpayi entèn, ki pa piblik e pèsonn pa fè respekte». Entity List la se lalwa. Li mande yon lisans. Lè w vyole l, gen sanksyon penal.",
+        "Senatè Elizabeth Warren di Lutnick t ap repete «menm manti a, ke Depatman Komès pa gen okenn responsablite pou fè lalwa respekte si yon CEO ba l yon ti pwomès pou l pa kite chip sa yo ale Lachin».",
+        "Senatè John Kennedy, repibliken Louisiana, te ale pi lwen. «Mesye Sekretè, mwen panse w ap fè peyi w tò.»",
+      ],
+    },
+    {
+      heading: "Sa a se pa yon koze pati politik",
+      paragraphs: [
+        "Se sa ki te pi frape m. Yon prezidan repibliken. Yon repibliken Louisiana. Yon demokrat Massachusetts. Anvan odyans lan, Warren, Kennedy, Jim Banks ak Andy Kim te siyen yon sèl lèt ansanm pou mande Komès jele lisans ekspòtasyon chip pou Lachin ak kat peyi nan Azi di Sidès yo itilize kòm pwen tranzit.",
+        "Lè senatè ki pa dakò sou prèske anyen dakò sou sa a, pwoblèm lan se pa politik. Pwoblèm lan se pòt la.",
+      ],
+    },
+    {
+      heading: "Kote Sekretè a gen rezon",
+      paragraphs: [
+        "Pou m jis, Lutnick gen rezon sou yon bagay. Entity List la se «yon konpayi ak yon non». Yon achtè yo bloke ka louvri yon nouvo konpayi mwa apre a ak yon lòt non. Nenpòt moun ki deja jere chèn apwovizyònman mondyal wè sa rive.",
+        "Men repons pou yon seri ki fèb se yon seri ki pi solid. Se pa bay kle a moun ki touche lajan lè pòt la louvri.",
+        "Warren di Lutnick ta bloke yon règ ki t ap mande lisans pou vant chip nan Azi di Sidès, e li ta kanpe plizyè douzèn ankèt ki t ap fèt sou chip Nvidia. Lutnick nye li ralanti anyen. Kongrè a ap klarifye kiyès ki fè kisa. Kanmenm, se estrikti a ki pwoblèm lan.",
+      ],
+    },
+    {
+      heading: "Poukisa vandè a pa ka gad fwontyè a",
+      paragraphs: [
+        "Sa a se pa yon koze opinyon. Dapre Export Control Reform Act 2018 la, se Depatman Komès, atravè Bureau of Industry and Security li, ki jere kontwòl ekspòtasyon Ozetazini. Se travay li. Se ekri nan lalwa. Yon Sekretè Komès ki di se vandè a ki pou fè règ yo respekte ap kite sèl responsablite Kongrè a te bay depatman li an ak non l.",
+        "Yon konpayi fè lajan sou chak chip li voye. Sa se pa yon krim. Se modèl biznis la. Men sa vle di vandè a ap toujou panche bò kote vant lan.",
+        "Yon konpayi wè fakti a. Li pa wè ki kote kès la ale apre depo Singapore lan. Li pa gen pouvwa pou l konvoke moun. Li pa ka mete enspektè nan yon pò. Li pa ka li yon kab Depatman Deta. Gouvènman an ka fè tout sa. Se poutèt sa kontwòl ekspòtasyon se travay gouvènman nan tout peyi serye.",
+        "Pa gen peyi ki remèt ladwàn li bay ekspòtatè li yo. Nou pa mande konpayi avyon fè pwòp sekirite ayewopò yo.",
+      ],
+    },
+    {
+      heading: "Sa ki dwe fèt kounye a",
+      paragraphs: [],
+      list: [
+        "**Komès pran responsablite fè respekte lalwa.** Di l fò, alekri, depi anwo.",
+        "**Lisans pou pwen tranzit yo.** Mande lisans pou chip ki pi avanse yo k ap ale nan pwen transbòdman nou konnen yo.",
+        "**Mete pwopriyetè yo sou lis la, pa sèlman non yo.** Yon nouvo konpayi fantom pa dwe remete revèy la a zewo.",
+        "**Verifye destinasyon an.** Mete moun sou teren pou wè ki kote chip yo rive tout bon.",
+      ],
+    },
+    {
+      heading: "Leson pou chak lidè",
+      paragraphs: [
+        "Chak pwopriyetè biznis aprann sa yon jou. Ou ka delege travay la. Ou pa ka delege responsablite a.",
+        "**Pòt la te louvri. Tout moun nan sal odyans lan te ka wè l. Sèl kesyon ki rete se kiyès ki pral fèmen l, e kilè.**",
+      ],
+    },
+  ],
+  faq: [
+    { q: "Kisa Howard Lutnick te di sou Nvidia ak kontwòl ekspòtasyon?", a: "Nan odyans Komite Bankè Sena a sou sipèvizyon kontwòl ekspòtasyon, 17 desanm 2026, Sekretè Komès Howard Lutnick te rele Entity List la «yon konpayi ak yon non» epi li di li «pa efikas», e li di «repons lan se Nvidia ki dwe fè pwòp règ li respekte». Li te diskite lis entèn Nvidia a te gen menm efè ak Entity List gouvènman an." },
+    { q: "Kisa Megaspeed ye e poukisa li enpòtan?", a: "Megaspeed se yon konpayi cloud ki baze Singapore ki te youn nan pi gwo kliyan Nvidia. Ofisyèl ameriken kwè li te fè chip Nvidia antre Lachin. Nvidia te sispann vann li an jen 2025, men Komès pa t ajoute l sou Entity List la anvan novanm 2026. Megaspeed ak Nvidia nye yo fè anyen mal." },
+    { q: "Kiyès ki responsab fè kontwòl ekspòtasyon Ozetazini respekte?", a: "Dapre Export Control Reform Act 2018 la, Bureau of Industry and Security Depatman Komès la jere e fè respekte Export Administration Regulations yo (EAR), ki kouvri chip avanse yo. Depatman Deta jere ITAR pou atik defans. Konpayi yo dwe konfòme yo, men fè lalwa respekte se travay gouvènman an." },
+    { q: "Èske lis entèn yon konpayi se menm bagay ak Entity List la?", a: "Non. Lis entèn yon konpayi se yon politik prive e volontè, san sanksyon legal. Entity List la se yon règ gouvènman: fòk ou gen lisans pou voye machandiz bay moun ki sou lis la, e lè w vyole l gen sanksyon sivil ak penal. Senatè nan de pati yo te rejte lide ke de lis yo egal." },
+    { q: "Kisa ki ta dwe chanje nan kontwòl ekspòtasyon chip IA?", a: "Jacques M. Jean di Komès dwe pran responsablite a klèman, mande lisans pou chip ki pi avanse yo k ap ale nan pwen transbòdman nou konnen yo, mete pwopriyetè ki dèyè konpayi yo sou lis la e pa sèlman non yo, epi verifye sou teren ki kote chip yo rive." },
+    { q: "Kiyès Jacques M. Jean ye?", a: "Jacques M. Jean se yon fondatè ak teknològ ameriken ki fèt Ayiti. Li te kòmanse karyè li kòm analis sibèsekirite nan Honeywell e li pase 25 an ap bati sistèm teknoloji nan 15 peyi, tankou enfòmatik ak sibèsekirite yon pwojè nikleyè Lachin pou Invensys. Li se CEO TechFides ak ko-prezidan fondatè American Business Council Gabon." },
+  ],
+};

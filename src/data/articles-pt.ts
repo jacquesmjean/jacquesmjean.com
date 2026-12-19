@@ -501,3 +501,106 @@ export const worldPt: ArticleTranslation = {
     },
   ],
 };
+
+export const exportControlsPt: ArticleTranslation = {
+  eyebrow: "Perspectives · Política",
+  tag: "Controle de exportações · Responsabilidade",
+  title: "A Nvidia deve fazer cumprir suas próprias regras",
+  metaTitle: "Lutnick diz que a Nvidia deve fazer cumprir suas próprias regras. Isso não é política. | Jacques M. Jean",
+  metaDescription: "Na audiência do Senado sobre controle de exportações, o secretário de Comércio disse que a Nvidia deve fazer cumprir suas próprias regras. Um ex-responsável de TI de um projeto nuclear explica por que o vendedor não pode ser o guarda da fronteira.",
+  dek: "Em 17 de dezembro, o homem responsável pelos controles de exportação dos Estados Unidos disse ao Senado que a empresa que vende os chips deveria guardar a fronteira. Isso não é uma política. É uma abdicação.",
+  summary: "Em Pequim, meu laptop não abria certos programas. A lei estava embutida na máquina. Agora o Comércio diz que a Nvidia deve vigiar seus próprios chips.",
+  dateDisplay: "Dezembro de 2026",
+  readTime: "6 min de leitura",
+  keywords: ["Lutnick Nvidia deve fazer cumprir suas próprias regras", "audiência Senado controle de exportações", "Megaspeed Entity List", "contrabando chips Nvidia China", "Departamento de Comércio BIS", "conformidade EAR ITAR", "Export Control Reform Act 2018", "controle de exportação chips IA"],
+  heroCaption: "As regras estavam embutidas na máquina.",
+  sections: [
+    {
+      paragraphs: [
+        "Em Pequim, meu laptop sabia onde estava.",
+        "Certos aplicativos simplesmente não abriam lá. Ninguém precisava me lembrar. As regras estavam embutidas na máquina antes mesmo de eu entrar no avião.",
+        "Isso foi há anos, em um projeto nuclear. Pensei naquele laptop na quinta-feira, 17 de dezembro, enquanto o secretário de Comércio Howard Lutnick respondia a perguntas do Comitê Bancário do Senado por mais de três horas. A audiência se chamava «Supervisão dos controles de exportação dos EUA». A pergunta na sala era simples. Como os chips de IA mais avançados dos Estados Unidos foram parar na China?",
+        "A resposta dele cabia em uma frase. **«A resposta é que a Nvidia deve fazer cumprir suas próprias regras.»**",
+        "Leia de novo. O departamento cujo trabalho é manter a tecnologia sensível longe de um adversário disse ao Congresso que esse trabalho cabe à empresa que a vende.",
+        "A verdade quase sempre está bem debaixo do nosso nariz. Basta olhar.",
+      ],
+    },
+    {
+      heading: "Eu vi isso por dentro",
+      paragraphs: [
+        "Trabalhei para a Invensys, a empresa britânica de automação industrial. Fui a Pequim para apoiar um projeto nuclear. Meu trabalho era construir a infraestrutura de TI de que o projeto precisava, incluindo sua segurança cibernética.",
+        "Antes de partirmos, a empresa nos reuniu. Recebemos o protocolo completo. O que fazer e o que não fazer. Expectativas claras. Cada exigência legal explicada, linha por linha.",
+        "Os controles iam além do papel. É aí que entra o laptop. Certos aplicativos não abriam em certos lugares. A máquina obedecia às regras do lugar onde estava.",
+        "Essas regras tinham nome. ITAR, administrado pelo Departamento de Estado. E EAR, as Export Administration Regulations, administradas pelo Departamento de Comércio. Sim, o mesmo Departamento de Comércio. O departamento que garantia que meu laptop não abrisse certos programas na China hoje diz ao Senado que a Nvidia deve se vigiar sozinha.",
+        "No [meu último artigo sobre a Nvidia](/perspectives/most-valuable-man-in-america-had-no-security-detail/), escrevi que protegíamos melhor os laptops do que as pessoas que os carregavam. Acontece que também os protegíamos melhor do que os chips.",
+        "Então, sim, a empresa fez a sua parte. As empresas devem fazer. Mas repare no que ela fazia. Não escrevia suas próprias regras. Ensinava-nos a lei. As regras vinham dos governos, e os governos as faziam cumprir. O papel da empresa era cumprir. Nunca foi ser o árbitro.",
+        "Em um projeto nuclear, não existe erro pequeno. Uma porta aberta, um laptop sem verificação, uma pessoa com o acesso errado, e o dano não se mede em dólares.",
+        "Eis o que esse trabalho me ensinou. Boas intenções não protegem nada. Controles protegem você. E controles só funcionam quando alguém de fora da equipe que lucra com o negócio os verifica.",
+        "Agora imagine dizer a um regulador nuclear: «Não se preocupe. Temos uma lista interna.» A reunião terminaria em trinta segundos.",
+      ],
+      pullQuote: "Naquela viagem, o laptop na minha bolsa tinha controles mais rígidos do que os chips de IA mais avançados do mundo parecem ter tido a caminho da China.",
+    },
+    {
+      heading: "O que a audiência deixou registrado",
+      paragraphs: [
+        "Comecemos pela Megaspeed, uma empresa de nuvem de Singapura que já foi uma das principais clientes da Nvidia. Autoridades dos EUA acreditam que ela levou chips da Nvidia para a China.",
+        "A Nvidia colocou a Megaspeed em sua própria lista interna de proibição de vendas em junho de 2025. O Comércio adicionou a Megaspeed à Entity List do governo em novembro de 2026. São cerca de dezessete meses. Perguntado se os chips chegaram à China, Lutnick respondeu: «Acho que sim, pela Megaspeed.» Ele diz esperar indiciamentos em breve. A Megaspeed e a Nvidia negam irregularidades.",
+        "Lutnick diz que o primeiro pedido formal para listar a Megaspeed só chegou ao Comércio em setembro de 2026, e que seu departamento agiu. Mas os sinais de alerta não começaram com um formulário. Quando uma empresa para de vender ao próprio cliente, o governo deveria querer saber o porquê no mesmo dia.",
+        "Ou seja, a empresa levantou a mão primeiro. Washington esperou.",
+        "A defesa de Lutnick foi que a lista privada e a lista do governo são a mesma coisa. «Tem o mesmo efeito», disse ele. «Uma é pública e a outra é privada, mas é só isso.»",
+        "Não é a mesma coisa. O presidente republicano do comitê, senador Tim Scott, disse isso com clareza. Ele chamou a lista da Nvidia de «uma política corporativa interna, não pública e não obrigatória». A Entity List é a lei. Exige licença. Violá-la acarreta penas criminais.",
+        "A senadora Elizabeth Warren disse que Lutnick repetia «a mesma mentira de que o Departamento de Comércio não tem responsabilidade de fazer cumprir a lei se receber de um CEO uma promessa de dedinho de não deixar esses chips irem para a China».",
+        "O senador John Kennedy, da Louisiana, republicano, foi além. «Senhor secretário, acho que o senhor está prejudicando o seu país.»",
+      ],
+    },
+    {
+      heading: "Esta não é uma história partidária",
+      paragraphs: [
+        "Foi isso que mais me chamou a atenção. Um presidente republicano. Um republicano da Louisiana. Uma democrata de Massachusetts. Antes da audiência, Warren, Kennedy, Jim Banks e Andy Kim assinaram juntos uma carta pedindo ao Comércio que congelasse as licenças de exportação de chips para a China e para quatro países do Sudeste Asiático usados como pontos de trânsito.",
+        "Quando senadores que não concordam em quase nada concordam nisso, o problema não é a política. O problema é a porta.",
+      ],
+    },
+    {
+      heading: "Onde o secretário tem razão",
+      paragraphs: [
+        "Para ser justo, Lutnick tem razão em uma coisa. A Entity List é «uma empresa e um nome». Um comprador bloqueado pode abrir uma nova empresa no mês seguinte com outro nome. Quem já gerenciou cadeias de suprimento globais viu isso acontecer.",
+        "Mas a resposta para uma fechadura fraca é uma fechadura mais forte. Não é entregar a chave a quem ganha dinheiro quando a porta se abre.",
+        "Warren disse que Lutnick teria bloqueado uma regra que exigiria licenças para vendas de chips ao Sudeste Asiático, e teria interrompido dezenas de investigações em andamento envolvendo chips da Nvidia. Lutnick nega ter atrasado qualquer coisa. O Congresso vai esclarecer quem fez o quê. A estrutura é o problema de qualquer forma.",
+      ],
+    },
+    {
+      heading: "Por que o vendedor não pode ser o guarda da fronteira",
+      paragraphs: [
+        "Isso não é questão de opinião. Pela Export Control Reform Act de 2018, o Departamento de Comércio, por meio do seu Bureau of Industry and Security, administra os controles de exportação dos Estados Unidos. Esse é o trabalho. Está escrito na lei. Um secretário de Comércio que diz que o vendedor deve fazer cumprir as regras está abandonando a única responsabilidade que o Congresso deu ao seu departamento pelo nome.",
+        "Uma empresa ganha dinheiro com cada chip que envia. Isso não é crime. É o modelo de negócio. Mas significa que o vendedor sempre vai pender para a venda.",
+        "Uma empresa vê a fatura. Não vê para onde vai a caixa depois do armazém em Singapura. Não tem poder de intimação. Não pode colocar inspetores em um porto. Não pode ler um telegrama do Departamento de Estado. O governo pode fazer tudo isso. É por isso que o controle de exportações é trabalho do governo em todo país sério.",
+        "Nenhum país entrega sua alfândega aos seus exportadores. Não pedimos às companhias aéreas que façam sua própria segurança aeroportuária.",
+      ],
+    },
+    {
+      heading: "O que deve acontecer agora",
+      paragraphs: [],
+      list: [
+        "**O Comércio assume a fiscalização.** Dizer isso em voz alta, por escrito, a partir do topo.",
+        "**Licença para os centros de trânsito.** Exigir licenças para os chips mais avançados que vão para centros de transbordo conhecidos.",
+        "**Listar donos, não só nomes.** Uma nova empresa de fachada não deve zerar o relógio.",
+        "**Verificar o destino.** Colocar gente em campo para ver onde os chips realmente chegam.",
+      ],
+    },
+    {
+      heading: "A lição para todo líder",
+      paragraphs: [
+        "Todo dono de negócio aprende isso mais cedo ou mais tarde. Você pode delegar o trabalho. Não pode delegar a responsabilidade.",
+        "**A porta estava aberta. Todos na sala da audiência podiam vê-la. A única pergunta que resta é quem vai fechá-la, e quando.**",
+      ],
+    },
+  ],
+  faq: [
+    { q: "O que Howard Lutnick disse sobre a Nvidia e o controle de exportações?", a: "Na audiência do Comitê Bancário do Senado sobre a supervisão dos controles de exportação, em 17 de dezembro de 2026, o secretário de Comércio Howard Lutnick descreveu a Entity List como «uma empresa e um nome» e «ineficaz», e disse que «a resposta é que a Nvidia deve fazer cumprir suas próprias regras». Ele argumentou que a lista interna da Nvidia tinha o mesmo efeito que a Entity List do governo." },
+    { q: "O que é a Megaspeed e por que ela importa?", a: "A Megaspeed é uma empresa de nuvem com sede em Singapura que já foi uma das principais clientes da Nvidia. Autoridades dos EUA acreditam que ela levou chips da Nvidia para a China. A Nvidia parou de vender para ela em junho de 2025, mas o Comércio só a adicionou à Entity List em novembro de 2026. A Megaspeed e a Nvidia negam irregularidades." },
+    { q: "Quem é responsável por fazer cumprir os controles de exportação dos EUA?", a: "Pela Export Control Reform Act de 2018, o Bureau of Industry and Security do Departamento de Comércio administra e fiscaliza as Export Administration Regulations (EAR), que cobrem chips avançados. O Departamento de Estado administra o ITAR para itens de defesa. As empresas devem cumprir, mas a fiscalização é trabalho do governo." },
+    { q: "A lista interna de uma empresa é igual à Entity List?", a: "Não. A lista interna de uma empresa é uma política privada e voluntária, sem penalidades legais. A Entity List é uma norma do governo: é preciso licença para enviar às partes listadas, e as violações acarretam penas civis e criminais. Senadores dos dois partidos rejeitaram a ideia de que as duas sejam equivalentes." },
+    { q: "O que deveria mudar no controle de exportação de chips de IA?", a: "Jacques M. Jean defende que o Comércio assuma claramente a fiscalização, exija licenças para os chips mais avançados destinados a centros de transbordo conhecidos, liste os donos por trás das empresas e não apenas seus nomes, e verifique em campo onde os chips chegam." },
+    { q: "Quem é Jacques M. Jean?", a: "Jacques M. Jean é um fundador e tecnólogo americano nascido no Haiti. Começou a carreira como analista de segurança cibernética na Honeywell e passou 25 anos construindo sistemas de tecnologia em 15 países, incluindo a TI e a segurança cibernética de um projeto nuclear na China pela Invensys. É CEO da TechFides e copresidente fundador do American Business Council Gabon." },
+  ],
+};
