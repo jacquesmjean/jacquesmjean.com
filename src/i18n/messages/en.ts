@@ -4,7 +4,7 @@ const en: Messages = {
   meta: {
     title: "Jacques M. Jean: Founder, Technologist, Global Operator",
     description:
-      "Founder of TechFides and Levoila. 25 years across 15 countries. Now helping small business own its AI, and restoring sites the world has forgotten.",
+      "Jacques Jean (Jacques M. Jean) is the founder of TechFides and Levoila. 25 years across 15 countries. Now helping small business own its AI, and restoring sites the world has forgotten.",
   },
   nav: {
     work: "What I Do",
