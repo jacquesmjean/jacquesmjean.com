@@ -92,6 +92,256 @@ export interface Article {
 // Newest first. Inline markup: **bold** and [link text](url).
 export const articles: Article[] = [
   {
+    slug: "i-passed-out-alone-ambulance-bill-health-care",
+    eyebrow: "Perspectives · Policy",
+    tag: "Health Care · Accountability",
+    title: "I Passed Out Alone. My First Thought Was the Ambulance Bill.",
+    metaTitle: "I Passed Out Alone. My First Thought Was the Ambulance Bill. | Jacques M. Jean",
+    metaDescription:
+      "America spends $5.7 trillion on health care and ranks last. A founder on fearing the ambulance bill, a $350 checkup in China, and six questions for the new Congress in 2027.",
+    dek: "The richest country on earth spends the most on health care and covers fewer people every year. While China, Mexico and Singapore move forward, Washington plays ping pong with people's lives. 2027 is the test.",
+    summary:
+      "I passed out at home, alone. My first thought was what an ambulance would cost. My friend got a full checkup in China for $350 to $700. What happened to America?",
+    datePublished: "2026-12-31",
+    dateDisplay: "December 2026",
+    readTime: "10 min read",
+    keywords: ["US health care cost 2026", "ambulance bill fear", "ACA subsidies expired 2026", "Medicaid work requirements 2027", "COBRA after job loss", "medical tourism China West China Hospital", "Mexico Servicio Universal de Salud 2027", "El-Sayed Trump health care", "pharma payments to doctors Open Payments", "six questions for Congress health care"],
+    ogImage: "/images/perspectives/health-care-og.jpg",
+    hero: {
+      src: "/images/perspectives/health-care/phone-911-floor.jpg",
+      alt: "A smartphone lying on a hardwood living room floor at night, its screen showing 911 typed but not called, with car keys beside it",
+      caption: "911, typed but never called.",
+      credit: "!Illustration",
+      width: 2048,
+      height: 1365,
+    },
+    sections: [
+      {
+        paragraphs: [
+          "I passed out once at home. I was alone.",
+          "When I came back to myself, on the floor, confused, trying to understand what had just happened, my first clear thought was not about my heart or my head. It was about money. How much will an ambulance cost me?",
+          "So I made a decision no one should have to make. I sat there. I waited. I tried to judge, by myself, whether I was going to be okay. Then I got in my car and drove myself to an emergency clinic in my neighborhood.",
+          "At the time, I had already left corporate America to build my own company. I had spent two decades in executive roles, paying into this system with every paycheck. And still, in that moment, fear of the bill beat fear of the blackout.",
+          "Even today, before I book a basic checkup, I weigh the cost. I poured years into a system that now seems to care about me only when I pay. So I ask: what happens to those of us who paid in for a whole career and then stepped out to build something? And what happens to the millions who were never part of it at all?",
+          "Is this how a great country should serve its citizens?",
+          "Now compare that with a friend of mine who flew to China this year for a health checkup. He went to West China Hospital in Chengdu, known locally as Huaxi, one of the largest hospitals in the world and one of the top ranked in China. Not for surgery. Not for an experimental treatment. A checkup. Full body. Blood work, a CT scan, a consultation with a specialist, and someone at his side who spoke his language the whole time. The bill was between $350 and $700. He told me it was one of the best organized medical experiences of his life.",
+          "I have spent 25 years building systems in 15 countries. When a system costs the most and delivers the least, you don't blame the people using it. You look at the design. Right now, American health care is a design failure.",
+        ],
+        pullQuote: "My first clear thought was not about my heart or my head. It was about money. How much will an ambulance cost me?",
+      },
+      {
+        heading: "The bill you are afraid to get",
+        paragraphs: [
+          "My fear was not irrational. When you call an ambulance in America, you usually don't choose which company comes, and you have no idea if it works with your insurance. The federal law that protects patients from most surprise medical bills, the No Surprises Act, does not cover ground ambulances. In Texas, where I live, more than two out of three emergency ambulance rides include an out of network charge.",
+          "I am not alone in hesitating. More than a third of American adults say they skipped or postponed care they needed in the past year because of the cost. Three out of four uninsured adults say the same. And when people do get care, the bill follows them. Four in ten American adults carry debt from medical or dental bills.",
+          "Think about what that means. A country where people sit on the floor after a blackout and do math.",
+        ],
+      },
+      {
+        heading: "Lose your job, lose your doctor",
+        paragraphs: [
+          "In America, health insurance is tied to your job. That works until the day it doesn't.",
+          "The average family plan through an employer now costs $28,303 a year. While you work, your employer pays most of it and you pay about $7,471. The day you are laid off, that changes. You can keep the same plan through COBRA, but now you pay the whole premium yourself, at the exact moment your paycheck stops.",
+          "So a family that just lost its income faces a choice: pay more than $2,000 a month to stay insured, or go without and pray nobody gets sick. One accident, one diagnosis, one ambulance ride, and a layoff becomes a debt that lasts for years. Among Americans with health care debt, more than four in ten say they used up all or most of their savings. Some never recover, and end up in bankruptcy.",
+          "In most of the countries I will talk about here, losing your job does not mean losing your health care. In America, it does.",
+        ],
+      },
+      {
+        heading: "The most expensive system in the world",
+        paragraphs: [
+          "This month, the government's own actuaries published the numbers. The United States spent $5.7 trillion on health care in 2025. That is $16,667 for every person in the country, and 18.5 percent of the entire economy.",
+          "For that money, we should have the best health system on earth. We don't.",
+          "The Commonwealth Fund compares the U.S. with other wealthy countries every few years. In its latest report, America ranked last again, behind Canada, Germany, France, the United Kingdom and Australia. Among those ten countries, Americans live the shortest lives and have the most avoidable deaths.",
+          "And even with all that spending, about 28 million Americans had no health insurance last year.",
+        ],
+      },
+      {
+        heading: "2026: we made it worse on purpose",
+        paragraphs: [
+          "Then came this year.",
+          "The extra subsidies that helped families buy coverage expired on January 1. Democrats built them with an end date. Republicans refused to extend them. The families in the middle saw what they pay in premiums jump 114 percent on average to keep the same plan. That is more than $1,000 a year.",
+          "People did what anyone would do. They dropped coverage. By June, enrollment in the ACA marketplace was down 13 percent.",
+          "More is coming. New Medicaid work requirements take effect nationally in 2027, and about 5 million people are expected to lose Medicaid because of them. Add everything together and the estimate is more than 14 million additional Americans without insurance by 2034.",
+          "This is the ping pong I can no longer watch. One party builds a program on a timer. The other lets the timer run out. The ball goes back and forth across the net. The person in the middle is a small business owner, a contractor, a retiree, a parent with a sick child. They are not keeping score. They are trying to stay alive.",
+        ],
+      },
+      {
+        heading: "Meanwhile, the rest of the world is moving",
+        paragraphs: [
+          "**China** has turned the health checkup into an export. In the first half of 2024 alone, Shanghai handled more than 300,000 international medical visits. The industry has a name for it: reverse medical tourism. A generation ago, Chinese families flew to the West for care. Now the flights are going the other way.",
+          "**Mexico** launches its Universal Health Service on January 1, 2027. One credential that lets a person walk into any public clinic, no matter where they work. It starts with seniors and people with disabilities, and then extends to the whole population. Its home visit program, Salud Casa por Casa, has already made more than 18 million visits, with nurses and doctors going door to door. I studied economics in Guadalajara. I know what this step means for Mexican families. The road will be hard. A card is not a clinic, and Mexico still has to fund what it promises. But the direction is clear. Mexico is opening the door while we are closing ours.",
+          "**Singapore** covers every citizen through a national insurance plan, MediShield Life, and its people live some of the longest lives in the world. It spends about 4 percent of its economy on health care. We spend more than four times that share.",
+          "**Canada** covers everyone too, but it has its own problem. The median wait from a family doctor's referral to treatment reached 30.7 weeks in 2026, a record. That is the honest part of this conversation. No country has a perfect system. The difference is this: too many Canadians wait. Too many Americans simply go without.",
+        ],
+      },
+      {
+        heading: "What America does well",
+        paragraphs: [
+          "The U.S. is not failing everywhere. In the same Commonwealth Fund study that ranks us last overall, we rank second on care process: preventive screenings, mammograms, vaccinations. Our hospitals, our research and our medicines lead the world.",
+          "The problem is not talent or technology. The problem is cost and access. Take medicine: generic drugs are actually cheaper in America. Brand-name drugs are where Americans get hit. The same pill, from the same factory, at a very different price depending on which passport you carry.",
+        ],
+      },
+      {
+        heading: "Why 2027 is the test",
+        paragraphs: [
+          "The voters spoke in November. The cost of living, and the cost of health care inside it, was at the top of their worries.",
+          "Something unusual happened after the election. Abdul El-Sayed, the new senator from Michigan and a physician, made President Trump an offer: guarantee health care for every American, and you can put your name on it. \"I don't care what we call it,\" he said. The president shared the idea and said he would meet with him. Peggy Flanagan, Minnesota's new senator, backed the push.",
+          "I don't know if it will happen. A meeting is not a law. Plenty of people in both parties will ask how to pay for it, and they should ask. But for the first time in years, the two sides are talking about the same goal instead of hitting the ball back over the net.",
+        ],
+      },
+      {
+        heading: "Six questions for the new Congress",
+        paragraphs: [
+          "When the new Congress debates health care in 2027, this must be priority one. Here are six questions I would put on the table of every member, from both parties.",
+          "**1. The cost. Why do we pay the most and get the least?** We spend $16,667 per person and still rank last among wealthy nations. You know what a car costs before you buy it. Why can't you know what a CT scan or an ambulance ride costs before you get one?",
+          "**2. Access for all. Should your health depend on your job?** A layoff should not mean losing your doctor. And the millions who never had a corporate job, the gig workers, the small business owners, the people between chapters, deserve the same door into care as everyone else.",
+          "**3. Proactive care. Why do we wait for people to get sick?** Six in ten American adults live with a chronic disease. Ninety percent of what we spend on health care goes to people with chronic and mental health conditions. Prevention has to start where people live and learn: at home and at school. Mexico now sends nurses to the homes of seniors and people with disabilities. We have school buildings in every town. Why not a nurse and a basic screening in every one of them?",
+          "**4. Nutrition. Are we feeding the problem?** Poor nutrition is one of the main drivers of chronic disease. What we serve our children at lunch, and what we put on our shelves, shapes our health bill twenty years from now. Food is the first medicine, and it is the cheapest one.",
+          "**5. Technology. Why is it still so hard to see a doctor?** This is my field, and I can tell you the tools exist. Telehealth, one health record that follows the patient, AI that helps a doctor see more people with better information. China runs a full checkup in a morning. The question is not whether technology can make care faster and cheaper. The question is whether we will let it reach everyone, not only those who can pay.",
+          "**6. The drug industry. Who is really writing the prescription?** Americans pay on average 2.78 times what other countries pay for prescription drugs. In 2025, drug and device companies paid $14.67 billion to doctors and teaching hospitals. Most of it went to research. But $3.92 billion were general payments: consulting fees, speaking fees, meals. The industry says payments don't buy influence. Research suggests doctors who receive them are more likely to prescribe that company's drug. The relationship between the companies that make the drugs and the people who prescribe them is too close. Congress should ask who benefits.",
+          "In business, you set a goal, a deadline and a name next to it. Congress should do the same: guaranteed coverage for every American, whatever name goes on the card, with a plan to pay for it that both parties sign, and a date to deliver it.",
+          "The richest country in the world should not have its people flying across the Pacific for a checkup they cannot afford at home. And no one, after passing out alone on their floor, should have to decide whether they can afford to call for help. My friend got his answers in one well organized visit. Americans deserve the same.",
+          "2027 is the year we find out whether Washington is serious.",
+          "---",
+        ],
+      },
+      {
+        heading: "Sources",
+        paragraphs: [
+          "- KFF, 2026 Employer Health Benefits Survey, October 2026 - KFF, Americans' Challenges with Health Care Costs, April 2026; KFF Health Care Debt Survey, 2022 - KFF / Peterson Health System Tracker, Ground Ambulance Rides and Potential for Surprise Billing - CMS Open Payments, Program Year 2025 data, June 2026; Healthcare Brew, 2026 - CDC, Chronic Diseases in America; Congressional Joint Economic Committee, Chronic Conditions - CMS Office of the Actuary, National Health Expenditures 2025, Health Affairs, December 16, 2026 - The Commonwealth Fund, Mirror, Mirror 2024 and 2021 - KFF, ACA Marketplace enrollment and premium analyses, 2026 - KFF, Work Requirement Provisions in the 2025 Reconciliation Law; CBO estimates - China Daily and Shanghai Municipal Government, Foreigners check in to China for hospital expertise, February 2026 - Government of Mexico, Servicio Universal de Salud announcements, 2026; Mexico Business News, 2026 - Singapore Ministry of Health; The Commonwealth Fund, Singapore country profile - Fraser Institute, Waiting Your Turn 2026 - RAND / ASPE, International Prescription Drug Price Comparisons (2022 data), 2024 - Bloomberg Government, New York Times, Fox 2 Detroit, November 2026 (El-Sayed and Trump)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Why are Americans afraid to call an ambulance?",
+        a: "Ground ambulance rides are not covered by the federal No Surprises Act, and patients usually cannot choose which ambulance company comes. In Texas and six other states, more than two thirds of emergency ground ambulance rides include an out of network charge, which can leave patients with a surprise bill.",
+      },
+      {
+        q: "What happened to U.S. health coverage in 2026?",
+        a: "The enhanced ACA premium tax credits expired at the end of 2025. Marketplace enrollees faced an average 114 percent increase in what they pay to keep the same plan, and enrollment fell 13 percent. New Medicaid work requirements take effect nationally in 2027, and estimates put the increase in uninsured Americans above 14 million by 2034.",
+      },
+      {
+        q: "What happens to your health insurance when you lose your job?",
+        a: "Most Americans get coverage through work. After a layoff, COBRA lets you keep the same plan, but you pay the full premium yourself. The average employer family plan cost $28,303 in 2026, so keeping it can cost more than $2,000 a month at the moment income stops.",
+      },
+      {
+        q: "How much does the United States spend on health care?",
+        a: "The U.S. spent $5.7 trillion on health care in 2025, or $16,667 per person, equal to 18.5 percent of GDP, according to CMS actuaries. Yet the Commonwealth Fund's Mirror, Mirror 2024 report ranked the U.S. last among ten wealthy countries, with the shortest lives and the most avoidable deaths.",
+      },
+      {
+        q: "How do other countries compare, such as China, Mexico, Singapore and Canada?",
+        a: "China is drawing foreign patients for fast, affordable care, with Shanghai alone handling more than 300,000 international medical visits in the first half of 2024. Mexico launches its Universal Health Service on January 1, 2027, starting with seniors and people with disabilities. Singapore covers every citizen and spends about 4 percent of GDP on health care. Canada covers everyone but has record wait times.",
+      },
+      {
+        q: "What questions does Jacques M. Jean want the new Congress to answer?",
+        a: "Six: why the U.S. pays the most and gets the least; whether health should depend on having a job; why prevention does not start at home and at school; whether we are feeding chronic disease through poor nutrition; why technology has not made care faster and accessible to all; and whether the drug industry is too close to the doctors who prescribe its products.",
+      },
+      {
+        q: "Who is Jacques M. Jean?",
+        a: "Jacques M. Jean is a Haitian-born American founder and technologist who spent 25 years building technology systems for companies like Honeywell, Invensys and Schneider Electric across 15 countries. He is CEO of TechFides and Founder and Chair of Levoila, and he built three public libraries in northern Haiti.",
+      },
+    ],
+    sources: [
+      {
+        label: "CMS actuaries in Health Affairs: Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025, December 16, 2026",
+        url: "https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.01637",
+      },
+      {
+        label: "The Commonwealth Fund: Mirror, Mirror 2024, U.S. health system ranks last among 10 nations, September 2024",
+        url: "https://commonwealthfund.org/press-release/2024/new-international-study-us-health-system-fails-many-americans-ranks-lowest",
+      },
+      {
+        label: "CDC NCHS: U.S. Uninsured Rate Unchanged in 2025, May 28, 2026",
+        url: "https://www.cdc.gov/nchs/pressroom/releases/20260528.html",
+      },
+      {
+        label: "KFF: ACA Marketplace Enrollment Is Down By 3 Million After Big Jump in Premium Payments, June 2026",
+        url: "https://www.kff.org/quick-insights/aca-marketplace-enrollment-is-down-by-3-million-after-big-jump-in-premium-payments/",
+      },
+      {
+        label: "KFF: Midterm Election Update, The Affordable Care Act Marketplaces, 2026",
+        url: "https://www.kff.org/health-reform/issue-brief/midterm-election-update-the-affordable-care-act-marketplaces/",
+      },
+      {
+        label: "Yahoo Finance: How 17M Americans enrolled in Medicaid and ACA plans could lose their health insurance by 2034",
+        url: "https://www.yahoo.com/news/17m-americans-enrolled-medicaid-aca-122900483.html",
+      },
+      {
+        label: "KFF: 2026 Employer Health Benefits Survey, October 22, 2026",
+        url: "https://kff.org/ehbs",
+      },
+      {
+        label: "KFF: Americans' Challenges with Health Care Costs, April 30, 2026",
+        url: "https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/",
+      },
+      {
+        label: "KFF: Health Care Debt in the U.S., 2022",
+        url: "https://kff.org/health-costs/report/kff-health-care-debt-survey/",
+      },
+      {
+        label: "KFF: Half of emergency ambulance rides lead to out-of-network bills for privately insured patients",
+        url: "https://www.kff.org/health-costs/analysis-half-of-emergency-ambulance-rides-lead-to-out-of-network-bills-for-privately-insured-patients/",
+      },
+      {
+        label: "China Daily via Shanghai Municipal Government: Foreigners check in to China for hospital expertise, February 4, 2026",
+        url: "https://english.shanghai.gov.cn/en-PatientStories/20260204/22f9cf20dd344f309eb638c391d0e381.html",
+      },
+      {
+        label: "West China Hospital, Sichuan University: About Us",
+        url: "https://wchscu.cn/About_Us.html",
+      },
+      {
+        label: "El Cronista: El Servicio Universal de Salud comenzará a operar el 1 de enero de 2027",
+        url: "https://www.cronista.com/mexico/actualidad-mx/el-servicio-universal-de-salud-comenzara-a-operar-el-1-de-enero-de-2027-quienes-seran-los-primeros-beneficiarios/",
+      },
+      {
+        label: "Singapore Ministry of Health: Achieving more with less, Singapore's healthcare expenditure",
+        url: "https://moh.gov.sg/resources-statistics/educational-resources/achieving-more-with-less---singapore's-healthcare-expenditure",
+      },
+      {
+        label: "Fraser Institute: Waiting Your Turn, Wait Times for Health Care in Canada, 2026",
+        url: "https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026-newsrelease.pdf",
+      },
+      {
+        label: "RAND: Prescription Drug Prices in the U.S. Are 2.78 Times Those in Other Countries, February 2024",
+        url: "https://rand.org/news/press/2024/02/01.html",
+      },
+      {
+        label: "CMS: Open Payments, Program Year 2025 data",
+        url: "https://www.cms.gov/OpenPayments",
+      },
+      {
+        label: "Healthcare Brew: Pharma companies paid providers $14.7 billion in 2025. What does that mean?",
+        url: "https://www.healthcare-brew.com/stories/pharma-companies-paid-providers-usd14-7-billion-in-2025-what-does-that-mean",
+      },
+      {
+        label: "CDC: Chronic Diseases in America",
+        url: "https://www.cdc.gov/chronicdisease/resources/infographic/chronic-diseases.htm",
+      },
+      {
+        label: "Congressional Joint Economic Committee: Chronic conditions",
+        url: "https://www.jec.senate.gov/public/_cache/files/05d4343b-91e3-4c0f-bd50-9376fa86a2ce/jec-chronic-conditions-final.pdf",
+      },
+      {
+        label: "Bloomberg Government: El-Sayed appeals to Trump, RFK Jr. on healthcare collaboration",
+        url: "https://news.bloomberglaw.com/health-law-and-business/el-sayed-appeals-to-trump-rfk-jr-on-healthcare-collaboration",
+      },
+      {
+        label: "KUTV: Michigan Sen.-elect El-Sayed outlines health care, farm priorities",
+        url: "https://kutv.com/news/nation-world/michigan-senator-elect-abdul-el-sayed-health-care-farm-priorities-interview-watch-",
+      },
+      {
+        label: "Fox 2 Detroit: Abdul El-Sayed gets Trump's attention with 'Trumpcare' healthcare pitch, November 27, 2026",
+        url: "https://www.fox2detroit.com/news/abdul-el-sayed-trumpcare-healthcare-meeting-reports",
+      },
+      {
+        label: "The New York Times via GV Wire: With 'TrumpCare,' a progressive Democrat plays to the president's ego, November 25, 2026",
+        url: "https://gvwire.com/2026/11/25/with-trumpcare-a-progressive-democrat-plays-to-the-presidents-ego/",
+      },
+    ],
+  },
+  {
     slug: "nvidia-must-enforce-its-own-rules-export-controls",
     eyebrow: "Perspectives · Policy",
     tag: "Export Controls · Accountability",
