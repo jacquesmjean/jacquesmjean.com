@@ -1,8 +1,8 @@
 import type { Locale } from "@/i18n/locales";
-import { handshakeFr, ownYourAiFr, jensenFr, worldFr, inTimeFr, threeDealsFr, haitiFr, exportControlsFr } from "./articles-fr";
-import { handshakeEs, ownYourAiEs, jensenEs, worldEs, haitiEs, exportControlsEs } from "./articles-es";
-import { handshakePt, ownYourAiPt, jensenPt, worldPt, exportControlsPt } from "./articles-pt";
-import { handshakeHt, ownYourAiHt, jensenHt, worldHt, haitiHt, exportControlsHt } from "./articles-ht";
+import { handshakeFr, ownYourAiFr, jensenFr, worldFr, inTimeFr, threeDealsFr, haitiFr, exportControlsFr, healthCareFr } from "./articles-fr";
+import { handshakeEs, ownYourAiEs, jensenEs, worldEs, haitiEs, exportControlsEs, healthCareEs } from "./articles-es";
+import { handshakePt, ownYourAiPt, jensenPt, worldPt, exportControlsPt, healthCarePt } from "./articles-pt";
+import { handshakeHt, ownYourAiHt, jensenHt, worldHt, haitiHt, exportControlsHt, healthCareHt } from "./articles-ht";
 
 export interface ArticleFigure {
   src: string;
@@ -202,13 +202,6 @@ export const articles: Article[] = [
           "In business, you set a goal, a deadline and a name next to it. Congress should do the same: guaranteed coverage for every American, whatever name goes on the card, with a plan to pay for it that both parties sign, and a date to deliver it.",
           "The richest country in the world should not have its people flying across the Pacific for a checkup they cannot afford at home. And no one, after passing out alone on their floor, should have to decide whether they can afford to call for help. My friend got his answers in one well organized visit. Americans deserve the same.",
           "2027 is the year we find out whether Washington is serious.",
-          "---",
-        ],
-      },
-      {
-        heading: "Sources",
-        paragraphs: [
-          "- KFF, 2026 Employer Health Benefits Survey, October 2026 - KFF, Americans' Challenges with Health Care Costs, April 2026; KFF Health Care Debt Survey, 2022 - KFF / Peterson Health System Tracker, Ground Ambulance Rides and Potential for Surprise Billing - CMS Open Payments, Program Year 2025 data, June 2026; Healthcare Brew, 2026 - CDC, Chronic Diseases in America; Congressional Joint Economic Committee, Chronic Conditions - CMS Office of the Actuary, National Health Expenditures 2025, Health Affairs, December 16, 2026 - The Commonwealth Fund, Mirror, Mirror 2024 and 2021 - KFF, ACA Marketplace enrollment and premium analyses, 2026 - KFF, Work Requirement Provisions in the 2025 Reconciliation Law; CBO estimates - China Daily and Shanghai Municipal Government, Foreigners check in to China for hospital expertise, February 2026 - Government of Mexico, Servicio Universal de Salud announcements, 2026; Mexico Business News, 2026 - Singapore Ministry of Health; The Commonwealth Fund, Singapore country profile - Fraser Institute, Waiting Your Turn 2026 - RAND / ASPE, International Prescription Drug Price Comparisons (2022 data), 2024 - Bloomberg Government, New York Times, Fox 2 Detroit, November 2026 (El-Sayed and Trump)",
         ],
       },
     ],
@@ -340,6 +333,7 @@ export const articles: Article[] = [
         url: "https://gvwire.com/2026/11/25/with-trumpcare-a-progressive-democrat-plays-to-the-presidents-ego/",
       },
     ],
+    translations: { fr: healthCareFr, ht: healthCareHt, es: healthCareEs, pt: healthCarePt },
   },
   {
     slug: "nvidia-must-enforce-its-own-rules-export-controls",
