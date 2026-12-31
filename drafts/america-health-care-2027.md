@@ -2,11 +2,11 @@
 
 ---
 
-I passed out once at home. I was alone.
+I passed out once at home, in my bathroom. I was alone.
 
-When I came back to myself, on the floor, confused, trying to understand what had just happened, my first clear thought was not about my heart or my head. It was about money. How much will an ambulance cost me?
+I hit my head on the way down and split my forehead open. When I came back to myself, on the tile floor, bleeding, confused, trying to understand what had just happened, my first clear thought was not about my head. It was about money. How much will an ambulance cost me?
 
-So I made a decision no one should have to make. I sat there. I waited. I tried to judge, by myself, whether I was going to be okay. Then I got in my car and drove myself to an emergency clinic in my neighborhood.
+So I made a decision no one should have to make. I crawled to my bedroom and sat on the floor by the bed. I passed out again. When I came to, I sat there for an hour, trying to judge, by myself, whether I was going to be okay. Then I got in my car and drove myself to the emergency room.
 
 At the time, I had already left corporate America to build my own company. I had spent two decades in executive roles, paying into this system with every paycheck. And still, in that moment, fear of the bill beat fear of the blackout.
 

@@ -1,14 +1,14 @@
 # LinkedIn post: I Passed Out Alone. My First Thought Was the Ambulance Bill.
 
-Post with the cover image (public/images/perspectives/health-care-og.jpg). Put the link in the first comment if you prefer more reach.
+Post with two photos: public/images/perspectives/health-care/that-night.jpg and the-scar.jpg (real photos stop the scroll far better than a link card). Put the link in the first comment.
 
 ---
 
-I passed out once at home. I was alone.
+I passed out alone in my bathroom. I hit my head and split my forehead open.
 
-When I came to, my first thought was not my heart. It was the bill. How much will an ambulance cost me?
+When I came to, bleeding on the tile, my first thought was not my head. It was the bill. How much will an ambulance cost me?
 
-So I sat on the floor and waited. Then I drove myself to a clinic.
+So I crawled to my bedroom. I passed out again. I sat there for an hour. Then I drove myself to the ER.
 
 I had spent two decades paying into this system. Even today, I weigh the cost before I book a basic checkup.
 

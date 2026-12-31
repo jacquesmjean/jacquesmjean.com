@@ -616,20 +616,20 @@ export const healthCarePt: ArticleTranslation = {
   dateDisplay: "Dezembro de 2026",
   readTime: "10 min de leitura",
   keywords: ["custo da saúde nos EUA 2026", "medo da conta da ambulância", "fim dos subsídios ACA 2026", "exigências de trabalho do Medicaid 2027", "COBRA após perder o emprego", "turismo médico China Hospital da China Ocidental", "México Serviço Universal de Saúde 2027", "El-Sayed Trump saúde", "pagamentos da indústria farmacêutica a médicos", "seis perguntas ao Congresso sobre saúde"],
-  heroCaption: "911, digitado mas nunca chamado.",
+  heroCaption: "Onde aconteceu.",
   sections: [
     {
       paragraphs: [
-        "Uma vez desmaiei em casa. Eu estava sozinho.",
-        "Quando voltei a mim, no chão, confuso, tentando entender o que tinha acabado de acontecer, meu primeiro pensamento claro não foi sobre meu coração nem sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
-        "Então tomei uma decisão que ninguém deveria ter que tomar. Fiquei sentado. Esperei. Tentei avaliar, sozinho, se eu ia ficar bem. Depois entrei no carro e dirigi até uma clínica de emergência no meu bairro.",
+        "Uma vez desmaiei em casa, no meu banheiro. Eu estava sozinho.",
+        "Na queda, bati a cabeça e abri a testa. Quando voltei a mim, no chão de ladrilho, sangrando, confuso, tentando entender o que tinha acabado de acontecer, meu primeiro pensamento claro não foi sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
+        "Então tomei uma decisão que ninguém deveria ter que tomar. Rastejei até o quarto e me sentei no chão ao lado da cama. Desmaiei de novo. Quando voltei a mim, fiquei sentado ali por uma hora, tentando avaliar, sozinho, se eu ia ficar bem. Depois entrei no carro e dirigi até o pronto-socorro.",
         "Naquela época, eu já tinha deixado o mundo corporativo para criar minha própria empresa. Tinha passado duas décadas em cargos executivos, contribuindo para esse sistema a cada salário. E mesmo assim, naquele momento, o medo da conta foi maior que o medo do desmaio.",
         "Ainda hoje, antes de marcar um check-up básico, eu peso o custo. Dei anos a um sistema que agora parece cuidar de mim só quando eu pago. Então pergunto: o que acontece com quem contribuiu a carreira inteira e depois saiu para construir algo? E o que acontece com os milhões que nunca fizeram parte dele?",
         "É assim que um grande país deve servir seus cidadãos?",
         "Agora compare com um amigo que viajou à China este ano para um check-up. Ele foi ao Hospital da China Ocidental, em Chengdu, que os moradores chamam de Huaxi, um dos maiores hospitais do mundo e um dos mais bem classificados da China. Não para uma cirurgia. Não para um tratamento experimental. Para um check-up. Completo. Exames de sangue, uma tomografia, uma consulta com um especialista e alguém ao lado dele que falava a língua dele o tempo todo. A conta: entre US$ 350 e 700. Ele me disse que foi uma das experiências médicas mais bem organizadas da vida dele.",
         "Passei 25 anos construindo sistemas em 15 países. Quando um sistema custa mais e entrega menos, não se culpa quem o usa. Olha-se para o projeto. Hoje, a saúde americana é uma falha de projeto.",
       ],
-      pullQuote: "Meu primeiro pensamento claro não foi sobre meu coração nem sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
+      pullQuote: "Meu primeiro pensamento claro não foi sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
     },
     {
       heading: "A conta que dá medo receber",
@@ -638,6 +638,7 @@ export const healthCarePt: ArticleTranslation = {
         "Não sou o único que hesita. Mais de um terço dos adultos americanos diz ter deixado de receber ou adiado cuidados de que precisava no último ano por causa do custo. Três em cada quatro adultos sem seguro dizem o mesmo. E quando as pessoas se tratam, a conta vai atrás delas. Quatro em cada dez adultos americanos têm dívidas com despesas médicas ou odontológicas.",
         "Pense no que isso significa. Um país onde as pessoas ficam sentadas no chão depois de um desmaio fazendo contas.",
       ],
+      figureCaption: "Naquela noite, depois de rastejar até a cama.",
     },
     {
       heading: "Perde o emprego, perde o médico",
@@ -705,6 +706,7 @@ export const healthCarePt: ArticleTranslation = {
         "O país mais rico do mundo não deveria ter seu povo atravessando o Pacífico por um check-up que não consegue pagar em casa. E ninguém, depois de desmaiar sozinho no chão, deveria ter que decidir se pode pagar para pedir ajuda. Meu amigo teve suas respostas em uma única visita bem organizada. Os americanos merecem o mesmo.",
         "2027 é o ano em que vamos descobrir se Washington fala sério.",
       ],
+      figureCaption: "A cicatriz que ainda carrego.",
     },
   ],
   faq: [
