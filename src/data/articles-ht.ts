@@ -746,3 +746,116 @@ export const exportControlsHt: ArticleTranslation = {
     { q: "Kiyès Jacques M. Jean ye?", a: "Jacques M. Jean se yon fondatè ak teknològ ameriken ki fèt Ayiti. Li te kòmanse karyè li kòm analis sibèsekirite nan Honeywell e li pase 25 an ap bati sistèm teknoloji nan 15 peyi, tankou enfòmatik ak sibèsekirite yon pwojè nikleyè Lachin pou Invensys. Li se CEO TechFides ak ko-prezidan fondatè American Business Council Gabon." },
   ],
 };
+
+export const healthCareHt: ArticleTranslation = {
+  eyebrow: "Pèspektiv · Politik",
+  tag: "Sante · Responsablite",
+  title: "Mwen te endispoze pou kont mwen. Premye bagay mwen te panse se te bòdwo anbilans lan.",
+  metaTitle: "Mwen te endispoze pou kont mwen. Premye bagay mwen te panse se te bòdwo anbilans lan. | Jacques M. Jean",
+  metaDescription: "Etazini depanse 5,7 milya milya dola pou sante epi li dènye. Yon fondatè pale de laperèz bòdwo anbilans, yon egzamen 350 dola nan peyi Chin, ak sis kesyon pou nouvo Kongrè a an 2027.",
+  dek: "Peyi ki pi rich sou latè a depanse plis pase tout moun pou sante, epi chak ane li kouvri mwens moun. Pandan Chin, Meksik ak Singapou ap avanse, Washington ap jwe ping-pong ak lavi moun. 2027 ap egzamen an.",
+  summary: "Mwen te endispoze lakay mwen, pou kont mwen. Premye bagay mwen te panse se konbyen yon anbilans t ap koute. Zanmi m te fè yon egzamen konplè nan peyi Chin pou 350 a 700 dola. Sa k te pase Amerik?",
+  dateDisplay: "Desanm 2026",
+  readTime: "10 minit lekti",
+  keywords: ["pri sante Etazini 2026", "laperèz bòdwo anbilans", "sibvansyon ACA fini 2026", "kondisyon travay Medicaid 2027", "COBRA apre ou pèdi travay", "touris medikal Chin Lopital Chin Lwès", "Meksik Sèvis Inivèsèl Sante 2027", "El-Sayed Trump sante", "peman konpayi medikaman bay doktè", "sis kesyon pou Kongrè a sou sante"],
+  heroCaption: "911, tape men pa janm rele.",
+  sections: [
+    {
+      paragraphs: [
+        "Yon jou, mwen te endispoze lakay mwen. Mwen te pou kont mwen.",
+        "Lè m te reprann konesans, atè a, twouble, ap eseye konprann sa k te fèk rive m, premye bagay klè mwen te panse se pa t kè m ni tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
+        "Kidonk mwen te pran yon desizyon pèsonn pa ta dwe janm oblije pran. Mwen te rete chita. Mwen te tann. Mwen te eseye jije, pou kont mwen, si m t ap byen. Apre sa, mwen te monte nan machin mwen epi mwen te kondui al nan yon klinik ijans nan katye a.",
+        "Lè sa a, mwen te deja kite lavi antrepriz la pou m bati pwòp konpayi pa m. Mwen te pase ven ane nan pòs dirijan, ap peye nan sistèm sa a ak chak chèk. E malgre sa, nan moman sa a, laperèz bòdwo a te pi fò pase laperèz endispozisyon an.",
+        "Jodi a menm, anvan m pran randevou pou yon senp egzamen, mwen kalkile pri a. Mwen te bay plizyè ane bay yon sistèm ki sanble pa okipe m sof si m peye. Kidonk mwen mande: sa k ap rive moun tankou nou ki te peye pandan tout yon karyè epi ki te soti pou bati yon bagay? E sa k ap rive milyon moun ki pa t janm fè pati l menm?",
+        "Èske se konsa yon gwo peyi dwe sèvi sitwayen li?",
+        "Kounye a konpare sa ak yon zanmi m ki te vwayaje Chin ane sa a pou yon egzamen sante. Li te ale nan Lopital Chin Lwès nan Chengdu, moun la yo rele Huaxi, youn nan pi gwo lopital sou latè e youn nan pi byen klase nan peyi Chin. Pa pou yon operasyon. Pa pou yon tretman eksperimantal. Pou yon egzamen. Konplè. Egzamen san, yon eskanè, yon konsiltasyon ak yon espesyalis, ak yon moun bò kote l ki t ap pale lang li tout tan. Bòdwo a: ant 350 ak 700 dola. Li di m se te youn nan eksperyans medikal ki pi byen òganize nan lavi l.",
+        "Mwen pase 25 ane ap bati sistèm nan 15 peyi. Lè yon sistèm koute plis pase tout epi li bay mwens, ou pa blame moun k ap sèvi ak li. Ou gade jan li konstwi. Jodi a, sistèm sante ameriken an se yon echèk konsepsyon.",
+      ],
+      pullQuote: "Premye bagay klè mwen te panse se pa t kè m ni tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
+    },
+    {
+      heading: "Bòdwo ou pè resevwa a",
+      paragraphs: [
+        "Laperèz mwen pa t san rezon. Lè w rele yon anbilans ann Amerik, anjeneral ou pa chwazi ki konpayi ki vini, e ou pa konnen si li travay ak asirans ou. Lwa federal ki pwoteje pasyan kont pifò bòdwo medikal sipriz, No Surprises Act, pa kouvri anbilans sou wout. Nan Teksas, kote m rete a, plis pase de vwayaj anbilans ijans sou twa gen yon frè andeyò rezo.",
+        "Se pa mwen sèl ki ezite. Plis pase yon granmoun ameriken sou twa di yo te sote oswa ranvwaye swen yo te bezwen ane pase a akoz pri a. Twa granmoun san asirans sou kat di menm bagay la. E lè moun yo pran swen, bòdwo a swiv yo. Kat granmoun ameriken sou dis gen dèt akoz bòdwo medikal oswa dantè.",
+        "Panse ak sa sa vle di. Yon peyi kote moun rete chita atè apre yon endispozisyon ap fè kalkil.",
+      ],
+    },
+    {
+      heading: "Pèdi travay ou, pèdi doktè ou",
+      paragraphs: [
+        "Ann Amerik, asirans sante mare ak travay ou. Sa mache jiskaske jou li pa mache ankò.",
+        "Yon plan fanmi mwayen ki soti nan patwon an koute 28 303 dola pa ane kounye a. Pandan w ap travay, patwon an peye pi gwo pati a epi ou peye anviwon 7 471 dola. Jou yo revoke w, sa chanje. Ou ka kenbe menm plan an ak COBRA, men kounye a se ou ki peye tout prim lan, egzakteman nan moman lajan pa w la sispann rantre.",
+        "Kidonk yon fanmi ki fèk pèdi revni l gen yon chwa pou l fè: peye plis pase 2 000 dola pa mwa pou l rete asire, oswa rete san asirans epi priye pou pèsonn pa tonbe malad. Yon aksidan, yon dyagnostik, yon vwayaj anbilans, epi yon revokasyon tounen yon dèt ki dire plizyè ane. Pami Ameriken ki gen dèt sante, plis pase kat sou dis di yo te depanse tout oswa pi fò ekonomi yo. Gen kèk ki pa janm refè, epi yo fini fè fayit.",
+        "Nan pifò peyi m ap pale de yo la a, pèdi travay ou pa vle di pèdi swen sante ou. Ann Amerik, se sa li vle di.",
+      ],
+    },
+    {
+      heading: "Sistèm ki pi chè sou latè",
+      paragraphs: [
+        "Mwa sa a, aktyè gouvènman an yo menm te pibliye chif yo. Etazini te depanse 5,7 milya milya dola pou sante an 2025. Sa fè 16 667 dola pou chak moun nan peyi a, ak 18,5 pousan tout ekonomi an.",
+        "Ak lajan sa a, nou ta dwe gen pi bon sistèm sante sou latè. Nou pa genyen l.",
+        "Commonwealth Fund la konpare Etazini ak lòt peyi rich chak kèk ane. Nan dènye rapò li, Amerik te fini dènye ankò, dèyè Kanada, Almay, Lafrans, Wayòm Ini ak Ostrali. Pami dis peyi sa yo, se Ameriken ki viv mwens lontan e ki gen plis lanmò ki te ka evite.",
+        "E menm ak tout depans sa yo, anviwon 28 milyon Ameriken pa t gen okenn asirans sante ane pase a.",
+      ],
+    },
+    {
+      heading: "2026: nou fè l vin pi mal espre",
+      paragraphs: [
+        "Epi ane sa a rive.",
+        "Sibvansyon siplemantè ki t ap ede fanmi yo achte kouvèti te fini 1ye janvye. Demokrat yo te kreye yo ak yon dat pou yo fini. Repibliken yo te refize pwolonje yo. Fanmi ki kenbe nan mitan an te wè sa yo peye pou prim monte 114 pousan an mwayèn pou yo kenbe menm plan an. Sa fè plis pase 1 000 dola pa ane.",
+        "Moun yo te fè sa nenpòt moun ta fè. Yo te lage kouvèti yo. Nan mwa jen, enskripsyon nan mache ACA a te desann 13 pousan.",
+        "E gen plis k ap vini. Nouvo kondisyon travay pou Medicaid ap antre an vigè nan tout peyi a an 2027, e yo prevwa anviwon 5 milyon moun pral pèdi Medicaid akoz yo. Lè w mete tout bagay ansanm, yo estime plis pase 14 milyon Ameriken anplis pral san asirans rive 2034.",
+        "Sa se ping-pong mwen pa ka gade ankò a. Yon pati kreye yon pwogram ak yon revèy. Lòt la kite revèy la fini. Boul la ale vini sou filè a. Nan mitan an gen yon ti biznisman, yon kontraktè, yon retrete, yon paran ak yon pitit malad. Yo pa p konte pwen. Y ap eseye rete vivan.",
+      ],
+    },
+    {
+      heading: "Pandan tan sa a, rès mond lan ap avanse",
+      paragraphs: [
+        "**Chin** fè egzamen sante tounen yon pwodui ekspòtasyon. Nan premye mwatye ane 2024 sèlman, Shanghai te resevwa plis pase 300 000 konsiltasyon medikal entènasyonal. Endistri a gen yon non pou sa: touris medikal alanvè. Yon jenerasyon de sa, fanmi chinwa yo te konn vole al Lwès pou swen. Kounye a avyon yo ap vole nan lòt direksyon an.",
+        "**Meksik** ap lanse Sèvis Inivèsèl Sante li 1ye janvye 2027. Yon sèl kat ki pèmèt yon moun antre nan nenpòt klinik piblik, kèlkeswa kote l travay. Li kòmanse ak granmoun aje ak moun ki gen andikap, epi apre sa l ap rive jwenn tout popilasyon an. Pwogram vizit lakay li, Salud Casa por Casa, deja fè plis pase 18 milyon vizit, ak enfimyè ak doktè k ap frape pòt an pòt. Mwen te etidye ekonomi nan Guadalajara. Mwen konnen sa etap sa a vle di pou fanmi meksiken yo. Wout la ap difisil. Yon kat se pa yon klinik, e Meksik toujou bezwen finanse sa l pwomèt. Men direksyon an klè. Meksik ap louvri pòt la pandan n ap fèmen pa nou an.",
+        "**Singapou** kouvri chak sitwayen ak yon asirans nasyonal, MediShield Life, e moun li yo gen youn nan esperans lavi ki pi long sou latè. Li depanse anviwon 4 pousan ekonomi li pou sante. Nou depanse plis pase kat fwa pwopòsyon sa a.",
+        "**Kanada** kouvri tout moun tou, men li gen pwòp pwoblèm pa l. Tan mwayen ant referans doktè fanmi an ak tretman an te rive 30,7 semèn an 2026, yon rekò. Se pati onèt nan konvèsasyon sa a. Pa gen peyi ki gen yon sistèm pafè. Diferans lan se sa a: twòp Kanadyen ap tann. Twòp Ameriken senpleman pa jwenn swen.",
+      ],
+    },
+    {
+      heading: "Sa Amerik fè byen",
+      paragraphs: [
+        "Etazini pa echwe toupatou. Nan menm etid Commonwealth Fund la ki mete nou dènye an jeneral, nou se dezyèm nan pwosesis swen: egzamen prevansyon, mamografi, vaksen. Lopital nou yo, rechèch nou ak medikaman nou yo pami pi bon sou latè.",
+        "Pwoblèm lan se pa talan ni teknoloji. Pwoblèm lan se pri ak aksè. Pran medikaman: medikaman jenerik yo an reyalite pi bon mache ann Amerik. Se medikaman mak yo ki fè Ameriken mal. Menm grenn lan, ki soti nan menm faktori a, nan yon pri byen diferan selon ki paspò ou genyen.",
+      ],
+    },
+    {
+      heading: "Poukisa 2027 se egzamen an",
+      paragraphs: [
+        "Elektè yo te pale nan mwa novanm. Lavi chè, ak pri sante ki ladan l, te an tèt lis enkyetid yo.",
+        "Apre eleksyon an, yon bagay ki pa nòmal te rive. Abdul El-Sayed, nouvo senatè Michigan ki se yon doktè, te fè prezidan Trump yon òf: garanti swen sante pou chak Ameriken, epi li ka mete non l sou li. “Mwen pa okipe ki non n ap ba l”, li te di. Prezidan an te pataje lide a epi li te di l ap rankontre l. Peggy Flanagan, nouvo senatè Minnesota, te sipòte inisyativ la.",
+        "Mwen pa konnen si sa ap rive. Yon reyinyon se pa yon lwa. Anpil moun nan de pati yo pral mande ki jan pou peye pou sa, e yo gen rezon mande. Men pou premye fwa depi plizyè ane, de kan yo ap pale de menm objektif la olye y ap voye boul la tounen sou filè a.",
+      ],
+    },
+    {
+      heading: "Sis kesyon pou nouvo Kongrè a",
+      paragraphs: [
+        "Lè nouvo Kongrè a ap debat sou sante an 2027, sa dwe premye priyorite. Men sis kesyon mwen ta mete sou tab chak manm, nan de pati yo.",
+        "**1. Pri a. Poukisa nou peye plis pase tout epi nou jwenn mwens?** Nou depanse 16 667 dola pou chak moun epi nou toujou dènye pami peyi rich yo. Ou konnen konbyen yon machin koute anvan ou achte l. Poukisa ou pa ka konnen konbyen yon eskanè oswa yon vwayaj anbilans koute anvan ou bezwen l?",
+        "**2. Aksè pou tout moun. Èske sante w dwe depann de travay ou?** Yon revokasyon pa ta dwe vle di pèdi doktè w. E milyon moun ki pa t janm gen yon travay nan antrepriz, travayè endepandan yo, ti biznisman yo, moun ki ant de chapit nan lavi yo, merite menm pòt antre nan swen tankou tout lòt moun.",
+        "**3. Swen prevantif. Poukisa n ap tann moun tonbe malad?** Sis granmoun ameriken sou dis ap viv ak yon maladi kwonik. Katreven dis pousan sa nou depanse pou sante ale pou moun ki gen maladi kwonik ak pwoblèm sante mantal. Prevansyon dwe kòmanse kote moun ap viv ak aprann: lakay ak lekòl. Meksik kounye a voye enfimyè lakay granmoun aje ak moun ki gen andikap. Nou gen lekòl nan chak vil. Poukisa pa yon enfimyè ak yon egzamen debaz nan chak lekòl?",
+        "**4. Nitrisyon. Èske n ap nouri pwoblèm lan?** Move alimantasyon se youn nan pi gwo kòz maladi kwonik. Sa n ap bay timoun nou yo manje midi, ak sa n mete sou etajè yo, ap detèmine bòdwo sante nou nan ven ane. Manje se premye medikaman an, e se li ki pi bon mache.",
+        "**5. Teknoloji. Poukisa li toujou difisil konsa pou w wè yon doktè?** Sa se domèn mwen, e mwen ka di w zouti yo egziste. Telemedsin, yon sèl dosye sante ki swiv pasyan an, yon IA ki ede yon doktè wè plis moun ak pi bon enfòmasyon. Chin fè yon egzamen konplè nan yon sèl maten. Kesyon an se pa si teknoloji ka fè swen yo pi rapid e pi bon mache. Kesyon an se si n ap kite l rive jwenn tout moun, pa sèlman moun ki ka peye.",
+        "**6. Endistri medikaman an. Kiyès ki vrèman ekri preskripsyon an?** Ameriken peye an mwayèn 2,78 fwa sa lòt peyi peye pou medikaman sou preskripsyon. An 2025, konpayi medikaman ak aparèy medikal te peye 14,67 milya dola bay doktè ak lopital inivèsitè. Pi gwo pati a te ale nan rechèch. Men 3,92 milya se te peman jeneral: frè konsiltasyon, frè konferans, manje. Endistri a di peman sa yo pa achte enfliyans. Rechèch yo sijere doktè ki resevwa yo gen plis chans preskri medikaman konpayi sa a. Relasyon ant moun ki fè medikaman yo ak moun ki preskri yo twò pre. Kongrè a dwe mande kiyès ki benefisye.",
+        "Nan biznis, ou fikse yon objektif, yon dat limit ak yon non bò kote l. Kongrè a ta dwe fè menm bagay la: kouvèti garanti pou chak Ameriken, kèlkeswa non ki sou kat la, ak yon plan pou peye pou li de pati yo siyen, ak yon dat pou livre l.",
+        "Peyi ki pi rich sou latè a pa ta dwe gen pèp li ap travèse Pasifik la pou yon egzamen li pa ka peye lakay li. E pèsonn, apre li fin endispoze pou kont li atè a, pa ta dwe oblije deside si l gen mwayen rele pou èd. Zanmi m te jwenn repons li nan yon sèl vizit byen òganize. Ameriken merite menm bagay la.",
+        "2027 se ane n ap konnen si Washington serye.",
+      ],
+    },
+  ],
+  faq: [
+    { q: "Poukisa Ameriken pè rele yon anbilans?", a: "Lwa federal No Surprises Act la pa kouvri anbilans sou wout, e pasyan yo anjeneral pa ka chwazi ki konpayi ki vini. Nan Teksas ak sis lòt eta, plis pase de tyè vwayaj anbilans ijans sou wout gen yon frè andeyò rezo, sa ki ka kite pasyan an ak yon bòdwo sipriz." },
+    { q: "Sa k te pase ak kouvèti sante Ozetazini an 2026?", a: "Kredi taks ranfòse ACA yo te fini nan fen 2025. Moun ki asire nan mache a te wè sa yo peye pou kenbe menm plan an monte 114 pousan an mwayèn, e enskripsyon yo te bese 13 pousan. Nouvo kondisyon travay Medicaid ap antre an vigè an 2027, e estimasyon yo prevwa plis pase 14 milyon Ameriken anplis san asirans rive 2034." },
+    { q: "Sa k rive asirans sante w lè w pèdi travay ou?", a: "Pifò Ameriken gen asirans atravè travay yo. Apre yon revokasyon, COBRA pèmèt ou kenbe menm plan an, men se ou ki peye tout prim lan. Plan fanmi mwayen an te koute 28 303 dola an 2026, kidonk kenbe l ka koute plis pase 2 000 dola pa mwa nan moman revni w sispann." },
+    { q: "Konbyen Etazini depanse pou sante?", a: "Etazini te depanse 5,7 milya milya dola pou sante an 2025, sa vle di 16 667 dola pou chak moun ak 18,5 pousan PIB, dapre aktyè CMS yo. Poutan, rapò Mirror, Mirror 2024 Commonwealth Fund la te mete Etazini dènye pami dis peyi rich, ak lavi ki pi kout ak plis lanmò ki te ka evite." },
+    { q: "Ki jan lòt peyi tankou Chin, Meksik, Singapou ak Kanada konpare?", a: "Chin ap atire pasyan etranje ak swen rapid e abòdab: Shanghai sèlman te resevwa plis pase 300 000 konsiltasyon entènasyonal nan premye mwatye ane 2024. Meksik ap lanse Sèvis Inivèsèl Sante li 1ye janvye 2027, li kòmanse ak granmoun aje ak moun ki gen andikap. Singapou kouvri chak sitwayen epi li depanse anviwon 4 pousan PIB li pou sante. Kanada kouvri tout moun, men li gen tan datant rekò." },
+    { q: "Ki kesyon Jacques M. Jean vle nouvo Kongrè a reponn?", a: "Sis: poukisa Etazini peye plis epi jwenn mwens; si sante dwe depann de gen yon travay; poukisa prevansyon pa kòmanse lakay ak lekòl; si n ap nouri maladi kwonik ak move nitrisyon; poukisa teknoloji poko fè swen yo pi rapid e aksesib pou tout moun; e si endistri medikaman an twò pre doktè ki preskri pwodui li yo." },
+    { q: "Kiyès Jacques M. Jean ye?", a: "Jacques M. Jean se yon fondatè ak teknolojis ameriken ki fèt ann Ayiti, ki pase 25 ane ap bati sistèm teknoloji pou konpayi tankou Honeywell, Invensys ak Schneider Electric nan 15 peyi. Li se PDG TechFides, fondatè ak prezidan Levoila, e li te bati twa bibliyotèk piblik nan nò Ayiti." },
+  ],
+};

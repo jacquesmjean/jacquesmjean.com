@@ -604,3 +604,116 @@ export const exportControlsPt: ArticleTranslation = {
     { q: "Quem é Jacques M. Jean?", a: "Jacques M. Jean é um fundador e tecnólogo americano nascido no Haiti. Começou a carreira como analista de segurança cibernética na Honeywell e passou 25 anos construindo sistemas de tecnologia em 15 países, incluindo a TI e a segurança cibernética de um projeto nuclear na China pela Invensys. É CEO da TechFides e copresidente fundador do American Business Council Gabon." },
   ],
 };
+
+export const healthCarePt: ArticleTranslation = {
+  eyebrow: "Perspectivas · Política",
+  tag: "Saúde · Responsabilidade",
+  title: "Desmaiei sozinho. Meu primeiro pensamento foi a conta da ambulância.",
+  metaTitle: "Desmaiei sozinho. Meu primeiro pensamento foi a conta da ambulância. | Jacques M. Jean",
+  metaDescription: "Os Estados Unidos gastam US$ 5,7 trilhões em saúde e ficam em último lugar. Um fundador sobre o medo da conta da ambulância, um check-up de US$ 350 na China e seis perguntas para o novo Congresso em 2027.",
+  dek: "O país mais rico do mundo gasta mais do que todos em saúde e cobre menos pessoas a cada ano. Enquanto China, México e Singapura avançam, Washington joga pingue-pongue com a vida das pessoas. 2027 será o teste.",
+  summary: "Desmaiei em casa, sozinho. Meu primeiro pensamento foi quanto custaria uma ambulância. Meu amigo fez um check-up completo na China por US$ 350 a 700. O que aconteceu com os Estados Unidos?",
+  dateDisplay: "Dezembro de 2026",
+  readTime: "10 min de leitura",
+  keywords: ["custo da saúde nos EUA 2026", "medo da conta da ambulância", "fim dos subsídios ACA 2026", "exigências de trabalho do Medicaid 2027", "COBRA após perder o emprego", "turismo médico China Hospital da China Ocidental", "México Serviço Universal de Saúde 2027", "El-Sayed Trump saúde", "pagamentos da indústria farmacêutica a médicos", "seis perguntas ao Congresso sobre saúde"],
+  heroCaption: "911, digitado mas nunca chamado.",
+  sections: [
+    {
+      paragraphs: [
+        "Uma vez desmaiei em casa. Eu estava sozinho.",
+        "Quando voltei a mim, no chão, confuso, tentando entender o que tinha acabado de acontecer, meu primeiro pensamento claro não foi sobre meu coração nem sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
+        "Então tomei uma decisão que ninguém deveria ter que tomar. Fiquei sentado. Esperei. Tentei avaliar, sozinho, se eu ia ficar bem. Depois entrei no carro e dirigi até uma clínica de emergência no meu bairro.",
+        "Naquela época, eu já tinha deixado o mundo corporativo para criar minha própria empresa. Tinha passado duas décadas em cargos executivos, contribuindo para esse sistema a cada salário. E mesmo assim, naquele momento, o medo da conta foi maior que o medo do desmaio.",
+        "Ainda hoje, antes de marcar um check-up básico, eu peso o custo. Dei anos a um sistema que agora parece cuidar de mim só quando eu pago. Então pergunto: o que acontece com quem contribuiu a carreira inteira e depois saiu para construir algo? E o que acontece com os milhões que nunca fizeram parte dele?",
+        "É assim que um grande país deve servir seus cidadãos?",
+        "Agora compare com um amigo que viajou à China este ano para um check-up. Ele foi ao Hospital da China Ocidental, em Chengdu, que os moradores chamam de Huaxi, um dos maiores hospitais do mundo e um dos mais bem classificados da China. Não para uma cirurgia. Não para um tratamento experimental. Para um check-up. Completo. Exames de sangue, uma tomografia, uma consulta com um especialista e alguém ao lado dele que falava a língua dele o tempo todo. A conta: entre US$ 350 e 700. Ele me disse que foi uma das experiências médicas mais bem organizadas da vida dele.",
+        "Passei 25 anos construindo sistemas em 15 países. Quando um sistema custa mais e entrega menos, não se culpa quem o usa. Olha-se para o projeto. Hoje, a saúde americana é uma falha de projeto.",
+      ],
+      pullQuote: "Meu primeiro pensamento claro não foi sobre meu coração nem sobre minha cabeça. Foi sobre dinheiro. Quanto vai me custar uma ambulância?",
+    },
+    {
+      heading: "A conta que dá medo receber",
+      paragraphs: [
+        "Meu medo não era irracional. Quando você chama uma ambulância nos Estados Unidos, normalmente não escolhe qual empresa vem, e não sabe se ela trabalha com o seu seguro. A lei federal que protege os pacientes da maioria das contas médicas surpresa, a No Surprises Act, não cobre ambulâncias terrestres. No Texas, onde moro, mais de duas em cada três corridas de ambulância de emergência incluem uma cobrança fora da rede.",
+        "Não sou o único que hesita. Mais de um terço dos adultos americanos diz ter deixado de receber ou adiado cuidados de que precisava no último ano por causa do custo. Três em cada quatro adultos sem seguro dizem o mesmo. E quando as pessoas se tratam, a conta vai atrás delas. Quatro em cada dez adultos americanos têm dívidas com despesas médicas ou odontológicas.",
+        "Pense no que isso significa. Um país onde as pessoas ficam sentadas no chão depois de um desmaio fazendo contas.",
+      ],
+    },
+    {
+      heading: "Perde o emprego, perde o médico",
+      paragraphs: [
+        "Nos Estados Unidos, o plano de saúde está ligado ao emprego. Funciona até o dia em que deixa de funcionar.",
+        "Um plano familiar médio oferecido pelo empregador custa agora US$ 28.303 por ano. Enquanto você trabalha, o empregador paga a maior parte e você paga cerca de US$ 7.471. No dia em que você é demitido, isso muda. Você pode manter o mesmo plano pelo COBRA, mas agora paga sozinho o prêmio inteiro, exatamente quando o salário para de entrar.",
+        "Então uma família que acabou de perder a renda enfrenta uma escolha: pagar mais de US$ 2.000 por mês para continuar segurada, ou ficar sem seguro e rezar para ninguém adoecer. Um acidente, um diagnóstico, uma corrida de ambulância, e uma demissão vira uma dívida que dura anos. Entre os americanos com dívidas de saúde, mais de quatro em cada dez dizem ter esgotado todas ou a maior parte de suas economias. Alguns nunca se recuperam e acabam em falência.",
+        "Na maioria dos países de que falo aqui, perder o emprego não significa perder o atendimento de saúde. Nos Estados Unidos, significa.",
+      ],
+    },
+    {
+      heading: "O sistema mais caro do mundo",
+      paragraphs: [
+        "Este mês, os próprios atuários do governo publicaram os números. Os Estados Unidos gastaram US$ 5,7 trilhões em saúde em 2025. São US$ 16.667 por pessoa e 18,5% de toda a economia.",
+        "Com esse dinheiro, deveríamos ter o melhor sistema de saúde do planeta. Não temos.",
+        "O Commonwealth Fund compara os Estados Unidos com outros países ricos a cada poucos anos. Em seu relatório mais recente, os Estados Unidos ficaram em último lugar de novo, atrás do Canadá, da Alemanha, da França, do Reino Unido e da Austrália. Entre esses dez países, os americanos são os que vivem menos e têm mais mortes evitáveis.",
+        "E mesmo com todo esse gasto, cerca de 28 milhões de americanos não tinham plano de saúde no ano passado.",
+      ],
+    },
+    {
+      heading: "2026: pioramos de propósito",
+      paragraphs: [
+        "Então veio este ano.",
+        "Os subsídios extras que ajudavam as famílias a comprar cobertura expiraram em 1º de janeiro. Os democratas os criaram com data para acabar. Os republicanos se recusaram a prorrogá-los. As famílias no meio viram o que pagam de prêmio subir 114% em média para manter o mesmo plano. Mais de US$ 1.000 por ano.",
+        "As pessoas fizeram o que qualquer um faria. Largaram a cobertura. Em junho, as inscrições no mercado da ACA tinham caído 13%.",
+        "E vem mais. Novas exigências de trabalho do Medicaid entram em vigor em todo o país em 2027, e cerca de 5 milhões de pessoas devem perder o Medicaid por causa delas. Somando tudo, estima-se mais de 14 milhões de americanos a mais sem seguro até 2034.",
+        "Esse é o pingue-pongue que não consigo mais assistir. Um partido cria um programa com cronômetro. O outro deixa o tempo acabar. A bola vai e volta por cima da rede. No meio está o dono de um pequeno negócio, um prestador de serviços, um aposentado, um pai ou uma mãe com um filho doente. Eles não estão contando pontos. Estão tentando continuar vivos.",
+      ],
+    },
+    {
+      heading: "Enquanto isso, o resto do mundo avança",
+      paragraphs: [
+        "**A China** transformou o check-up em produto de exportação. Só no primeiro semestre de 2024, Xangai atendeu mais de 300 mil consultas médicas internacionais. O setor tem um nome para isso: turismo médico reverso. Uma geração atrás, famílias chinesas voavam para o Ocidente em busca de tratamento. Agora os voos vão no sentido contrário.",
+        "**O México** lança seu Serviço Universal de Saúde em 1º de janeiro de 2027. Uma única credencial que permite entrar em qualquer clínica pública, não importa onde a pessoa trabalhe. Começa pelos idosos e pessoas com deficiência e depois se estende a toda a população. Seu programa de visitas domiciliares, Salud Casa por Casa, já fez mais de 18 milhões de visitas, com enfermeiras e médicos indo de porta em porta. Estudei economia em Guadalajara. Sei o que esse passo significa para as famílias mexicanas. O caminho será difícil. Uma credencial não é uma clínica, e o México ainda precisa financiar o que promete. Mas a direção é clara. O México está abrindo a porta enquanto nós fechamos a nossa.",
+        "**Singapura** cobre todos os cidadãos com um seguro nacional, o MediShield Life, e sua população tem uma das maiores expectativas de vida do mundo. Gasta cerca de 4% de sua economia em saúde. Nós gastamos mais de quatro vezes essa proporção.",
+        "**O Canadá** também cobre todos, mas tem seu próprio problema. A espera mediana entre o encaminhamento do médico de família e o tratamento chegou a 30,7 semanas em 2026, um recorde. Essa é a parte honesta da conversa. Nenhum país tem um sistema perfeito. A diferença é esta: canadenses demais esperam. Americanos demais simplesmente ficam sem atendimento.",
+      ],
+    },
+    {
+      heading: "O que os Estados Unidos fazem bem",
+      paragraphs: [
+        "Os Estados Unidos não falham em tudo. No mesmo estudo do Commonwealth Fund que nos coloca em último no geral, ficamos em segundo no processo de cuidado: exames preventivos, mamografias, vacinas. Nossos hospitais, nossa pesquisa e nossos medicamentos estão entre os melhores do mundo.",
+        "O problema não é talento nem tecnologia. O problema é custo e acesso. Veja os remédios: os genéricos são, na verdade, mais baratos nos Estados Unidos. É nos remédios de marca que o americano sofre. O mesmo comprimido, da mesma fábrica, por um preço muito diferente dependendo do passaporte que você tem.",
+      ],
+    },
+    {
+      heading: "Por que 2027 é o teste",
+      paragraphs: [
+        "Os eleitores falaram em novembro. O custo de vida, e dentro dele o custo da saúde, estava no topo das suas preocupações.",
+        "Depois da eleição aconteceu algo incomum. Abdul El-Sayed, o novo senador por Michigan e médico, fez uma oferta ao presidente Trump: garantir saúde a todos os americanos, e ele poderá colocar o próprio nome nisso. “Não me importa como vamos chamar”, disse. O presidente compartilhou a ideia e disse que se reuniria com ele. Peggy Flanagan, a nova senadora por Minnesota, apoiou a iniciativa.",
+        "Não sei se vai acontecer. Uma reunião não é uma lei. Muitos nos dois partidos vão perguntar como pagar por isso, e devem perguntar. Mas pela primeira vez em anos, os dois lados estão falando do mesmo objetivo em vez de devolver a bola por cima da rede.",
+      ],
+    },
+    {
+      heading: "Seis perguntas para o novo Congresso",
+      paragraphs: [
+        "Quando o novo Congresso debater a saúde em 2027, este tema precisa ser a prioridade número um. Aqui estão seis perguntas que eu colocaria na mesa de cada parlamentar, dos dois partidos.",
+        "**1. O custo. Por que pagamos mais e recebemos menos?** Gastamos US$ 16.667 por pessoa e continuamos em último entre os países ricos. Você sabe quanto custa um carro antes de comprá-lo. Por que não pode saber quanto custa uma tomografia ou uma corrida de ambulância antes de precisar?",
+        "**2. Acesso para todos. Sua saúde deve depender do seu emprego?** Uma demissão não deveria significar perder o médico. E os milhões que nunca tiveram um emprego corporativo, os autônomos, os donos de pequenos negócios, as pessoas entre uma fase e outra da vida, merecem a mesma porta de entrada para o atendimento que todos os outros.",
+        "**3. Cuidado preventivo. Por que esperamos as pessoas adoecerem?** Seis em cada dez adultos americanos vivem com uma doença crônica. Noventa por cento do que gastamos com saúde vai para pessoas com doenças crônicas e de saúde mental. A prevenção precisa começar onde as pessoas vivem e aprendem: em casa e na escola. O México agora manda enfermeiras às casas de idosos e pessoas com deficiência. Temos escolas em todas as cidades. Por que não uma enfermeira e um exame básico em cada uma delas?",
+        "**4. Nutrição. Estamos alimentando o problema?** A má alimentação é uma das principais causas das doenças crônicas. O que servimos aos nossos filhos no almoço, e o que colocamos nas prateleiras, define nossa conta de saúde daqui a vinte anos. A comida é o primeiro remédio, e o mais barato.",
+        "**5. Tecnologia. Por que ainda é tão difícil ver um médico?** Esta é a minha área, e posso dizer que as ferramentas existem. Telemedicina, um único prontuário que acompanha o paciente, uma IA que ajuda o médico a atender mais pessoas com informações melhores. A China faz um check-up completo em uma manhã. A questão não é se a tecnologia pode tornar o cuidado mais rápido e mais barato. A questão é se vamos deixá-la chegar a todos, não só a quem pode pagar.",
+        "**6. A indústria farmacêutica. Quem está realmente escrevendo a receita?** Os americanos pagam em média 2,78 vezes o que outros países pagam por medicamentos com receita. Em 2025, fabricantes de medicamentos e dispositivos pagaram US$ 14,67 bilhões a médicos e hospitais universitários. A maior parte foi para pesquisa. Mas US$ 3,92 bilhões foram pagamentos gerais: consultoria, palestras, refeições. A indústria diz que esses pagamentos não compram influência. Pesquisas sugerem que médicos que os recebem têm mais chance de receitar o remédio daquela empresa. A relação entre quem fabrica os remédios e quem os receita é próxima demais. O Congresso deve perguntar quem se beneficia.",
+        "Nos negócios, você define uma meta, um prazo e um nome ao lado. O Congresso deveria fazer o mesmo: cobertura garantida para todos os americanos, seja qual for o nome no cartão, com um plano para pagar por ela assinado pelos dois partidos, e uma data para entregar.",
+        "O país mais rico do mundo não deveria ter seu povo atravessando o Pacífico por um check-up que não consegue pagar em casa. E ninguém, depois de desmaiar sozinho no chão, deveria ter que decidir se pode pagar para pedir ajuda. Meu amigo teve suas respostas em uma única visita bem organizada. Os americanos merecem o mesmo.",
+        "2027 é o ano em que vamos descobrir se Washington fala sério.",
+      ],
+    },
+  ],
+  faq: [
+    { q: "Por que os americanos têm medo de chamar uma ambulância?", a: "As ambulâncias terrestres não são cobertas pela lei federal No Surprises Act, e os pacientes normalmente não podem escolher qual empresa vem. No Texas e em outros seis estados, mais de dois terços das corridas de ambulância terrestre de emergência incluem uma cobrança fora da rede, o que pode deixar o paciente com uma conta surpresa." },
+    { q: "O que aconteceu com a cobertura de saúde nos EUA em 2026?", a: "Os créditos fiscais ampliados da ACA expiraram no fim de 2025. Os segurados do mercado viram subir em média 114% o que pagam para manter o mesmo plano, e as inscrições caíram 13%. Novas exigências de trabalho do Medicaid entram em vigor em 2027, e as estimativas apontam mais de 14 milhões de americanos a mais sem seguro até 2034." },
+    { q: "O que acontece com seu plano de saúde quando você perde o emprego?", a: "A maioria dos americanos tem plano pelo trabalho. Após uma demissão, o COBRA permite manter o mesmo plano, mas você paga o prêmio inteiro. O plano familiar médio custava US$ 28.303 em 2026, então mantê-lo pode custar mais de US$ 2.000 por mês justamente quando a renda para." },
+    { q: "Quanto os Estados Unidos gastam com saúde?", a: "Os Estados Unidos gastaram US$ 5,7 trilhões em saúde em 2025, ou US$ 16.667 por pessoa, o equivalente a 18,5% do PIB, segundo os atuários do CMS. Ainda assim, o relatório Mirror, Mirror 2024 do Commonwealth Fund colocou os EUA em último lugar entre dez países ricos, com a vida mais curta e mais mortes evitáveis." },
+    { q: "Como se comparam outros países, como China, México, Singapura e Canadá?", a: "A China atrai pacientes estrangeiros com atendimento rápido e acessível: só Xangai atendeu mais de 300 mil consultas internacionais no primeiro semestre de 2024. O México lança seu Serviço Universal de Saúde em 1º de janeiro de 2027, começando por idosos e pessoas com deficiência. Singapura cobre todos os cidadãos e gasta cerca de 4% do PIB em saúde. O Canadá cobre todos, mas tem tempos de espera recordes." },
+    { q: "Quais perguntas Jacques M. Jean quer que o novo Congresso responda?", a: "Seis: por que os EUA pagam mais e recebem menos; se a saúde deve depender de ter emprego; por que a prevenção não começa em casa e na escola; se estamos alimentando doenças crônicas com má nutrição; por que a tecnologia não tornou o atendimento mais rápido e acessível a todos; e se a indústria farmacêutica está próxima demais dos médicos que receitam seus produtos." },
+    { q: "Quem é Jacques M. Jean?", a: "Jacques M. Jean é um fundador e tecnólogo americano nascido no Haiti que passou 25 anos construindo sistemas de tecnologia para empresas como Honeywell, Invensys e Schneider Electric em 15 países. É CEO da TechFides, fundador e presidente da Levoila, e construiu três bibliotecas públicas no norte do Haiti." },
+  ],
+};
