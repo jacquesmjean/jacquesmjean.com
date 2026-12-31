@@ -758,20 +758,20 @@ export const healthCareHt: ArticleTranslation = {
   dateDisplay: "Desanm 2026",
   readTime: "10 minit lekti",
   keywords: ["pri sante Etazini 2026", "laperèz bòdwo anbilans", "sibvansyon ACA fini 2026", "kondisyon travay Medicaid 2027", "COBRA apre ou pèdi travay", "touris medikal Chin Lopital Chin Lwès", "Meksik Sèvis Inivèsèl Sante 2027", "El-Sayed Trump sante", "peman konpayi medikaman bay doktè", "sis kesyon pou Kongrè a sou sante"],
-  heroCaption: "911, tape men pa janm rele.",
+  heroCaption: "Kote sa te rive a.",
   sections: [
     {
       paragraphs: [
-        "Yon jou, mwen te endispoze lakay mwen. Mwen te pou kont mwen.",
-        "Lè m te reprann konesans, atè a, twouble, ap eseye konprann sa k te fèk rive m, premye bagay klè mwen te panse se pa t kè m ni tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
-        "Kidonk mwen te pran yon desizyon pèsonn pa ta dwe janm oblije pran. Mwen te rete chita. Mwen te tann. Mwen te eseye jije, pou kont mwen, si m t ap byen. Apre sa, mwen te monte nan machin mwen epi mwen te kondui al nan yon klinik ijans nan katye a.",
+        "Yon jou, mwen te endispoze lakay mwen, nan twalèt la. Mwen te pou kont mwen.",
+        "Lè m tonbe, tèt mwen frape epi fwon m louvri. Lè m te reprann konesans, atè sou mozayik la, ap senyen, twouble, ap eseye konprann sa k te fèk rive m, premye bagay klè mwen te panse se pa t tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
+        "Kidonk mwen te pran yon desizyon pèsonn pa ta dwe janm oblije pran. Mwen te trennen kò m rive nan chanm mwen epi m te chita atè bò kabann lan. Mwen te endispoze ankò. Lè m te reprann konesans, mwen te rete chita la pandan inèdtan, ap eseye jije, pou kont mwen, si m t ap byen. Apre sa, mwen te monte nan machin mwen epi mwen te kondui al nan sal ijans lopital la.",
         "Lè sa a, mwen te deja kite lavi antrepriz la pou m bati pwòp konpayi pa m. Mwen te pase ven ane nan pòs dirijan, ap peye nan sistèm sa a ak chak chèk. E malgre sa, nan moman sa a, laperèz bòdwo a te pi fò pase laperèz endispozisyon an.",
         "Jodi a menm, anvan m pran randevou pou yon senp egzamen, mwen kalkile pri a. Mwen te bay plizyè ane bay yon sistèm ki sanble pa okipe m sof si m peye. Kidonk mwen mande: sa k ap rive moun tankou nou ki te peye pandan tout yon karyè epi ki te soti pou bati yon bagay? E sa k ap rive milyon moun ki pa t janm fè pati l menm?",
         "Èske se konsa yon gwo peyi dwe sèvi sitwayen li?",
         "Kounye a konpare sa ak yon zanmi m ki te vwayaje Chin ane sa a pou yon egzamen sante. Li te ale nan Lopital Chin Lwès nan Chengdu, moun la yo rele Huaxi, youn nan pi gwo lopital sou latè e youn nan pi byen klase nan peyi Chin. Pa pou yon operasyon. Pa pou yon tretman eksperimantal. Pou yon egzamen. Konplè. Egzamen san, yon eskanè, yon konsiltasyon ak yon espesyalis, ak yon moun bò kote l ki t ap pale lang li tout tan. Bòdwo a: ant 350 ak 700 dola. Li di m se te youn nan eksperyans medikal ki pi byen òganize nan lavi l.",
         "Mwen pase 25 ane ap bati sistèm nan 15 peyi. Lè yon sistèm koute plis pase tout epi li bay mwens, ou pa blame moun k ap sèvi ak li. Ou gade jan li konstwi. Jodi a, sistèm sante ameriken an se yon echèk konsepsyon.",
       ],
-      pullQuote: "Premye bagay klè mwen te panse se pa t kè m ni tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
+      pullQuote: "Premye bagay klè mwen te panse se pa t tèt mwen. Se te lajan. Konbyen yon anbilans pral koute m?",
     },
     {
       heading: "Bòdwo ou pè resevwa a",
@@ -780,6 +780,7 @@ export const healthCareHt: ArticleTranslation = {
         "Se pa mwen sèl ki ezite. Plis pase yon granmoun ameriken sou twa di yo te sote oswa ranvwaye swen yo te bezwen ane pase a akoz pri a. Twa granmoun san asirans sou kat di menm bagay la. E lè moun yo pran swen, bòdwo a swiv yo. Kat granmoun ameriken sou dis gen dèt akoz bòdwo medikal oswa dantè.",
         "Panse ak sa sa vle di. Yon peyi kote moun rete chita atè apre yon endispozisyon ap fè kalkil.",
       ],
+      figureCaption: "Lannwit sa a, apre m te trennen rive nan kabann mwen.",
     },
     {
       heading: "Pèdi travay ou, pèdi doktè ou",
@@ -847,6 +848,7 @@ export const healthCareHt: ArticleTranslation = {
         "Peyi ki pi rich sou latè a pa ta dwe gen pèp li ap travèse Pasifik la pou yon egzamen li pa ka peye lakay li. E pèsonn, apre li fin endispoze pou kont li atè a, pa ta dwe oblije deside si l gen mwayen rele pou èd. Zanmi m te jwenn repons li nan yon sèl vizit byen òganize. Ameriken merite menm bagay la.",
         "2027 se ane n ap konnen si Washington serye.",
       ],
+      figureCaption: "Mak mwen toujou pote a.",
     },
   ],
   faq: [

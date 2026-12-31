@@ -1064,20 +1064,20 @@ export const healthCareFr: ArticleTranslation = {
   dateDisplay: "Décembre 2026",
   readTime: "10 min de lecture",
   keywords: ["coût de la santé États-Unis 2026", "peur de la facture d'ambulance", "fin des subventions ACA 2026", "exigences de travail Medicaid 2027", "COBRA après perte d'emploi", "tourisme médical Chine hôpital de Chine occidentale", "Mexique Service universel de santé 2027", "El-Sayed Trump santé", "paiements de l'industrie pharmaceutique aux médecins", "six questions au Congrès sur la santé"],
-  heroCaption: "911, composé mais jamais appelé.",
+  heroCaption: "Là où c'est arrivé.",
   sections: [
     {
       paragraphs: [
-        "Un jour, je me suis évanoui chez moi. J'étais seul.",
-        "Quand j'ai repris mes esprits, par terre, confus, en essayant de comprendre ce qui venait de se passer, ma première pensée claire n'a pas été pour mon cœur ni pour ma tête. Elle a été pour l'argent. Combien va me coûter une ambulance ?",
-        "Alors j'ai pris une décision que personne ne devrait avoir à prendre. Je suis resté assis. J'ai attendu. J'ai essayé de juger, tout seul, si j'allais m'en sortir. Puis je suis monté dans ma voiture et je suis allé moi-même dans une clinique d'urgence de mon quartier.",
+        "Un jour, je me suis évanoui chez moi, dans ma salle de bain. J'étais seul.",
+        "En tombant, je me suis cogné la tête et je me suis ouvert le front. Quand j'ai repris mes esprits, sur le carrelage, en sang, confus, en essayant de comprendre ce qui venait de se passer, ma première pensée claire n'a pas été pour ma tête. Elle a été pour l'argent. Combien va me coûter une ambulance ?",
+        "Alors j'ai pris une décision que personne ne devrait avoir à prendre. J'ai rampé jusqu'à ma chambre et je me suis assis par terre près du lit. Je me suis encore évanoui. Quand j'ai repris connaissance, je suis resté assis là une heure, à essayer de juger, tout seul, si j'allais m'en sortir. Puis je suis monté dans ma voiture et je suis allé moi-même aux urgences.",
         "À l'époque, j'avais déjà quitté le monde de l'entreprise pour créer ma propre société. J'avais passé vingt ans à des postes de direction, à cotiser à ce système à chaque fiche de paie. Et pourtant, à ce moment-là, la peur de la facture a été plus forte que la peur du malaise.",
         "Aujourd'hui encore, avant de prendre rendez-vous pour un simple bilan, je pèse le coût. J'ai donné des années à un système qui ne semble plus s'occuper de moi que si je paie. Alors je pose la question : que deviennent ceux d'entre nous qui ont cotisé toute une carrière, puis sont partis construire quelque chose ? Et que deviennent les millions de personnes qui n'en ont jamais fait partie ?",
         "Est-ce ainsi qu'un grand pays doit servir ses citoyens ?",
         "Comparez maintenant avec un ami qui s'est rendu en Chine cette année pour un bilan de santé. Il est allé à l'hôpital de Chine occidentale à Chengdu, que les habitants appellent Huaxi, l'un des plus grands hôpitaux du monde et l'un des mieux classés de Chine. Pas pour une opération. Pas pour un traitement expérimental. Pour un bilan. Complet. Analyses de sang, scanner, consultation avec un spécialiste, et quelqu'un à ses côtés qui parlait sa langue du début à la fin. La facture : entre 350 et 700 dollars. Il m'a dit que c'était l'une des expériences médicales les mieux organisées de sa vie.",
         "J'ai passé 25 ans à construire des systèmes dans 15 pays. Quand un système coûte le plus cher et donne le moins, on ne blâme pas ceux qui l'utilisent. On regarde sa conception. Aujourd'hui, le système de santé américain est un échec de conception.",
       ],
-      pullQuote: "Ma première pensée claire n'a pas été pour mon cœur ni pour ma tête. Elle a été pour l'argent. Combien va me coûter une ambulance ?",
+      pullQuote: "Ma première pensée claire n'a pas été pour ma tête. Elle a été pour l'argent. Combien va me coûter une ambulance ?",
     },
     {
       heading: "La facture que l'on a peur de recevoir",
@@ -1086,6 +1086,7 @@ export const healthCareFr: ArticleTranslation = {
         "Je ne suis pas le seul à hésiter. Plus d'un adulte américain sur trois dit avoir renoncé à des soins nécessaires ou les avoir reportés l'an dernier à cause du coût. Trois adultes non assurés sur quatre disent la même chose. Et quand les gens se soignent, la facture les suit. Quatre adultes américains sur dix ont une dette liée à des frais médicaux ou dentaires.",
         "Pensez à ce que cela signifie. Un pays où les gens restent assis par terre après un malaise et font des calculs.",
       ],
+      figureCaption: "Cette nuit-là, après avoir rampé jusqu'à mon lit.",
     },
     {
       heading: "Perdre son emploi, perdre son médecin",
@@ -1153,6 +1154,7 @@ export const healthCareFr: ArticleTranslation = {
         "Le pays le plus riche du monde ne devrait pas voir ses citoyens traverser le Pacifique pour un bilan qu'ils ne peuvent pas se payer chez eux. Et personne, après s'être évanoui seul par terre, ne devrait avoir à se demander s'il peut se permettre d'appeler à l'aide. Mon ami a obtenu ses réponses en une seule visite bien organisée. Les Américains méritent la même chose.",
         "2027 sera l'année où nous saurons si Washington est sérieux.",
       ],
+      figureCaption: "La cicatrice que je porte encore.",
     },
   ],
   faq: [

@@ -758,20 +758,20 @@ export const healthCareEs: ArticleTranslation = {
   dateDisplay: "Diciembre de 2026",
   readTime: "10 min de lectura",
   keywords: ["costo de la salud en Estados Unidos 2026", "miedo a la factura de la ambulancia", "fin de los subsidios ACA 2026", "requisitos de trabajo de Medicaid 2027", "COBRA tras perder el empleo", "turismo médico China Hospital de China Occidental", "México Servicio Universal de Salud 2027", "El-Sayed Trump salud", "pagos de farmacéuticas a médicos", "seis preguntas al Congreso sobre salud"],
-  heroCaption: "911, marcado pero nunca llamado.",
+  heroCaption: "Donde pasó.",
   sections: [
     {
       paragraphs: [
-        "Una vez me desmayé en casa. Estaba solo.",
-        "Cuando volví en mí, en el piso, confundido, tratando de entender qué acababa de pasar, mi primer pensamiento claro no fue para mi corazón ni para mi cabeza. Fue para el dinero. ¿Cuánto me va a costar una ambulancia?",
-        "Así que tomé una decisión que nadie debería tener que tomar. Me quedé sentado. Esperé. Traté de juzgar, yo solo, si iba a estar bien. Luego me subí a mi carro y manejé hasta una clínica de urgencias de mi vecindario.",
+        "Una vez me desmayé en casa, en mi baño. Estaba solo.",
+        "Al caer me golpeé la cabeza y me abrí la frente. Cuando volví en mí, en el piso de baldosas, sangrando, confundido, tratando de entender qué acababa de pasar, mi primer pensamiento claro no fue para mi cabeza. Fue para el dinero. ¿Cuánto me va a costar una ambulancia?",
+        "Así que tomé una decisión que nadie debería tener que tomar. Me arrastré hasta mi cuarto y me senté en el piso junto a la cama. Me volví a desmayar. Cuando volví en mí, me quedé ahí sentado una hora, tratando de juzgar, yo solo, si iba a estar bien. Luego me subí a mi carro y manejé hasta la sala de emergencias.",
         "En ese momento ya había dejado el mundo corporativo para crear mi propia empresa. Había pasado dos décadas en puestos ejecutivos, aportando a este sistema con cada cheque de pago. Y aun así, en ese momento, el miedo a la factura pudo más que el miedo al desmayo.",
         "Todavía hoy, antes de agendar un chequeo básico, sopeso el costo. Le di años a un sistema que ahora parece cuidarme solo si pago. Entonces pregunto: ¿qué pasa con quienes aportamos durante toda una carrera y luego salimos a construir algo? ¿Y qué pasa con los millones que nunca formaron parte de él?",
         "¿Es así como un gran país debe servir a sus ciudadanos?",
         "Ahora compárelo con un amigo que viajó a China este año para un chequeo de salud. Fue al Hospital de China Occidental en Chengdu, que la gente de allí llama Huaxi, uno de los hospitales más grandes del mundo y de los mejor clasificados de China. No para una cirugía. No para un tratamiento experimental. Para un chequeo. Completo. Análisis de sangre, una tomografía, una consulta con un especialista y alguien a su lado que hablaba su idioma todo el tiempo. La cuenta: entre 350 y 700 dólares. Me dijo que fue una de las experiencias médicas mejor organizadas de su vida.",
         "He pasado 25 años construyendo sistemas en 15 países. Cuando un sistema cuesta más y entrega menos, no se culpa a quienes lo usan. Se revisa su diseño. Hoy, la salud en Estados Unidos es un fracaso de diseño.",
       ],
-      pullQuote: "Mi primer pensamiento claro no fue para mi corazón ni para mi cabeza. Fue para el dinero. ¿Cuánto me va a costar una ambulancia?",
+      pullQuote: "Mi primer pensamiento claro no fue para mi cabeza. Fue para el dinero. ¿Cuánto me va a costar una ambulancia?",
     },
     {
       heading: "La factura que da miedo recibir",
@@ -780,6 +780,7 @@ export const healthCareEs: ArticleTranslation = {
         "No soy el único que duda. Más de un tercio de los adultos estadounidenses dice que el año pasado dejó de recibir o pospuso atención que necesitaba por el costo. Tres de cada cuatro adultos sin seguro dicen lo mismo. Y cuando la gente sí se atiende, la factura la persigue. Cuatro de cada diez adultos estadounidenses tienen deudas por gastos médicos o dentales.",
         "Piense en lo que eso significa. Un país donde la gente se queda sentada en el piso después de un desmayo haciendo cuentas.",
       ],
+      figureCaption: "Esa noche, después de arrastrarme hasta mi cama.",
     },
     {
       heading: "Pierdes el empleo, pierdes al médico",
@@ -847,6 +848,7 @@ export const healthCareEs: ArticleTranslation = {
         "El país más rico del mundo no debería tener a su gente cruzando el Pacífico por un chequeo que no puede pagar en casa. Y nadie, después de desmayarse solo en el piso, debería tener que decidir si puede darse el lujo de pedir ayuda. Mi amigo obtuvo sus respuestas en una sola visita bien organizada. Los estadounidenses merecen lo mismo.",
         "2027 es el año en que sabremos si Washington habla en serio.",
       ],
+      figureCaption: "La cicatriz que todavía llevo.",
     },
   ],
   faq: [
